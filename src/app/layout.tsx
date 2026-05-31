@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { headers } from "next/headers";
 
-import { routing } from "@/i18n/routing";
+import { resolveRequestLocale } from "@/lib/resolve-request-locale";
 
 import "../styles/globals.css";
-
-const HEADER_LOCALE_NAME = "X-NEXT-INTL-LOCALE" as const;
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,12 +37,12 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const headerStore = await headers();
-  const locale = headerStore.get(HEADER_LOCALE_NAME) ?? routing.defaultLocale;
+  const locale = await resolveRequestLocale();
 
   return (
     <html
       lang={locale}
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-page-canvas text-foreground">

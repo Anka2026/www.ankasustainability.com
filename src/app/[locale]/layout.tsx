@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 
+import { HtmlLangSync } from "@/components/i18n/html-lang-sync";
 import { routing, type AppLocale } from "@/i18n/routing";
 
 type Props = Readonly<{
@@ -26,6 +27,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
+      <HtmlLangSync />
       {children}
     </NextIntlClientProvider>
   );

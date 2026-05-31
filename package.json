@@ -10,7 +10,8 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "pages:build": "opennextjs-cloudflare build",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:locale-characters": "node scripts/validate-locale-characters.mjs"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1",

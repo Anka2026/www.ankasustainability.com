@@ -1,4 +1,5 @@
 import type { SoftwarePortfolioSlug } from "@/lib/software-portfolio";
+import { isSoftwarePortfolioSlug } from "@/lib/software-portfolio";
 
 /** Hash targets on /software (locale prefix via i18n Link). */
 export const SOFTWARE_MODULE_ANCHORS = [
@@ -62,7 +63,10 @@ export const SOFTWARE_DISPLAY_TO_ANCHOR: Record<SoftwarePortfolioDisplaySlug, st
 
 export function softwareHrefForDisplaySlug(
   slug: SoftwarePortfolioDisplaySlug,
-): `/software#${string}` | "/software" {
+): `/software/${string}` | `/software#${string}` | "/software" {
+  if (isSoftwarePortfolioSlug(slug)) {
+    return `/software/${slug}`;
+  }
   const hash = SOFTWARE_DISPLAY_TO_ANCHOR[slug];
   if (!hash) return "/software";
   return `/software#${hash}`;

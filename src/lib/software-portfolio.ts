@@ -1,11 +1,13 @@
 /** Public software portfolio — flat list (marketing + detail routes). */
 export const SOFTWARE_PORTFOLIO_SLUGS = [
   "cbam-calculation-engine",
-  "agri-climate-platform",
-  "eudr-due-diligence-traceability",
   "cbam-compliance-console",
+  "eudr-due-diligence-traceability",
   "digital-product-passport-platform",
   "packaging-compliance-tool",
+  "supplier-data-evidence-workflow",
+  "esg-evidence-reporting-workspace",
+  "agri-climate-platform",
 ] as const;
 
 export type SoftwarePortfolioSlug = (typeof SOFTWARE_PORTFOLIO_SLUGS)[number];
@@ -13,11 +15,13 @@ export type SoftwarePortfolioSlug = (typeof SOFTWARE_PORTFOLIO_SLUGS)[number];
 /** Display order on /software. */
 export const SOFTWARE_PORTFOLIO_ORDER: readonly SoftwarePortfolioSlug[] = [
   "cbam-calculation-engine",
-  "agri-climate-platform",
-  "eudr-due-diligence-traceability",
   "cbam-compliance-console",
+  "eudr-due-diligence-traceability",
   "digital-product-passport-platform",
   "packaging-compliance-tool",
+  "supplier-data-evidence-workflow",
+  "esg-evidence-reporting-workspace",
+  "agri-climate-platform",
 ] as const;
 
 export function isSoftwarePortfolioSlug(value: string): value is SoftwarePortfolioSlug {

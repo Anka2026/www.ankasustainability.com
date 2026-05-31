@@ -2022,7 +2022,8 @@
       "description": "Gerçek kullanım senaryoları ve saha ihtiyaçları doğrultusunda şekillenen dijital çözümlerimizi inceleyin. Her ürün, veri yapısını daha düzenli, süreci daha izlenebilir ve çıktıları daha yönetilebilir hale getirmeyi amaçlar.",
       "actions": {
         "viewSolution": "Çözümü İnceleyin",
-        "requestDemo": "Demo Talep Edin"
+        "requestDemo": "Demo Talep Edin",
+        "explorePlatformStructure": "Platform Yapısını İnceleyin"
       },
       "demoMailSubject": "Demo Talebi - {product}",
       "demoMailBody": "Merhaba, {product} için demo talep etmek istiyorum.",
@@ -2360,7 +2361,7 @@
       "description": "Dijital çalışma alanları; veri sahipliği, kontroller ve kanıt düzenini netleştirerek danışmanlığın izlenebilir, uygulanabilir ve kurum içinde sürdürülebilir kalmasına yardımcı olur."
     },
     "detail": {
-      "backToSoftware": "Tüm yazılımlar",
+      "backToSoftware": "Yazılım Çözümlerine Dön",
       "sections": {
         "whatItSolves": "Neden var",
         "keyCapabilities": "Temel yetkinlikler",

@@ -12,16 +12,8 @@ import { cn } from "@/lib/utils";
 import { ArvenzaAnnouncement } from "@/components/software/arvenza-announcement";
 import {
   SoftwarePortfolioClient,
-  type SoftwareModalLabels,
   type SoftwarePortfolioProductDto,
 } from "@/components/software/software-portfolio-client";
-
-type ModalLabelsOverrideMutable = {
-  valueProposition?: string;
-  whatFor?: string;
-  teamValue?: string;
-  coreCapabilities?: string;
-};
 
 type TranslatorLike = IntlTranslator & ((key: string, values?: Record<string, string>) => string);
 
@@ -47,24 +39,6 @@ function readStringArray(t: TranslatorLike, key: string): string[] {
     .filter(Boolean);
 }
 
-function optionalString(t: TranslatorLike, key: string): string | undefined {
-  const tAny = t as unknown as { has?: (k: string) => boolean };
-  if (typeof tAny.has === "function" && !tAny.has(key)) {
-    return undefined;
-  }
-  try {
-    const v = t(key).trim();
-    if (!v) return undefined;
-    // Guard against next-intl missing-key echoes (paths / ALL_CAPS tokens)
-    if (v === key) return undefined;
-    if (/^softwarePage\./i.test(v) || /^portfolio\./i.test(v)) return undefined;
-    if (/^[A-Z][A-Z0-9._-]*$/.test(v) && v.includes(".")) return undefined;
-    return v;
-  } catch {
-    return undefined;
-  }
-}
-
 export function SoftwarePortfolio({ t }: Props) {
   const tt = t as TranslatorLike;
   const previewBadge = tt("portfolio.previewBadge");
@@ -85,31 +59,6 @@ export function SoftwarePortfolio({ t }: Props) {
       screenshotAlt = tt(`${base}.title`);
     }
 
-    const solves = readStringArray(tt, `${base}.solves`);
-    const modalWhatFor =
-      optionalString(tt, `${base}.modalWhatFor`)?.trim() ||
-      solves[0] ||
-      tt(`${base}.summary`);
-    const modalTeamValue =
-      optionalString(tt, `${base}.modalTeamValue`)?.trim() ||
-      (solves.length > 1 ? solves.slice(1, 3).filter(Boolean).join(" ") : "");
-    const modalTagline = optionalString(tt, `${base}.modalTagline`)?.trim() || "";
-
-    const modalLabelsOverride: ModalLabelsOverrideMutable = {};
-    const labelVp = optionalString(tt, `${base}.modalLabelValueProposition`);
-    if (labelVp) modalLabelsOverride.valueProposition = labelVp;
-    const labelWf = optionalString(tt, `${base}.modalLabelWhatFor`);
-    if (labelWf) modalLabelsOverride.whatFor = labelWf;
-    const labelTv = optionalString(tt, `${base}.modalLabelTeamValue`);
-    if (labelTv) modalLabelsOverride.teamValue = labelTv;
-    const labelCc = optionalString(tt, `${base}.modalLabelCoreCapabilities`);
-    if (labelCc) modalLabelsOverride.coreCapabilities = labelCc;
-    const hasModalLabelOverride = Object.keys(modalLabelsOverride).length > 0;
-
-    const modalVisualCaption = optionalString(tt, `${base}.modalVisualCaption`)?.trim();
-    const modalPrimaryCta = optionalString(tt, `${base}.modalPrimaryCta`);
-    const modalSecondaryCta = optionalString(tt, `${base}.modalSecondaryCta`);
-
     return {
       slug,
       anchorId: SOFTWARE_DISPLAY_TO_ANCHOR[slug as SoftwarePortfolioDisplaySlug],
@@ -122,24 +71,8 @@ export function SoftwarePortfolio({ t }: Props) {
       screenshotSrc,
       screenshotAlt: screenshotAlt || tt(`${base}.title`),
       demoMailHref: buildDemoMailHref(tt, tt(`${base}.title`)),
-      modalTagline,
-      modalWhatFor,
-      modalTeamValue,
-      modalLabelsOverride: hasModalLabelOverride
-        ? (modalLabelsOverride as Partial<SoftwareModalLabels>)
-        : undefined,
-      modalVisualCaption,
-      modalPrimaryCta,
-      modalSecondaryCta,
     };
   });
-
-  const modalLabels: SoftwareModalLabels = {
-    valueProposition: tt("portfolio.modal.labelValueProposition"),
-    whatFor: tt("portfolio.modal.labelWhatFor"),
-    teamValue: tt("portfolio.modal.labelTeamValue"),
-    coreCapabilities: tt("portfolio.modal.labelCoreCapabilities"),
-  };
 
   return (
     <section
@@ -159,12 +92,8 @@ export function SoftwarePortfolio({ t }: Props) {
 
         <SoftwarePortfolioClient
           products={products}
-          viewSolutionCta={tt("portfolio.actions.viewSolution")}
+          explorePlatformCta={tt("portfolio.actions.explorePlatformStructure")}
           requestDemoCta={tt("portfolio.actions.requestDemo")}
-          modalClose={tt("portfolio.modalClose")}
-          modalLabels={modalLabels}
-          defaultModalTagline={tt("portfolio.defaultModalTagline")}
-          contactCta={tt("finalCta.secondaryCta")}
         />
       </Container>
     </section>

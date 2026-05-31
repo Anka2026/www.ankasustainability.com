@@ -2085,7 +2085,8 @@
       "description": "Bekijk digitale oplossingen die zijn gevormd door echte gebruikssituaties en adviesbehoeften. Elke oplossing is ontworpen om data beter te structureren, processen beter traceerbaar te maken en uitkomsten beter beheersbaar te maken.",
       "actions": {
         "viewSolution": "Bekijk oplossing",
-        "requestDemo": "Demo Aanvragen"
+        "requestDemo": "Demo Aanvragen",
+        "explorePlatformStructure": "Bekijk Platformstructuur"
       },
       "demoMailSubject": "Demoaanvraag - {product}",
       "demoMailBody": "Hallo, ik wil graag een demo aanvragen voor {product}.",
@@ -2419,7 +2420,7 @@
       "description": "Digitale werkomgevingen helpen data-eigenaarschap, controles en bewijs te organiseren, zodat adviestrajecten praktisch en traceerbaar blijven—samen met uw teams."
     },
     "detail": {
-      "backToSoftware": "Alle software",
+      "backToSoftware": "Terug Naar Softwareoplossingen",
       "sections": {
         "whatItSolves": "Waarom deze oplossing bestaat",
         "keyCapabilities": "Belangrijkste mogelijkheden",

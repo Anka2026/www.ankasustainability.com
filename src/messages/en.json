@@ -2039,7 +2039,8 @@
       "description": "Explore digital solutions shaped by real operational use cases and advisory needs. Each product is designed to make data more structured, processes more traceable, and outputs more manageable.",
       "actions": {
         "viewSolution": "View Solution",
-        "requestDemo": "Request a Demo"
+        "requestDemo": "Request a Demo",
+        "explorePlatformStructure": "Explore Platform Structure"
       },
       "demoMailSubject": "Demo Request - {product}",
       "demoMailBody": "Hello, I would like to request a demo for {product}.",
@@ -2373,7 +2374,7 @@
       "description": "Digital workspaces clarify ownership, controls, and evidence so advisory work stays practical, traceable, and straightforward to run with your teams."
     },
     "detail": {
-      "backToSoftware": "All software",
+      "backToSoftware": "Back To Software Solutions",
       "sections": {
         "whatItSolves": "Why it exists",
         "keyCapabilities": "Key capabilities",
