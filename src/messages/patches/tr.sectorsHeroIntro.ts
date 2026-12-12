@@ -20,8 +20,8 @@ export const trSectorsHeroIntroPatch: JsonObject = {
         hero: {
           technicalIntro: {
             paragraphs: [
-              "Tarım ve gıda zincirinde menşe, izlenebilirlik ve tedarikçi verisi; EUDR hazırlığı, çevresel performans ve hammadde kaynağı kanıtı ile birlikte değerlendiriliyor. Su, karbon ve operasyonel veri disiplini; lot, coğrafi kapsam ve tedarikçi beyanı düzeyinde tutarlı bir kayıt modeli gerektiriyor.",
-              "Kurumlar çoğu zaman saha verisini toplar ancak kanıt dosyası, tesis veya tedarikçi seviyesinde doğrulanabilir bir yapı kuramaz. ANKA bu sektörde izlenebilirlik, tedarikçi veri talepleri ve regülasyon hazırlığını aynı veri mimarisi altında yönetir.",
+              "Tarım ve gıda zincirinde menşe, izlenebilirlik ve tedarikçi verisi; EUDR hazırlığı, çevresel performans ve hammadde kaynağı kanıtı ile birlikte değerlendiriliyor. Su ayak izi, karbon ayak izi ve operasyonel veri disiplini; lot, coğrafi kapsam ve tedarikçi beyanı düzeyinde tutarlı bir kayıt modeli gerektiriyor.",
+              "Kurumlar çoğu zaman saha verisini toplar ancak kanıt dosyası, tesis veya tedarikçi seviyesinde doğrulanabilir bir yapı kuramaz. ANKA bu sektörde izlenebilirlik, tedarikçi veri talepleri ve regülasyon hazırlığını aynı veri yapısı altında yönetir.",
             ],
           },
         },
@@ -50,7 +50,7 @@ export const trSectorsHeroIntroPatch: JsonObject = {
         hero: {
           technicalIntro: {
             paragraphs: [
-              "Metal, alüminyum ve endüstriyel üretimde CBAM; ürün bazlı gömülü emisyon, üretim rotası, elektrik ve yakıt verisi ile prekürsör kayıtlarını aynı hesaplama çerçevesinde toplamayı gerektiriyor. ASI hazırlığı ve tedarikçi verisi; saha verisinin doğrulanabilir ve denetlenebilir biçimde tutulmasına bağlıdır.",
+              "Metal, alüminyum ve endüstriyel üretimde CBAM (SKDM); ürün bazlı gömülü emisyon, üretim rotası, elektrik ve yakıt verisi ile öncül kayıtlarını aynı hesaplama çerçevesinde toplamayı gerektiriyor. ASI hazırlığı ve tedarikçi verisi; saha verisinin doğrulanabilir ve denetlenebilir biçimde tutulmasına bağlıdır.",
               "Teknik zorluk; tesis ve ürün kırılımının tutarsız tanımlanması, varsayılan değerlerle gerçek üretim verisinin karışması ve tedarikçi beyanlarının metodoloji ile eşleştirilmemesidir. ANKA bu sektörde emisyon verisi, üretim rotası ve tedarik zinciri kanıtını savunulabilir bir yapıda kurgular.",
             ],
           },

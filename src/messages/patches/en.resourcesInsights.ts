@@ -329,8 +329,8 @@ export const enResourcesInsightsPatch: JsonObject = {
             ankaApproach: {
               paragraphs: [
                 "ANKA designs reporting workspaces around how data and evidence actually move: workspace structure, data and evidence flow, task and responsibility tracking, and reporting preparation checkpoints that teams can repeat each cycle.",
-                "Digital tools should strengthen the delivery model—consulting judgement and governance remain central.",
-                "This work helps organisations assess readiness, define priority data areas, and establish a more traceable working discipline for sustainability reporting delivery.",
+                "Digital tools should strengthen the working model—consulting judgement and governance remain central.",
+                "This work helps organisations assess readiness, define priority data areas, and establish a more traceable working discipline for sustainability reporting execution.",
               ],
             },
           },

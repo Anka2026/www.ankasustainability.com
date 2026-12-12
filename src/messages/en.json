@@ -12,7 +12,6 @@
     "services": "Services",
     "software": "Software Solutions",
     "sectors": "Sector Expertise",
-    "partners": "Partners",
     "insights": "Insights",
     "contact": "Contact"
   },
@@ -207,10 +206,10 @@
     "software": {
       "eyebrow": "Digital Enablement",
       "title": "ANKA’s Software Portfolio And Digital Workspaces",
-      "description": "A focused suite of ANKA software brings structure to data, compliance, and traceability so advisory work stays defensible, repeatable, and easy to run alongside your internal teams.",
+      "description": "A focused suite of ANKA software brings structure to data, compliance, and traceability so advisory work stays defensible, repeatable, and easy to run alongside your internal teams",
       "cta": "Explore Our Software Solutions",
-      "portfolioTitle": "Digital support aligned with advisory delivery",
-      "portfolioSupport": "Five core solutions aligned to today’s European compliance and data realities, delivered in the same cadence as ANKA’s advisory work.",
+      "portfolioTitle": "Digital support aligned with advisory work",
+      "portfolioSupport": "Five core solutions aligned to today’s European compliance and data realities, provided in the same cadence as ANKA’s advisory work",
       "items": [
         "CBAM Calculation Engine",
         "Agri-Climate Platform",
@@ -353,21 +352,21 @@
       },
       "sections": {
         "whyMatters": "Why It Matters",
-        "delivers": "What ANKA Delivers",
+        "delivers": "What ANKA Provides",
         "howWeWork": "How We Work",
-        "outputs": "Typical Outputs",
+        "outputs": "Typical Results",
         "whoFor": "Who It Is For",
         "relatedTools": "Related Software / Tools",
         "stepLabel": "Step {step}"
       },
       "relatedSoftware": {
         "cardTitle": "Related digital capability",
-        "cardBody": "Where digital workflow support improves traceability, data quality, and delivery discipline, we align advisory delivery with ANKA’s software portfolio.",
-        "noHardDependency": "This service does not require a specific software product to run effectively. Where relevant, we can still introduce lightweight digital workflow support to improve evidence control and delivery cadence."
+        "cardBody": "Where digital workflow support improves traceability, data quality, and execution discipline, we align our advisory work with ANKA’s software portfolio.",
+        "noHardDependency": "This service does not require a specific software product to run effectively. Where relevant, we can still introduce lightweight digital workflow support to improve evidence control and project cadence."
       },
       "finalCta": {
         "title": "Let’s Define The Right Scope For Your Organisation",
-        "description": "We can clarify your regulatory exposure, data requirements, technical outputs and implementation steps in a focused scoping conversation."
+        "description": "We can clarify your regulatory exposure, data requirements, technical results and implementation steps in a focused scoping conversation."
       },
       "services": {
         "reportingEsg": {
@@ -382,22 +381,22 @@
             "Assess obligations, boundaries, and current disclosure maturity",
             "Design the data structure, ownership, and evidence flow",
             "Build reporting packs and technical documentation logic",
-            "Run delivery with review points and audit-ready consolidation"
+            "Manage execution with review points and audit-ready consolidation"
           ],
           "outputs": [
             "Readiness and gap assessment",
-            "Disclosure architecture and reporting plan",
+            "Disclosure structure and reporting plan",
             "Data templates and evidence register",
             "Audit-ready narrative and technical appendices"
           ],
           "whoFor": [
             "EU-facing organisations preparing CSRD/ESRS reporting",
             "Groups needing clearer ownership and evidence discipline",
-            "Sustainability and finance teams coordinating disclosure delivery"
+            "Sustainability and finance teams coordinating disclosure preparation"
           ],
-          "whoForNote": "We structure delivery so sustainability reporting becomes a governed system—not a one-off document sprint.",
+          "whoForNote": "We structure the work so sustainability reporting becomes a governed system—not a one-off document sprint.",
           "relatedToolsTitle": "Workflow reinforcement when it adds leverage",
-          "relatedToolsBody": "Where reporting delivery requires stronger data tracking, approvals, and evidence linkage, we can introduce lightweight digital workflow discipline aligned with your governance model.",
+          "relatedToolsBody": "Where reporting execution requires stronger data tracking, approvals, and evidence linkage, we can introduce lightweight digital workflow discipline aligned with your governance model.",
           "benchmark": {
             "hero": {
               "eyebrow": "ESG And Corporate Reporting",
@@ -534,7 +533,7 @@
               ],
               "notes": [
                 "Clarifies readiness level and priority improvements.",
-                "Structures stakeholder, impact, risk and opportunity assessment outputs.",
+                "Structures stakeholder, impact, risk and opportunity assessment results.",
                 "Compares disclosure requirements to current data structure.",
                 "Makes ownership and reporting cadence traceable.",
                 "Clarifies scope, entities and operational boundaries.",
@@ -579,7 +578,7 @@
                 "title": "Digital Product Passport Platform",
                 "body": "Where corporate and product data should be governable for ESRS-style disclosure, the DPP platform helps structure records, traceability, and claim support in one workspace—alongside ANKA’s reporting advisory.",
                 "bullets": [
-                  "Clearer product data and record architecture",
+                  "Clearer product data and record structure",
                   "Traceability and evidence logic that supports disclosure work",
                   "A consistent workspace to align teams on reporting readiness"
                 ],
@@ -603,7 +602,7 @@
             "hero": {
               "eyebrow": "Carbon, Climate And Decarbonisation",
               "title": "Advisory for carbon management, CBAM and climate transition",
-              "text": "ANKA organises greenhouse gas inventories to GHG Protocol and ISO 14064-1 expectations, product-level carbon work to ISO 14067, CBAM quarterly reporting, and ISO 14046 water footprint studies where they matter for your markets. EU ETS and CBAM data requests sit in the same governed structure: clear boundaries, calculation logic, assumption registers and reporting outputs your teams can maintain. We then connect reduction priorities, compliance steps and capital choices in language management can act on.",
+              "text": "ANKA organises greenhouse gas inventories to GHG Protocol and ISO 14064-1 expectations, product-level carbon work to ISO 14067, CBAM quarterly reporting, and ISO 14046 water footprint studies where they matter for your markets. EU ETS and CBAM data requests sit in the same governed structure: clear boundaries, calculation logic, assumption registers and reporting files your teams can maintain. We then connect reduction priorities, compliance steps and capital choices in language management can act on.",
               "ctas": {
                 "primary": "Book A Call",
                 "secondary": "Explore Related Services"
@@ -689,11 +688,11 @@
                 },
                 {
                   "title": "Reduction priorities and roadmap logic",
-                  "body": "Turn results into action areas that management can prioritise and track—not only a reporting output."
+                  "body": "Turn results into action areas that management can prioritise and track—not only a report."
                 },
                 {
                   "title": "Audit-ready data and evidence strengthening",
-                  "body": "Improve calculation files, supporting documentation, assumption registers, and internal control points so outputs remain defensible."
+                  "body": "Improve calculation files, supporting documentation, assumption registers, and internal control points so results remain defensible."
                 }
               ]
             },
@@ -800,7 +799,7 @@
           }
         },
         "productCircularity": {
-          "subtitle": "Product sustainability, LCA and EPD delivery—aligned to standards, evidence logic, and market-facing documentation requirements.",
+          "subtitle": "Product sustainability, LCA and EPD work—aligned to standards, evidence logic, and market-facing documentation requirements.",
           "whyMatters": "Product claims and declarations are increasingly regulated and buyer-driven. Without controlled datasets and a defensible methodology, product sustainability becomes risky and hard to scale.",
           "deliverables": [
             "LCA/EPD scope, assumptions, and data model aligned to standards",
@@ -808,23 +807,23 @@
             "Market-facing documentation packs that are verifiable in practice"
           ],
           "howWeWorkSteps": [
-            "Define goal/scope and data architecture for product work",
+            "Define goal, scope and product data structure",
             "Collect and validate datasets with evidence discipline",
-            "Build LCA/EPD outputs and documentation packs",
+            "Build LCA/EPD reports and documentation packs",
             "Prepare for verification and stakeholder/buyer review"
           ],
           "outputs": [
             "Product dataset structure and data templates",
-            "LCA model and calculation outputs",
+            "LCA model and calculation results",
             "EPD input pack and verification-ready documentation",
             "Product sustainability technical file"
           ],
           "whoFor": [
             "Producers needing credible product declarations",
-            "Teams preparing EPD / product carbon footprint delivery",
+            "Teams preparing EPD / product carbon footprint studies",
             "Organisations building product-level data systems for Europe"
           ],
-          "whoForNote": "We treat product sustainability as a technical delivery system—built for repeatability and verification.",
+          "whoForNote": "We treat product sustainability as a technical working system—built for repeatability and verification.",
           "relatedToolsTitle": "Product data and DPP-aligned capability",
           "relatedToolsBody": "Where product data needs to scale across SKUs and markets, we can align datasets and evidence logic with DPP-ready data structures.",
           "benchmark": {
@@ -1026,7 +1025,7 @@
           }
         },
         "regulatorySupplyChain": {
-          "subtitle": "EU regulation and supply-chain compliance delivery—scope clarity, supplier data discipline, and audit-ready documentation systems.",
+          "subtitle": "EU regulation and supply-chain compliance execution—scope clarity, supplier data discipline, and audit-ready documentation systems.",
           "whyMatters": "Supply-chain regulations raise the bar on evidence, traceability, and documentation. Compliance becomes a system problem—teams need governed data flows and defensible technical files.",
           "deliverables": [
             "Regulatory scope analysis and priority mapping across products and markets",
@@ -1052,7 +1051,7 @@
           ],
           "whoForNote": "We connect regulatory interpretation to executable supplier-side workflows and evidence discipline.",
           "relatedToolsTitle": "Supplier-side workflow and compliance tooling",
-          "relatedToolsBody": "Where supplier onboarding, submissions, and evidence tracking need tighter control, we align delivery with digital workflow capabilities.",
+          "relatedToolsBody": "Where supplier onboarding, submissions, and evidence tracking need tighter control, we align our work with digital workflow capabilities.",
           "benchmark": {
             "hero": {
               "eyebrow": "EU Regulations And Supply Chain Compliance",
@@ -1236,7 +1235,7 @@
                 "bullets": [
                   "Consolidated packaging and material data",
                   "Clear checkpoints and control notes for evolving rules",
-                  "Summary outputs for internal review and buyer responses"
+                  "Summary reports for internal review and buyer responses"
                 ],
                 "cta": "Explore Digital Capabilities"
               },
@@ -1504,7 +1503,7 @@
           ],
           "whoForNote": "We design traceability as an operational discipline—so claims remain verifiable over time, not only on paper.",
           "relatedToolsTitle": "Traceability and supplier evidence capability",
-          "relatedToolsBody": "Where evidence flows are complex, we can align delivery with digital capabilities that improve traceability and closure discipline.",
+          "relatedToolsBody": "Where evidence flows are complex, we can align our work with digital capabilities that improve traceability and closure discipline.",
           "benchmark": {
             "hero": {
               "eyebrow": "Certification, Traceability And Market Confidence",
@@ -1842,9 +1841,9 @@
               ]
             },
             "outputs": {
-              "eyebrow": "TYPICAL OUTPUTS",
-              "title": "Typical Outputs",
-              "intro": "Outputs are structured so the organisation can maintain an updatable, traceable preparation system.",
+              "eyebrow": "TYPICAL RESULTS",
+              "title": "Typical Results",
+              "intro": "Results are structured so the organisation can maintain an updatable, traceable preparation system.",
               "items": [
                 "GSTC / sustainable tourism gap analysis",
                 "Criteria-based action plan",
@@ -1891,7 +1890,7 @@
               "card": {
                 "title": "ANKA software portfolio",
                 "body": "Where digital structure helps tourism preparation, compatible products can be reviewed alongside advisory.",
-                "bullets": ["Optional use", "Evidence-led structure", "Advisory-first delivery"],
+                "bullets": ["Optional use", "Evidence-led structure", "Advisory-first approach"],
                 "cta": "Explore Digital Capabilities"
               },
               "noteTitle": "Note",
@@ -2006,17 +2005,17 @@
   "softwarePage": {
     "meta": {
       "title": "Software Solutions",
-      "description": "Digital workspaces for structured sustainability, compliance, and technical workstreams."
+      "description": "Digital workspaces for structured sustainability, compliance, and technical workstreams"
     },
     "hero": {
       "eyebrow": "Software Solutions",
       "title": "Digital workflows for clearer sustainability and compliance work",
-      "description": "Beyond advisory, ANKA uses digital workspaces for structured data collection, calculations, traceability, and reporting preparation.",
+      "description": "Beyond advisory, ANKA uses digital workspaces for structured data collection, calculations, traceability, and reporting preparation",
       "primaryCta": "Book A Call",
       "secondaryCta": "View portfolio",
       "panel": {
         "title": "Structured digital workflows",
-        "description": "Practical workspaces alongside advisory: clearer data, readable traceability, and manageable outputs.",
+        "description": "Practical workspaces alongside advisory: clearer data, readable traceability, and manageable reports",
         "items": [
           "Data collection",
           "Calculation discipline",
@@ -2028,24 +2027,24 @@
     "arvenzaAnnouncement": {
       "badge": "New Brand Announcement",
       "title": "Our Software Solutions Are Now Positioned Under ARVENZA",
-      "description": "The digital compliance, sustainability and calculation platforms developed by ANKA Sustainability are now positioned under the ARVENZA brand. ARVENZA is our technology brand designed for regulation-driven data management, traceable calculation workflows and professional reporting outputs.",
-      "secondDescription": "This new brand structure brings our software solutions together under one corporate identity and reflects our ambition to provide clients with more traceable, scalable and reliable digital workspaces.",
-      "footnote": "We combine regulatory expertise, calculation discipline and software capability in one digital ecosystem.",
-      "attribution": "Developed by ANKA Sustainability.",
+      "description": "The digital compliance, sustainability and calculation platforms developed by ANKA Sustainability are now positioned under the ARVENZA brand. ARVENZA is our technology brand designed for regulation-driven data management, traceable calculation workflows and professional reporting packs",
+      "secondDescription": "This new brand structure brings our software solutions together under one corporate identity and reflects our ambition to provide clients with more traceable, scalable and reliable digital workspaces",
+      "footnote": "We combine regulatory expertise, calculation discipline and software capability in one digital ecosystem",
+      "attribution": "Developed by ANKA Sustainability",
       "logoAlt": "ARVENZA by ANKA Sustainability logo"
     },
     "portfolio": {
       "title": "Our Software Portfolio",
-      "description": "Explore digital solutions shaped by real operational use cases and advisory needs. Each product is designed to make data more structured, processes more traceable, and outputs more manageable.",
+      "description": "Explore digital solutions shaped by real operational use cases and advisory needs. Each product is designed to make data more structured, processes more traceable, and results more manageable",
       "actions": {
         "viewSolution": "View Solution",
-        "requestDemo": "Request a Demo",
+        "requestDemo": "Book a Demo",
         "explorePlatformStructure": "Explore Platform Structure"
       },
-      "demoMailSubject": "Demo Request - {product}",
-      "demoMailBody": "Hello, I would like to request a demo for {product}.",
+      "demoMailSubject": "Demo Booking - {product}",
+      "demoMailBody": "Hello, I would like to book a demo for {product}",
       "modalClose": "Close",
-      "defaultModalTagline": "A digital workspace that makes advisory work more traceable and practical for client teams.",
+      "defaultModalTagline": "A digital workspace that makes advisory work more traceable and practical for client teams",
       "modal": {
         "labelValueProposition": "Short value proposition",
         "labelWhatFor": "What It Is Used For",
@@ -2057,10 +2056,10 @@
           "pill": "CBAM",
           "status": "selected_use",
           "title": "CBAM Calculation Engine",
-          "summary": "A controlled software workspace for supplier data, embedded emissions calculation, evidence management, and reporting-ready CBAM outputs.",
-          "modalTagline": "CBAM Calculation Engine enables companies to manage supplier data, product-level embedded emissions calculations, evidence documents, and reporting preparation in one controlled CBAM workspace.",
-          "modalWhatFor": "The platform organises product, installation, CN code, reporting year, production data, electricity consumption, precursor inputs, scrap information, and evidence documents under a structured CBAM data model. It enables buyer and supplier teams to work within the same controlled workflow for data collection, review, revision, and output preparation.",
-          "modalTeamValue": "It reduces fragmented spreadsheets and inbox-driven data requests, improves traceability, and keeps calculation outputs and evidence in a structure that is easier to review for consulting, verification and regulatory reporting.",
+          "summary": "A controlled software workspace for supplier data, embedded emissions calculation, evidence management, and reporting-ready CBAM results",
+          "modalTagline": "CBAM Calculation Engine enables companies to manage supplier data, product-level embedded emissions calculations, evidence documents, and reporting preparation in one controlled CBAM workspace",
+          "modalWhatFor": "The platform organises product, installation, CN code, reporting year, production data, electricity consumption, precursor inputs, scrap information, and evidence documents under a structured CBAM data model. It enables buyer and supplier teams to work within the same controlled workflow for data collection, review, revision, and report preparation",
+          "modalTeamValue": "It reduces fragmented spreadsheets and inbox-driven data requests, improves traceability, and keeps calculation results and evidence in a structure that is easier to review for consulting, verification and regulatory reporting",
           "modalLabelValueProposition": "Value proposition",
           "modalLabelWhatFor": "What it is used for",
           "modalLabelTeamValue": "What teams gain",
@@ -2072,41 +2071,41 @@
             "Separate tracking of direct and indirect emissions",
             "Precursor, scrap, and evidence document management",
             "Buyer review, approval, and revision workflow",
-            "Reporting-ready and audit-ready output structure"
+            "Reporting-ready and audit-ready results structure"
           ],
           "screenshotAlt": "CBAM portfolio dashboard and supplier review workflow",
-          "heroText": "CBAM Calculation Engine is a digital workflow infrastructure that makes data collection, calculation, traceability and reporting preparation more controlled and repeatable—without replacing expert CBAM advisory.",
+          "heroText": "CBAM Calculation Engine is a digital workflow infrastructure that makes data collection, calculation, traceability and reporting preparation more controlled and repeatable—without replacing expert CBAM advisory",
           "solves": [
-            "Disparate supplier inputs need one governed working logic.",
-            "Traceable assumptions, sources, and evidence handling.",
-            "Methodology-disciplined embedded-emissions calculation flow."
+            "Disparate supplier inputs need one governed working logic",
+            "Traceable assumptions, sources, and evidence handling",
+            "Methodology-disciplined embedded-emissions calculation flow"
           ],
           "capabilities": [
             {
               "title": "Input and control frame",
-              "description": "Structured flow for supplier data, ownership, and evidence."
+              "description": "Structured flow for supplier data, ownership, and evidence"
             },
             {
               "title": "Calculation logic",
-              "description": "Controlled handling of inputs and assumptions."
+              "description": "Controlled handling of inputs and assumptions"
             },
             {
-              "title": "Output preparation",
-              "description": "Explainable outputs for reporting and buyer requests."
+              "title": "Report preparation",
+              "description": "Explainable results for reporting and buyer requests"
             }
           ],
           "howItWorks": [
             {
               "title": "Scope and data model",
-              "description": "Clarify product, facility, and supplier scope with data needs."
+              "description": "Clarify product, facility, and supplier scope with data needs"
             },
             {
               "title": "Supplier validation",
-              "description": "Strengthen data quality with checks and evidence flow."
+              "description": "Strengthen data quality with checks and evidence flow"
             },
             {
-              "title": "Calculation and outputs",
-              "description": "Run the workflow and prepare reporting-ready outputs."
+              "title": "Calculation and results",
+              "description": "Run the workflow and prepare reporting-ready results"
             }
           ],
           "whoItsFor": [
@@ -2118,17 +2117,17 @@
           "outputs": [
             "Product- and installation-level calculation structure",
             "Supplier data and assumptions",
-            "Reporting-ready output package"
+            "Reporting-ready results package"
           ]
         },
         "agri-climate-platform": {
           "pill": "Agriculture",
           "status": "selected_use",
           "title": "Agri-Climate Platform",
-          "summary": "Brings land, activity, evidence, calculation and verification preparation into one traceable working structure.",
-          "modalTagline": "Brings land, activity, evidence, calculation and verification preparation into one traceable working structure.",
-          "modalWhatFor": "Used in agriculture, land-use and climate-related projects to manage parcel, activity, calculation and evidence data within a single digital record discipline.",
-          "modalTeamValue": "Prevents project data from becoming fragmented, strengthens verification readiness, makes evidence gaps more visible and supports portfolio-level progress tracking.",
+          "summary": "Brings land, activity, evidence, calculation and verification preparation into one traceable working structure",
+          "modalTagline": "Brings land, activity, evidence, calculation and verification preparation into one traceable working structure",
+          "modalWhatFor": "Used in agriculture, land-use and climate-related projects to manage parcel, activity, calculation and evidence data within a single digital record discipline",
+          "modalTeamValue": "Prevents project data from becoming fragmented, strengthens verification readiness, makes evidence gaps more visible and supports portfolio-level progress tracking",
           "bullets": [
             "Land and activity records",
             "Calculation and verification workflow",
@@ -2136,7 +2135,7 @@
             "Portfolio readiness tracking"
           ],
           "screenshotAlt": "Agri-Climate Platform product interface",
-          "heroText": "Agri-Climate Platform connects field data and traceability logic into a governed workflow for land-based climate work.",
+          "heroText": "Agri-Climate Platform connects field data and traceability logic into a governed workflow for land-based climate work",
           "solves": [
             "Consistent field data collection",
             "Traceable records",
@@ -2145,13 +2144,13 @@
           "capabilities": [
             {
               "title": "Field-data discipline",
-              "description": "Record logic and validation points that improve data quality."
+              "description": "Record logic and validation points that improve data quality"
             }
           ],
           "howItWorks": [
             {
               "title": "Records and traceability",
-              "description": "Define structured data flow and record design."
+              "description": "Define structured data flow and record design"
             }
           ],
           "whoItsFor": [
@@ -2168,49 +2167,49 @@
           "pill": "Compliance",
           "status": "selected_use",
           "title": "CBAM Compliance Console",
-          "summary": "A centralized platform to calculate embedded emissions, manage supplier data, and monitor CBAM exposure across your import portfolio.",
-          "modalTagline": "A centralized platform to calculate embedded emissions, manage supplier data, and monitor CBAM exposure across your import portfolio.",
-          "modalWhatFor": "CBAM Compliance Console helps importers organize CN codes, supplier declarations, embedded emissions, certificate exposure, and reporting workflows in one controlled workspace. The platform is designed to support internal CBAM preparation, supplier follow-up, calculation traceability, and management-level visibility before declaration periods.",
-          "modalTeamValue": "Moves supplier data beyond scattered file tracking, standardises calculation workflows, highlights missing data points and strengthens exposure visibility for importer teams.",
+          "summary": "A centralized platform to calculate embedded emissions, manage supplier data, and monitor CBAM exposure across your import portfolio",
+          "modalTagline": "A centralized platform to calculate embedded emissions, manage supplier data, and monitor CBAM exposure across your import portfolio",
+          "modalWhatFor": "CBAM Compliance Console helps importers organize CN codes, supplier declarations, embedded emissions, certificate exposure, and reporting workflows in one controlled workspace. The platform is designed to support internal CBAM preparation, supplier follow-up, calculation traceability, and management-level visibility before declaration periods",
+          "modalTeamValue": "Moves supplier data beyond scattered file tracking, standardises calculation workflows, highlights missing data points and strengthens exposure visibility for importer teams",
           "bullets": [
             "Line-level and batch CBAM calculations",
             "Supplier data intake workflow",
             "Reference-backed validation logic",
             "Exposure visibility for importer teams"
           ],
-          "screenshotAlt": "CBAM Compliance Console dashboard interface showing emissions, supplier exposure, and CBAM workflow monitoring.",
-          "heroText": "CBAM Compliance Console helps importers organize CN codes, supplier declarations, embedded emissions, certificate exposure, and reporting workflows in one controlled workspace. The platform is designed to support internal CBAM preparation, supplier follow-up, calculation traceability, and management-level visibility before declaration periods.",
+          "screenshotAlt": "CBAM Compliance Console dashboard interface showing emissions, supplier exposure, and CBAM workflow monitoring",
+          "heroText": "CBAM Compliance Console helps importers organize CN codes, supplier declarations, embedded emissions, certificate exposure, and reporting workflows in one controlled workspace. The platform is designed to support internal CBAM preparation, supplier follow-up, calculation traceability, and management-level visibility before declaration periods",
           "solves": [
-            "Importer teams need consistent CBAM calculation logic across lines and batches.",
-            "Supplier evidence and reference checks must stay disciplined as volumes grow.",
-            "Exposure and liability signals should stay visible to decision-makers."
+            "Importer teams need consistent CBAM calculation logic across lines and batches",
+            "Supplier evidence and reference checks must stay disciplined as volumes grow",
+            "Exposure and liability signals should stay visible to decision-makers"
           ],
           "capabilities": [
             {
               "title": "Batch-ready calculation view",
-              "description": "Operate across lines with consistent methodology and controls."
+              "description": "Operate across lines with consistent methodology and controls"
             },
             {
               "title": "Supplier intake and checks",
-              "description": "Structured data requests with validation and evidence links."
+              "description": "Structured data requests with validation and evidence links"
             },
             {
               "title": "Exposure visibility",
-              "description": "Clear views for finance and compliance stakeholders."
+              "description": "Clear views for finance and compliance stakeholders"
             }
           ],
           "howItWorks": [
             {
               "title": "Consolidate",
-              "description": "Bring supplier inputs and reference data into one control surface."
+              "description": "Bring supplier inputs and reference data into one control surface"
             },
             {
               "title": "Validate",
-              "description": "Apply reference-backed checks before final calculations."
+              "description": "Apply reference-backed checks before final calculations"
             },
             {
-              "title": "Report-ready outputs",
-              "description": "Package outputs for internal review and external requests."
+              "title": "Report-ready results",
+              "description": "Package results for internal review and external requests"
             }
           ],
           "whoItsFor": [
@@ -2220,7 +2219,7 @@
             "Trade operations"
           ],
           "outputs": [
-            "Batch calculation outputs",
+            "Batch calculation results",
             "Validation notes",
             "Exposure summaries"
           ]
@@ -2229,55 +2228,55 @@
           "pill": "DPP",
           "status": "selected_use",
           "title": "Digital Product Passport Platform",
-          "summary": "Brings product data, technical records, traceability information and sustainability declarations into a clearer, more manageable structure for Digital Product Passport readiness.",
-          "modalTagline": "Brings product data, technical records, traceability information and sustainability declarations into a clearer, more manageable structure for Digital Product Passport readiness.",
-          "modalWhatFor": "Used to organise product data architecture, material information, supplier records, technical documentation, compliance declarations and market-specific data needs around the logic of the Digital Product Passport.",
-          "modalTeamValue": "Reduces scattered product information across teams and suppliers, strengthens traceability and helps build a passport-ready data structure earlier in the process.",
+          "summary": "Brings product data, technical records, traceability information and sustainability declarations into a clearer, more manageable structure for Digital Product Passport readiness",
+          "modalTagline": "Brings product data, technical records, traceability information and sustainability declarations into a clearer, more manageable structure for Digital Product Passport readiness",
+          "modalWhatFor": "Used to organise product data structure, material information, supplier records, technical documentation, compliance declarations and market-specific data needs around the logic of the Digital Product Passport",
+          "modalTeamValue": "Reduces scattered product information across teams and suppliers, strengthens traceability and helps build a passport-ready data structure earlier in the process",
           "modalLabelValueProposition": "Short value proposition",
           "modalLabelWhatFor": "What is it used for?",
           "modalLabelTeamValue": "What do teams gain?",
           "modalLabelCoreCapabilities": "Core capabilities",
           "bullets": [
-            "Product data architecture",
+            "Product data structure",
             "Material and component records",
             "Supply chain traceability",
             "Technical product data fields",
             "Compliance and declaration tracking",
             "Passport-ready data structure"
           ],
-          "screenshotAlt": "Digital Product Passport Platform dashboard showing product portfolio, passport completion, supplier compliance, market readiness and launch preparation.",
-          "heroText": "Digital Product Passport Platform structures product data, technical records, traceability and sustainability claims so teams can work toward passport-aligned evidence and disclosure.",
+          "screenshotAlt": "Digital Product Passport Platform dashboard showing product portfolio, passport completion, supplier compliance, market readiness and launch preparation",
+          "heroText": "Digital Product Passport Platform structures product data, technical records, traceability and sustainability claims so teams can work toward passport-aligned evidence and disclosure",
           "solves": [
-            "Product and compliance teams need a coherent data architecture for passport-bound requirements.",
-            "Traceability and record logic must stay consistent as data sources multiply.",
-            "Outputs should stay explainable for internal review and external requests."
+            "Product and compliance teams need a coherent data structure for passport-bound requirements",
+            "Traceability and record logic must stay consistent as data sources multiply",
+            "Results should stay explainable for internal review and external requests"
           ],
           "capabilities": [
             {
-              "title": "Product data architecture",
-              "description": "Define entities, ownership, and update cadence for passport-relevant data."
+              "title": "Product data structure",
+              "description": "Define entities, ownership, and update cadence for passport-relevant data"
             },
             {
               "title": "Traceability and records",
-              "description": "Link evidence, revisions, and supporting documentation in one discipline."
+              "description": "Link evidence, revisions, and supporting documentation in one discipline"
             },
             {
-              "title": "Passport-aligned outputs",
-              "description": "Prepare structured outputs aligned to expected passport data needs."
+              "title": "Passport-aligned records",
+              "description": "Prepare structured records aligned to expected passport data needs"
             }
           ],
           "howItWorks": [
             {
               "title": "Scope the passport surface",
-              "description": "Clarify product scope, markets, and the data objects that must be governed."
+              "description": "Clarify product scope, markets, and the data objects that must be governed"
             },
             {
               "title": "Structure records and evidence",
-              "description": "Align technical records, traceability signals, and claim support in one model."
+              "description": "Align technical records, traceability signals, and claim support in one model"
             },
             {
               "title": "Review and export",
-              "description": "Run checks and prepare structured outputs for the next disclosure step."
+              "description": "Run checks and prepare structured results for the next disclosure step"
             }
           ],
           "whoItsFor": [
@@ -2296,52 +2295,52 @@
           "pill": "Packaging",
           "status": "selected_use",
           "title": "Packaging Compliance Tool",
-          "summary": "A digital workspace built to manage packaging data, supplier documentation, country- and market-level obligations, and compliance status from one place.",
-          "modalTagline": "Packaging Compliance Tool brings packaging recipes, material data, document preparation, market scope and open compliance findings together in one view. It replaces spreadsheet- and inbox-driven tracking with a more controlled, traceable and governable operating rhythm.",
-          "modalWhatFor": "Used to build packaging-oriented datasets, collect supplier documents and declarations, monitor country and market requirements, prioritise open findings, and manage reporting readiness.",
-          "modalTeamValue": "Procurement, sustainability, quality, regulatory and trade teams work from the same workspace. Ownership becomes clearer, missing documents are visible, market risks are monitored and responses to customer or audit requests move faster.",
-          "modalVisualCaption": "Packaging compliance, document follow-up and market scope in one workspace.",
+          "summary": "A digital workspace built to manage packaging data, supplier documentation, country- and market-level obligations, and compliance status from one place",
+          "modalTagline": "Packaging Compliance Tool brings packaging recipes, material data, document preparation, market scope and open compliance findings together in one view. It replaces spreadsheet- and inbox-driven tracking with a more controlled, traceable and governable operating rhythm",
+          "modalWhatFor": "Used to build packaging-oriented datasets, collect supplier documents and declarations, monitor country and market requirements, prioritise open findings, and manage reporting readiness",
+          "modalTeamValue": "Procurement, sustainability, quality, regulatory and trade teams work from the same workspace. Ownership becomes clearer, missing documents are visible, market risks are monitored and responses to customer or audit requests move faster",
+          "modalVisualCaption": "Packaging compliance, document follow-up and market scope in one workspace",
           "bullets": [
             "Packaging and material dataset management",
             "Supplier document and declaration tracking",
             "Country- and market-level compliance view",
             "Open findings and action list",
-            "Document preparation and output pack tracking",
+            "Document preparation and reporting pack tracking",
             "Management dashboard, prioritisation and status monitoring"
           ],
           "screenshotAlt": "Packaging Compliance Tool management dashboard and compliance overview",
-          "heroText": "Packaging Compliance Tool helps teams govern packaging components, materials, market-specific data needs, and compliance checkpoints in one practical workspace.",
+          "heroText": "Packaging Compliance Tool helps teams govern packaging components, materials, market-specific data needs, and compliance checkpoints in one practical workspace",
           "solves": [
-            "Packaging data is fragmented across suppliers, materials, and market rules.",
-            "Checkpoints need clear notes and ownership as requirements evolve.",
-            "Teams need concise reporting outputs for review cycles."
+            "Packaging data is fragmented across suppliers, materials, and market rules",
+            "Checkpoints need clear notes and ownership as requirements evolve",
+            "Teams need concise reports for review cycles"
           ],
           "capabilities": [
             {
               "title": "Packaging data set",
-              "description": "Consolidate components, materials, and supplier inputs in one governed structure."
+              "description": "Consolidate components, materials, and supplier inputs in one governed structure"
             },
             {
               "title": "Compliance checkpoints",
-              "description": "Track notes, decisions, and evidence against each control point."
+              "description": "Track notes, decisions, and evidence against each control point"
             },
             {
               "title": "Summary reporting",
-              "description": "Produce clear summaries for internal alignment and external requests."
+              "description": "Produce clear summaries for internal alignment and external requests"
             }
           ],
           "howItWorks": [
             {
               "title": "Model the packaging scope",
-              "description": "Define components, materials, and market-specific obligations."
+              "description": "Define components, materials, and market-specific obligations"
             },
             {
               "title": "Run checks and capture notes",
-              "description": "Record decisions, gaps, and evidence links as the dataset matures."
+              "description": "Record decisions, gaps, and evidence links as the dataset matures"
             },
             {
-              "title": "Prepare outputs",
-              "description": "Package summaries for review meetings and reporting steps."
+              "title": "Prepare reports",
+              "description": "Package summaries for review meetings and reporting steps"
             }
           ],
           "whoItsFor": [
@@ -2353,7 +2352,7 @@
           "outputs": [
             "Packaging data set views",
             "Compliance checkpoint notes",
-            "Summary reporting outputs"
+            "Summary reporting packs"
           ]
         }
       }
@@ -2361,7 +2360,7 @@
     "workflows": {
       "eyebrow": "Execution patterns",
       "title": "Structured digital support across data, calculations, and reporting",
-      "description": "Structured workflows support data collection, controls, calculations, and reporting preparation in a traceable, manageable way.",
+      "description": "Structured workflows support data collection, controls, calculations, and reporting preparation in a traceable, manageable way",
       "c1": "Data collection",
       "c2": "Traceability",
       "c3": "Calculation and scenarios",
@@ -2371,7 +2370,7 @@
     },
     "consultingSoftware": {
       "title": "Digital support for more traceable advisory workflows",
-      "description": "Digital workspaces clarify ownership, controls, and evidence so advisory work stays practical, traceable, and straightforward to run with your teams."
+      "description": "Digital workspaces clarify ownership, controls, and evidence so advisory work stays practical, traceable, and straightforward to run with your teams"
     },
     "detail": {
       "backToSoftware": "Back To Software Solutions",
@@ -2380,17 +2379,17 @@
         "keyCapabilities": "Key capabilities",
         "howItWorks": "Core workflow",
         "whoItsFor": "Who it is for",
-        "outputs": "Outputs"
+        "outputs": "Results"
       },
-      "whoSupportingNote": "Digital infrastructure complements advisory: it keeps data and evidence workflows manageable—not a substitute for expert judgement.",
+      "whoSupportingNote": "Digital infrastructure complements advisory: it keeps data and evidence workflows manageable—not a substitute for expert judgement",
       "finalCta": {
         "title": "Let’s align the digital scope",
-        "description": "Let’s review your use-case, data reality and the right access model."
+        "description": "Let’s review your use-case, data reality and the right access model"
       }
     },
     "finalCta": {
       "title": "Let’s Define The Right Digital Setup For Your Needs",
-      "description": "Let’s assess your compliance requirements, data structure, and operational priorities together to define the right digital workflow for your organization.",
+      "description": "Let’s assess your compliance requirements, data structure, and operational priorities together to define the right digital workflow for your organization",
       "primaryCta": "Book A Call",
       "secondaryCta": "Contact Us"
     }
@@ -2398,7 +2397,7 @@
   "aboutPage": {
     "meta": {
       "title": "About",
-      "description": "ANKA provides sustainability consultancy with a regulatory and compliance lens. We build defensible evidence, accountable ownership, and workable delivery systems across reporting, carbon, product data, and supply chain requirements—strengthened where relevant by software-enabled workflows."
+      "description": "ANKA provides sustainability consultancy with a regulatory and compliance lens. We build defensible evidence, accountable ownership, and workable structures across reporting, carbon, product data, and supply chain requirements—strengthened where relevant by software-enabled workflows."
     },
     "hero": {
       "eyebrow": "About ANKA",
@@ -2438,7 +2437,7 @@
     },
     "positioning": {
       "eyebrow": "Our position",
-      "title": "European perspective with practical delivery maturity",
+      "title": "European perspective with practical execution maturity",
       "text": "Through a Netherlands-anchored company structure and strong Türkiye operations, ANKA works with European market expectations alongside the realities of industrial implementation. The aim is to make regulation, data, evidence, and compliance more manageable for manufacturers, suppliers, and exporters.",
       "c1": {
         "title": "European market perspective",
@@ -2461,7 +2460,7 @@
       "body2": "What matters most to us is that organisations can see what must be done, why it matters and how it can be sustained internally. We do not stop at explaining regulatory expectations; we organise data, evidence, responsibilities and process steps so the work becomes usable inside the organisation.",
       "body3": "Nearly 20 years across sustainability, carbon management, verification, LCA, EPD and EU compliance processes makes it natural to keep technical rigour and operational reality in the same conversation.",
       "name": "Burcu Şimşek",
-      "quote": "At ANKA we do not want to stop at delivering a report or a compliance file. We want organisations to see sustainability and compliance topics more clearly, anchor decisions in data and keep the momentum inside the organisation.\n\nThat is why technical accuracy and practical usability carry equal weight for us. We tie regulation, data and evidence structures to day-to-day operations—so outcomes are more reliable, defensible and genuinely useful.",
+      "quote": "At ANKA we do not want to stop at preparing a report or a compliance file. We want organisations to see sustainability and compliance topics more clearly, anchor decisions in data and keep the momentum inside the organisation.\n\nThat is why technical accuracy and practical usability carry equal weight for us. We tie regulation, data and evidence structures to day-to-day operations—so outcomes are more reliable, defensible and genuinely useful.",
       "stats": [
         { "headline": "20+ Years Of Expert Experience" },
         { "headline": "EU And Türkiye Regulatory Perspective" },
@@ -2538,7 +2537,7 @@
       },
       "c4": {
         "title": "Digital support when it earns its place",
-        "body": "When tools clearly improve data, traceability and control, we fold them into the delivery model—never as decoration."
+        "body": "When tools clearly improve data, traceability and control, we fold them into the working model—never as decoration."
       }
     },
     "companyDetails": {
@@ -2579,8 +2578,8 @@
       "engineering": "Engineering",
       "softwareConsulting": "Software consultancy"
     },
-    "team": "Our trainers, consultants, and auditors combine deep subject expertise with disciplined field and process judgement—turning technical rigour into manageable workflows and usable outputs.",
-    "closing": "Contact us to learn more about ANKA and explore a delivery structure that fits your priorities.",
+    "team": "Our trainers, consultants, and auditors combine deep subject expertise with disciplined field and process judgement—turning technical rigour into manageable workflows and usable results.",
+    "closing": "Contact us to learn more about ANKA and explore a working structure that fits your priorities.",
     "trust": {
       "aria": "Trust signals",
       "item1": "EU regulatory perspective",
@@ -2594,7 +2593,7 @@
       "item1Description": "We clarify scope and sequencing—aligning effort with risk, timelines, and regulatory expectations.",
       "item2Title": "We build a workable reporting and compliance structure",
       "item2Description": "We establish ownership, control points, and evidence logic—so teams can run a repeatable workflow, not ad hoc firefighting.",
-      "item3Title": "We translate technical work into decision-ready outputs",
+      "item3Title": "We translate technical work into decision-ready results",
       "item3Description": "We connect carbon, product evidence, and product data to the decisions, actions, and disclosures teams need to make.",
       "item4Title": "We strengthen process discipline with software where needed",
       "item4Description": "We make collection, tracking, and visibility more manageable through software-enabled workflows where they add real leverage."
@@ -2608,15 +2607,15 @@
       },
       "structuring": {
         "title": "Structuring",
-        "description": "We define scope, evidence needs, and the delivery model."
+        "description": "We define scope, evidence needs, and the working model."
       },
       "delivery": {
         "title": "Implementation and progress",
-        "description": "We manage delivery through concrete outputs, a clear flow, and steady progress."
+        "description": "We manage execution through concrete results, a clear flow, and steady progress."
       },
       "ongoingSupport": {
         "title": "Ongoing support",
-        "description": "Where needed, we help sustain implementation after the first delivery wave."
+        "description": "Where needed, we help sustain implementation after the first project phase."
       }
     },
     "why": {
@@ -2642,93 +2641,6 @@
       "secondaryCta": "Explore Services"
     }
   },
-  "partnersPage": {
-    "meta": {
-      "title": "Partners",
-      "description": "ANKA brings complementary expertise into sustainability and compliance programmes through a small network of selected partners."
-    },
-    "hero": {
-      "eyebrow": "Partners",
-      "title": "Partnerships for verification, compliance, and digital product data",
-      "description": "When a programme genuinely needs it, we work alongside selected partners—covering verification, certification readiness, digital product data, traceability and product passports—while keeping ANKA’s advisory ownership clean and explicit.",
-      "primaryCta": "Book A Call",
-      "secondaryCta": "Explore Services",
-      "panel": {
-        "eyebrow": "",
-        "title": "Collaboration Framework",
-        "description": "Our partner approach helps organisations address sustainability, compliance, verification and digital product data needs in a more coordinated and practical structure.",
-        "items": [
-          "Complementary Expertise",
-          "Verification And Trust",
-          "Digital Product Data",
-          "Market Readiness"
-        ]
-      }
-    },
-    "ecosystem": {
-      "eyebrow": "Partner Ecosystem",
-      "title": "Complementary depth in verification and digital product data",
-      "description": "No two scopes are identical. When certification rigour, evidence preparation or DPP-related product data needs an extra pair of hands, we bring partners in at the right moment—always bounded, reviewable and consistent with ANKA’s consulting lead."
-    },
-    "partners": {
-      "meva": {
-        "name": "Meva Global Certification Services B.V.",
-        "logoSrc": "/partners/meva-global-logo.png",
-        "initials": "MG",
-        "category": "Verification, certification and conformity assessment",
-        "description": "Meva Global Certification Services B.V. works with us on technical preparation and evidence files, drawing on deep expertise in verification, certification and conformity assessment. We collaborate closely wherever verification readiness, documentation structure and market-facing assurance need to be rock-solid.",
-        "focus": [
-          "Hands-on verification and certification depth",
-          "Joint evidence-file and technical preparation work",
-          "Market confidence built through sound conformity practice"
-        ],
-        "websiteCta": "Visit Website",
-        "websiteUrl": "https://www.mevaglobalcertification.com"
-      },
-      "beyond": {
-        "name": "Beyond Barcode",
-        "logoSrc": "/partners/beyond-barcode-logo.png",
-        "initials": "BB",
-        "category": "Digital Product Passport, product data and value-chain compliance",
-        "description": "Beyond Barcode is the technology side we bring in for Digital Product Passports and serious product-data programmes. When complex value chains need EU-grade structuring, sharing and governance, we pair ANKA’s advisory work with its digital product-data infrastructure.",
-        "focus": [
-          "Digital Product Passport data structure",
-          "Product data management across complex value chains",
-          "Compliant product data submission to authorities",
-          "Digital traceability with reduced operational burden"
-        ],
-        "websiteCta": "Visit Website",
-        "websiteUrl": "https://www.beyondbarcode.com/"
-      }
-    },
-    "model": {
-      "eyebrow": "Collaboration Model",
-      "title": "We bring partners into the programme when the project truly needs them",
-      "intro": "Every collaboration is shaped around your scope, technical demands and priorities. ANKA owns the advisory relationship end-to-end; partner expertise lands only where it genuinely belongs—and only at the moments that matter.",
-      "s1": {
-        "title": "Clarify The Need",
-        "body": "We decide together which specialist threads need to be part of the delivery."
-      },
-      "s2": {
-        "title": "Match The Scope",
-        "body": "We pair advisory, verification, digital product-data or technical-support needs with the partner best suited to that slice of work."
-      },
-      "s3": {
-        "title": "Separate Roles And Responsibilities",
-        "body": "Advisory, technical preparation, verification and digital-support roles stay explicit so accountability never blurs."
-      },
-      "s4": {
-        "title": "Coordinate The Work",
-        "body": "We orchestrate a cleaner, more traceable workflow around what your organisation actually needs."
-      }
-    },
-    "finalCta": {
-      "title": "Let’s choose the right expertise mix for your programme",
-      "description": "Bring your sustainability, compliance, verification or digital product-data questions—we will map the advisory lane and any partner involvement transparently.",
-      "primaryCta": "Book A Call",
-      "secondaryCta": "Contact Us"
-    }
-  },
   "contactPage": {
     "meta": {
       "title": "Contact",
@@ -2742,7 +2654,7 @@
       "secondaryCta": "Book A Call",
       "companyCardEyebrow": "Company Information",
       "companyName": "ANKA Sustainability Consulting B.V.",
-      "companyText": "Sustainability, compliance, product data and digital workflow advisory—Utrecht-based, with strong Türkiye delivery capacity.",
+      "companyText": "Sustainability, compliance, product data and digital workflow advisory—Utrecht-based, with strong project capacity in Türkiye.",
       "emailLabel": "Email",
       "linkedinLabel": "LinkedIn",
       "officesCardEyebrow": "Offices",
@@ -2943,7 +2855,7 @@
         "description": "EU developments and buyer expectations read alongside sector practice."
       },
       "c4": {
-        "title": "Digital-enabled delivery",
+        "title": "Digital-enabled execution",
         "description": "Targeted digital support where it strengthens data and reporting readiness."
       }
     },
@@ -3021,7 +2933,7 @@
       },
       "s4": {
         "title": "Move to action",
-        "body": "Turn the reading into an actionable, internal delivery plan you can run."
+        "body": "Turn the reading into an actionable, internal implementation plan you can run."
       }
     },
     "finalCta": {
@@ -3034,7 +2946,7 @@
   "insightsPage": {
     "meta": {
       "title": "Insights",
-      "description": "Curated perspectives from ANKA on regulation, reporting, product sustainability, compliance, and software-supported delivery."
+      "description": "Curated perspectives from ANKA on regulation, reporting, product sustainability, compliance, and software-supported ways of working."
     },
     "hero": {
       "eyebrow": "Insights",
@@ -3051,14 +2963,14 @@
           "title": "Where To Begin With CSRD And Double Materiality Readiness",
           "description": "Foundational preparation steps to start corporate reporting in a more robust, traceable and manageable way.",
           "cta": "Read the resource",
-          "body": "CSRD readiness is not only about producing a report. If you don’t clarify what is material, which boundaries apply, and what evidence will support decisions, the process becomes unmanageable.\n\nA strong starting frame:\n- Clarify scope and expectations (ESRS, stakeholders, boundaries)\n- Treat double materiality as a decision logic—not a checklist\n- Design data ownership and evidence flow early\n\nThe common failure mode is running analysis and data/documentation as separate tracks. ANKA’s approach ties materiality logic to a workable data structure and delivery model."
+          "body": "CSRD readiness is not only about producing a report. If you don’t clarify what is material, which boundaries apply, and what evidence will support decisions, the process becomes unmanageable.\n\nA strong starting frame:\n- Clarify scope and expectations (ESRS, stakeholders, boundaries)\n- Treat double materiality as a decision logic—not a checklist\n- Design data ownership and evidence flow early\n\nThe common failure mode is running analysis and data/documentation as separate tracks. ANKA’s approach ties materiality logic to a workable data structure and working model."
         },
         "cbamCost": {
           "category": "Carbon",
           "title": "How To Structure Data And Financial Impact Readiness For CBAM",
           "description": "A controlled preparation frame for reporting and for financial logic, data quality and supplier information—not disconnected spreadsheets.",
           "cta": "Read the resource",
-          "body": "CBAM preparation has two layers: (1) data and methodology discipline for embedded emissions, and (2) visibility that translates exposure into management language.\n\nTo structure it well:\n- Standardize product/installation splits and methodology choices\n- Manage supplier submissions with format, quality, and traceability controls\n- Make default-value boundaries explicit and governed\n- Link emissions outputs to financial impact through scenarios\n\nThe goal is not “last-minute data chasing” during reporting windows, but a controlled, repeatable calculation and decision-support flow."
+          "body": "CBAM preparation has two layers: (1) data and methodology discipline for embedded emissions, and (2) visibility that translates exposure into management language.\n\nTo structure it well:\n- Standardize product/installation splits and methodology choices\n- Manage supplier submissions with format, quality, and traceability controls\n- Make default-value boundaries explicit and governed\n- Link emissions results to financial impact through scenarios\n\nThe goal is not “last-minute data chasing” during reporting windows, but a controlled, repeatable calculation and decision-support flow."
         },
         "dppPrep": {
           "category": "Product",
@@ -3072,7 +2984,7 @@
           "title": "How Product And Packaging Data Expectations Are Changing With PPWR",
           "description": "Why product and packaging information in European markets is moving toward measurable, evidence-led disclosure.",
           "cta": "Read the resource",
-          "body": "With PPWR, packaging becomes more than design or cost—it becomes a data, declaration, and compliance obligation.\n\nPractical implications:\n- Linking packaging composition and material data to the product level\n- Translating obligations into concrete data fields\n- Making fee/charge logic visible and traceable\n\nThat’s why organizations need a structure that manages packaging inventory together with compliance logic and decision-support outputs."
+          "body": "With PPWR, packaging becomes more than design or cost—it becomes a data, declaration, and compliance obligation.\n\nPractical implications:\n- Linking packaging composition and material data to the product level\n- Translating obligations into concrete data fields\n- Making fee/charge logic visible and traceable\n\nThat’s why organizations need a structure that manages packaging inventory together with compliance logic and decision-support results."
         },
         "scope3Suppliers": {
           "category": "Supply chain",
@@ -3084,9 +2996,9 @@
         "reportingWorkflow": {
           "category": "Digital working",
           "title": "Why A Digital Working Space Matters In Sustainability Reporting",
-          "description": "The difference a structured workspace can make to progress, visibility, evidence logic and quality of delivery.",
+          "description": "The difference a structured workspace can make to progress, visibility, evidence logic and quality of execution.",
           "cta": "Read the resource",
-          "body": "Reporting projects fall apart when data ownership, revision control, evidence links, and progress tracking are weak.\n\nA digital workspace strengthens:\n- Data collection and responsibility tracking\n- Control steps and a traceable audit trail\n- Repeatable reporting flows and quality standards\n\nDigital tools are not meant to replace consulting—they should make the delivery model more controlled and defensible."
+          "body": "Reporting projects fall apart when data ownership, revision control, evidence links, and progress tracking are weak.\n\nA digital workspace strengthens:\n- Data collection and responsibility tracking\n- Control steps and a traceable audit trail\n- Repeatable reporting flows and quality standards\n\nDigital tools are not meant to replace consulting—they should make the working model more controlled and defensible."
         }
       }
     },
@@ -3118,7 +3030,7 @@
       },
       "use": {
         "title": "How we use information",
-        "body": "We use this information to respond to enquiries, maintain the site, and improve how we deliver consultancy and software-supported services—consistent with a legitimate business relationship and proportionate to the purpose."
+        "body": "We use this information to respond to enquiries, maintain the site, and improve how we provide consultancy and software-supported services—consistent with a legitimate business relationship and proportionate to the purpose."
       },
       "contact": {
         "title": "Contact",
@@ -3168,7 +3080,7 @@
       "eyebrow": "Legal",
       "title": "Legal Notice"
     },
-    "intro": "This website is operated by ANKA Sustainability Consulting B.V. It presents our sustainability consultancy services and software-supported delivery capabilities in a consultancy-led model.",
+    "intro": "This website is operated by ANKA Sustainability Consulting B.V. It presents our sustainability consultancy services and software-supported service capabilities in a consultancy-led model.",
     "companyBlock": {
       "title": "Registered office"
     },
@@ -3225,7 +3137,7 @@
       },
       "tables": {
         "risksTitle": "Compliance risks (foundation)",
-        "risksSubtitle": "Findings are structured outputs of the rule framework. PPWR logic will be added iteratively.",
+        "risksSubtitle": "Findings are structured results of the rule framework. PPWR logic will be added iteratively.",
         "scenariosTitle": "Scenario comparison",
         "scenariosSubtitle": "Compare baseline vs alternative packaging and capture decision notes.",
         "viewAll": "View all",
@@ -3262,7 +3174,7 @@
         },
         "audit": {
           "title": "Audit-ready mapping",
-          "description": "Prepare exportable, customer/importer-ready responsibility output packs."
+          "description": "Prepare exportable, customer/importer-ready responsibility reporting packs."
         }
       },
       "table": {
@@ -3299,12 +3211,12 @@
       },
       "table": {
         "title": "Scenarios",
-        "subtitle": "Weight delta is computed today; compliance/documentation delta slots are wired for PPWR rule output."
+        "subtitle": "Weight delta is computed today; compliance/documentation delta slots are wired for PPWR rule results."
       }
     },
     "technicalFile": {
       "title": "Technical File",
-      "subtitle": "Track technical documentation readiness per SKU. Evidence and rule outputs contribute to a readiness view.",
+      "subtitle": "Track technical documentation readiness per SKU. Evidence and rule results contribute to a readiness view.",
       "kpis": {
         "total": "SKUs tracked",
         "ready": "Ready",

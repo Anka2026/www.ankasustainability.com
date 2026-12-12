@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   ArrowRight,
   Check,
@@ -9,9 +8,8 @@ import {
 } from "lucide-react";
 
 import { AppButton } from "@/components/ui/app-button";
-import { AgriClimateProductScreenshot } from "@/components/software/agri-climate-product-screenshot";
 import { CbamComplianceConsoleProductVisual } from "@/components/software/cbam-compliance-console-product-visual";
-import { EudrProductScreenshot } from "@/components/software/eudr-product-screenshot";
+import { FlagshipMock } from "@/components/software/mocks/flagship-mock";
 import { SoftwareModulePreviewPanel } from "@/components/software/software-module-preview-panel";
 import { Container } from "@/components/container";
 import { SectionHeading } from "@/components/section-heading";
@@ -37,11 +35,8 @@ import {
   softwareDetailWorkflowCardClassName,
   softwareDetailWorkflowStepBadgeClassName,
 } from "@/lib/software-product-detail-classes";
-import {
-  CBAM_CALCULATION_ENGINE_DASHBOARD_SRC,
-  getSoftwareDashboardImageSrc,
-} from "@/lib/software-visual-assets";
-
+import { isSoftwareFlagshipSlug } from "@/lib/software-flagship";
+import { getSoftwareDashboardImageSrc } from "@/lib/software-visual-assets";
 type TranslatorLike = IntlTranslator & ((key: string) => string);
 
 type Capability = Readonly<{ title: string; description: string }>;
@@ -108,6 +103,16 @@ function ProductHeroVisual({
   const previewBadge = t("portfolio.previewBadge");
   const imageSrc = getSoftwareDashboardImageSrc(model.slug);
 
+  if (isSoftwareFlagshipSlug(model.slug)) {
+    return (
+      <div className="w-full max-w-6xl">
+        <div className="overflow-hidden rounded-2xl bg-white shadow-[0_34px_90px_-48px_rgba(15,23,42,0.55)] ring-1 ring-slate-900/[0.06]">
+          <FlagshipMock t={t} slug={model.slug} priority={priority} />
+        </div>
+      </div>
+    );
+  }
+
   if (model.slug === "cbam-compliance-console") {
     return (
       <CbamComplianceConsoleProductVisual
@@ -115,53 +120,6 @@ function ProductHeroVisual({
         priority={priority}
         className="w-full max-w-2xl lg:max-w-none xl:max-w-[min(100%,36rem)]"
       />
-    );
-  }
-
-  if (model.slug === "agri-climate-platform") {
-    return (
-      <div className="w-full max-w-5xl">
-        <AgriClimateProductScreenshot alt={model.screenshotAlt} priority={priority} />
-      </div>
-    );
-  }
-
-  if (model.slug === "eudr-due-diligence-traceability") {
-    return (
-      <div className="w-full max-w-5xl">
-        <EudrProductScreenshot alt={model.screenshotAlt} priority={priority} />
-        {model.visualCaption ? (
-          <p className="mx-auto mt-3 max-w-3xl text-pretty text-center text-xs leading-relaxed text-muted-foreground sm:text-sm">
-            {model.visualCaption}
-          </p>
-        ) : null}
-      </div>
-    );
-  }
-
-  if (model.slug === "cbam-calculation-engine") {
-    return (
-      <div className="w-full max-w-5xl">
-        <div className="overflow-hidden rounded-3xl border border-slate-200/75 bg-gradient-to-b from-slate-50/40 to-white p-1 shadow-[0_26px_70px_-44px_rgba(15,23,42,0.36)] ring-1 ring-inset ring-slate-900/[0.035] sm:p-1.5">
-          <div className="flex w-full justify-center rounded-2xl bg-white px-1 py-2 sm:px-2 sm:py-2.5">
-            <Image
-              src={CBAM_CALCULATION_ENGINE_DASHBOARD_SRC}
-              alt={model.screenshotAlt}
-              width={1920}
-              height={1080}
-              quality={100}
-              className="h-auto w-full max-h-[min(72vh,44rem)] object-contain object-center sm:max-h-[min(72vh,48rem)]"
-              sizes="(max-width: 1024px) 100vw, min(896px, 90vw)"
-              priority={priority}
-            />
-          </div>
-        </div>
-        {model.visualCaption ? (
-          <p className="mx-auto mt-3 max-w-3xl text-pretty text-center text-xs leading-relaxed text-muted-foreground sm:text-sm">
-            {model.visualCaption}
-          </p>
-        ) : null}
-      </div>
     );
   }
 

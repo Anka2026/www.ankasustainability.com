@@ -182,7 +182,7 @@ const EN: Bundle = {
     },
     {
       title: "EPD preparation",
-      body: "We deliver LCA reporting and EPD file preparation aligned with EN 15804 and the applicable PCR.",
+      body: "We provide LCA reporting and EPD file preparation aligned with EN 15804 and the applicable PCR.",
     },
     {
       title: "Product carbon footprint",

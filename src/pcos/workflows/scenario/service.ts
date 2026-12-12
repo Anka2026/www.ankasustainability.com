@@ -29,7 +29,7 @@ export function compareScenario(params: {
     weightDeltaGrams,
     weightDeltaPct,
     complianceDeltaSummary:
-      "Compliance delta is reserved for rule-engine output (PPWR-first). This foundation wires the comparison slot without hard-coded legal logic.",
+      "Compliance delta is reserved for rule-engine results (PPWR-first). This foundation wires the comparison slot without hard-coded legal logic.",
     documentationDeltaSummary:
       "Documentation delta is derived from evidence coverage changes; this foundation reserves a structured slot for it.",
   };

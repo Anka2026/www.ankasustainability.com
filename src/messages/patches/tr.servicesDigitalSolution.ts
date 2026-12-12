@@ -5,7 +5,7 @@ export const trServicesDigitalSolutionPatch: JsonObject = {
     overview: {
       eyebrow: "Hizmet yaklaşımımız",
       title: "Regülasyon yoğunluğunu, ekiplerinizin sürdürebileceği net bir çalışma ritmine dönüştürürüz",
-      text: "Karbon, ESG, ürün, tedarik zinciri ve pazar odaklı programlarda öncelikleri, veri sahipliğini, kanıt disiplinini ve uygulanabilir iş akışlarını birbirine bağlarız; böylece beklentiler değiştikçe sürdürülebilirlik çalışması izlenebilir, savunulabilir ve yönetilebilir kalır.",
+      text: "Karbon yönetimi, ESG, ürün, tedarik zinciri ve pazar odaklı programlarda öncelikleri, veri sahipliğini, kanıt disiplinini ve uygulanabilir iş akışlarını birbirine bağlarız; böylece beklentiler değiştikçe sürdürülebilirlik çalışması izlenebilir, savunulabilir ve yönetilebilir kalır.",
       strip: [
         { title: "Kapsam ve öncelik" },
         { title: "Veri sahipliği" },
@@ -24,7 +24,7 @@ export const trServicesDigitalSolutionPatch: JsonObject = {
       previewBadge: "Dijital destek",
       modules: {
         cbam: {
-          title: "CBAM Hesaplama ve Uyum Operasyonunu Birlikte Yönetin",
+          title: "CBAM (SKDM) Hesaplama ve Uyum Operasyonunu Birlikte Yönetin",
           description:
             "CBAM çalışmalarında yalnızca hesaplama yapmak yeterli değildir; ürün, tesis, tedarikçi verisi, kanıt dosyası ve beyan hazırlığı aynı çalışma düzeninde yönetilmelidir. Calculation Engine hesaplama tarafını, Compliance Console ise tedarikçi veri akışı ve uyum operasyonunu destekler.",
           submodules: [

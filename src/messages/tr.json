@@ -12,7 +12,6 @@
     "services": "Hizmetler",
     "software": "Yazılım Çözümleri",
     "sectors": "Sektörel Uzmanlık",
-    "partners": "Çözüm Ortaklarımız",
     "insights": "Kaynaklar",
     "contact": "İletişim"
   },
@@ -48,7 +47,7 @@
       },
       "carbonClimate": {
         "i1": "Kurumsal karbon ayak izi",
-        "i2": "CBAM",
+        "i2": "CBAM (SKDM)",
         "i3": "Kapsam 1–2–3",
         "i4": "SBTi hazırlığı"
       },
@@ -148,7 +147,7 @@
       "items": [
         "20+ Yıl Uzmanlık Deneyimi",
         "AB ve Türkiye Regülasyonlarına Entegre Yaklaşım",
-        "CBAM, CSRD, LCA, EPD, PPWR ve DPP Odaklı Proje Altyapısı",
+        "CBAM (SKDM), CSRD, LCA, EPD, PPWR ve DPP Odaklı Proje Altyapısı",
         "Danışmanlık + Dijital Çözüm Geliştirme Kapasitesi"
       ]
     },
@@ -156,9 +155,9 @@
       "title": "Uygulamadan Gelen Uzmanlık",
       "subtitle": "Regülasyon, veri ve ürün uyumu alanlarında sahadaki ihtiyaçlardan beslenen anonim çalışma örnekleri.",
       "c1": {
-        "title": "CBAM Hazırlık ve Tedarikçi Veri Yönetimi",
+        "title": "CBAM (SKDM) Hazırlık ve Tedarikçi Veri Yönetimi",
         "body": "Metal ve otomotiv tedarik zincirlerinde ürün bazlı emisyon verilerinin toplanması, metodolojik kontrolü ve raporlama akışının daha izlenebilir bir yapıda kurgulanmasına yönelik teknik çalışma.",
-        "linkAria": "CBAM Hazırlık ve Tedarikçi Veri Yönetimi hizmetini inceleyin"
+        "linkAria": "CBAM (SKDM) Hazırlık ve Tedarikçi Veri Yönetimi hizmetini inceleyin"
       },
       "c2": {
         "title": "LCA & EPD Teknik Proje Kurgusu",
@@ -181,7 +180,7 @@
       },
       "c2": {
         "title": "Karbon, İklim ve Dekarbonizasyon",
-        "body": "GHG Protocol envanterleri, ISO 14064-1 kurumsal ayak izi, ISO 14067 ürün karbonu, CBAM raporlaması ve azaltım önceliklerini; yöntem, varsayım ve kanıtın savunulabilir kalması için birlikte düzenleriz."
+        "body": "GHG Protocol envanterleri, ISO 14064-1 kurumsal karbon ayak izi, ISO 14067 ürün karbon ayak izi, CBAM (SKDM) raporlaması ve azaltım önceliklerini; yöntem, varsayım ve kanıtın savunulabilir kalması için birlikte düzenleriz."
       },
       "c3": {
         "title": "Ürün Sürdürülebilirliği, LCA ve EPD",
@@ -206,11 +205,11 @@
     },
     "software": {
       "eyebrow": "Dijital destek",
-      "title": "ANKA Yazılım Portföyü ve Dijital Çalışma Alanları",
-      "description": "Seçili ANKA yazılım ürünleri; veri, uyum ve izlenebilirlikte danışmanlığı daha yönetilebilir, tekrarlanabilir ve savunulabilir kılmak için tasarlanmıştır.",
+      "title": "ANKA Yazılım Portföyü Ve Dijital Çalışma Alanları",
+      "description": "Seçili ANKA yazılım ürünleri; veri, uyum ve izlenebilirlikte danışmanlığı daha yönetilebilir, tekrarlanabilir ve savunulabilir kılmak için tasarlanmıştır",
       "cta": "Yazılım Çözümlerimizi İnceleyin",
-      "portfolioTitle": "Veri ve uyum süreçleri için dijital destek",
-      "portfolioSupport": "Beş çekirdek çözüm; Avrupa uyum ve operasyon gerçeklerine göre hizalanır ve danışmanlık çalışma modelinizle aynı ritimde ilerler.",
+      "portfolioTitle": "Veri Ve Uyum Süreçleri İçin Dijital Destek",
+      "portfolioSupport": "Beş ana çözüm; Avrupa uyum ve operasyon gerçeklerine göre hizalanır ve danışmanlık çalışma modelinizle aynı ritimde ilerler",
       "items": [
         "CBAM Calculation Engine",
         "Agri-Climate Platform",
@@ -316,7 +315,7 @@
         },
         "carbonClimate": {
           "title": "Karbon, İklim ve Dekarbonizasyon",
-          "body": "Kurumsal ve ürün karbon ayak izi, SKDM/CBAM, su ayak izi ve iklim riski çalışmalarında veri sınırı, metodoloji ve raporlama hazırlığını birlikte kuruyoruz. Dekarbonizasyon yol haritası ve azaltım önceliklerini operasyon ve yatırım kararlarıyla hizalıyoruz."
+          "body": "Kurumsal ve ürün karbon ayak izi, CBAM (SKDM), su ayak izi ve iklim riski çalışmalarında veri sınırını, metodolojiyi ve raporlama hazırlığını birlikte kuruyoruz. Dekarbonizasyon yol haritası ile azaltım önceliklerini operasyon ve yatırım kararlarına bağlarız."
         },
         "productCircularity": {
           "title": "Ürün Sürdürülebilirliği, LCA ve EPD",
@@ -324,7 +323,7 @@
         },
         "regulatorySupplyChain": {
           "title": "AB Regülasyonları ve Tedarik Zinciri Uyumu",
-          "body": "PPWR, ESPR, EUDR, CSDDD, REACH ve alıcı veri talepleri için tedarik zinciri verisini, menşe ve izlenebilirlik kayıtlarını kontrol edilebilir bir uyum ritmine taşıyoruz. Green claims ve pazar beyanlarında kanıt ve açıklama düzenini güçlendiriyoruz."
+          "body": "PPWR, ESPR, EUDR, CSDDD, REACH ve alıcı veri talepleri için tedarik zinciri verisini, menşe ve izlenebilirlik kayıtlarını kontrol edilebilir bir uyum ritmine taşıyoruz. Yeşil beyanlar ve pazar iddialarında kanıt ile açıklama düzenini güçlendiriyoruz."
         },
         "sustainableFinance": {
           "title": "Pazar ve Paydaş Hazırlığı",
@@ -367,7 +366,7 @@
       },
       "finalCta": {
         "title": "Bu Hizmeti Kurumunuz İçin Netleştirelim",
-        "description": "İhtiyacınıza uygun kapsamı, veri gerekliliklerini, teknik çıktıları ve uygulama adımlarını birlikte değerlendirelim."
+        "description": "İhtiyacınıza uygun kapsamı, veri gerekliliklerini, teknik sonuçları ve uygulama adımlarını birlikte değerlendirelim."
       },
       "services": {
         "reportingEsg": {
@@ -375,7 +374,7 @@
           "whyMatters": "Avrupa’da disclosure beklentileri hızla sıkılaşıyor. Kapsam, veri sahipliği ve kanıt mantığı netleşmeden raporlama; kontrollü bir uyum sistemi yerine son dakika anlatı üretimine dönüşür.",
           "deliverables": [
             "CSRD/ESRS beklentileriyle uyumlu kapsam ve önemlilik çerçevesi",
-            "Disclosure için veri sözlüğü, sahiplik modeli ve kanıt haritalaması",
+            "Açıklama için veri sözlüğü, sahiplik modeli ve kanıt haritalaması",
             "Denetime hazır dokümantasyon yapısı ve gözden geçirme ritmi"
           ],
           "howWeWorkSteps": [
@@ -386,14 +385,14 @@
           ],
           "outputs": [
             "Hazırlık ve gap değerlendirmesi",
-            "Disclosure mimarisi ve raporlama planı",
+            "Açıklama yapısı ve raporlama planı",
             "Veri şablonları ve kanıt kaydı",
             "Denetime hazır anlatı ve teknik ekler"
           ],
           "whoFor": [
             "CSRD/ESRS raporlamasına hazırlanan Avrupa odaklı kurumlar",
             "Sahiplik ve kanıt disiplini kurmak isteyen grup yapıları",
-            "Disclosure sürecini koordine eden sürdürülebilirlik ve finans ekipleri"
+            "Açıklama sürecini koordine eden sürdürülebilirlik ve finans ekipleri"
           ],
           "whoForNote": "Raporlamayı tek seferlik doküman sprinti olmaktan çıkarıp yönetilebilir, denetlenebilir bir çalışma sistemine dönüştürürüz.",
           "relatedToolsTitle": "Değer kattığı yerde iş akışı desteği",
@@ -579,7 +578,7 @@
                 "title": "Digital Product Passport Platform",
                 "body": "Kurumsal ve ürün verisinin ESRS sınıfı açıklamalar için yönetilebilir olması gerektiğinde, DPP platformu kayıtlar, izlenebilirlik ve iddia desteğini tek bir çerçevede toplar; ANKA raporlama danışmanlığınızla birlikte çalışır.",
                 "bullets": [
-                  "Daha net ürün veri ve kayıt mimarisi",
+                  "Daha net ürün veri ve kayıt yapısı",
                   "Açıklama çalışmalarını destekleyen izlenebilirlik ve kanıt mantığı",
                   "Ekiplerin raporlama hazırlığında hizalanması için tutarlı çalışma alanı"
                 ],
@@ -602,8 +601,8 @@
           "benchmark": {
             "hero": {
               "eyebrow": "Karbon, İklim ve Dekarbonizasyon",
-              "title": "Karbon yönetimi, CBAM ve iklim geçişi için danışmanlık",
-              "text": "ANKA; GHG Protocol ve ISO 14064-1 beklentileriyle sera gazı envanterlerini, ISO 14067 ile ürün bazlı karbon çalışmalarını, CBAM ve AB SKDM raporlama döngüsünü net veri sınırları ve hesaplama mantığı üzerinden düzenler. Pazarınız için anlamlıysa ISO 14046 su ayak izi çalışmalarını aynı çerçeveye alırız. Veri toplama, varsayım kayıtları ve rapor çıktıları teknik dosyada izlenebilir kalır; azaltım ve uyum adımlarını yönetim dilinde önceliklendirip operasyon ve yatırım kararlarıyla hizalarız.",
+              "title": "Karbon yönetimi, CBAM (SKDM) ve iklim geçişi için danışmanlık",
+              "text": "ANKA; GHG Protocol ve ISO 14064-1 beklentileriyle sera gazı envanterlerini, ISO 14067 ile ürün karbon ayak izi çalışmalarını, CBAM (SKDM) raporlama döngüsünü net veri sınırları ve hesaplama mantığı üzerinden düzenler. Pazarınız için anlamlıysa ISO 14046 su ayak izi çalışmalarını aynı çerçeveye alırız. Veri toplama, varsayım kayıtları ve rapor sonuçları teknik dosyada izlenebilir kalır; azaltım ve uyum adımlarını yönetim dilinde önceliklendirip operasyon ve yatırım kararlarına bağlarız.",
               "ctas": {
                 "primary": "Görüşme Planlayın",
                 "secondary": "İlgili Hizmetleri İnceleyin"
@@ -673,7 +672,7 @@
             },
             "support": {
               "title": "ANKA Nasıl Katkı Sağlar",
-              "intro": "Karbon ve CBAM çalışmalarını; veri, kanıt ve kontrol mantığıyla daha yönetilebilir, izlenebilir ve denetime hazırlanabilir bir yapıya taşırız.",
+              "intro": "Karbon yönetimi ve CBAM (SKDM) çalışmalarını veri, kanıt ve kontrol disipliniyle yönetilebilir, izlenebilir ve denetime hazır bir yapıya taşırız.",
               "cards": [
                 {
                   "title": "Kurumsal Sera Gazı Envanteri Yapısının Kurulması",
@@ -724,7 +723,7 @@
             "outputs": {
               "eyebrow": "TEKNİK ÇALIŞMA KURGUSU",
               "title": "Teknik Dosya ve Kanıt Kurgusu",
-              "intro": "Süreç sonunda yalnızca hesaplama sonucu değil; kurum içinde izlenebilir, açıklanabilir ve denetime hazırlanabilir bir veri, varsayım ve kanıt düzeni oluşur.",
+              "intro": "Süreç sonunda yalnızca hesap sonucu değil; kurum içinde izlenebilir, açıklanabilir ve denetime hazır bir veri, varsayım ve kanıt düzeni oluşur.",
               "items": [
                 "Sera Gazı Envanter Yapısı",
                 "Kapsam 1, Kapsam 2 ve İlgili Kapsam 3 Veri Çerçevesi",
@@ -809,14 +808,14 @@
             "Pratikte doğrulanabilir pazar dokümantasyon paketleri"
           ],
           "howWeWorkSteps": [
-            "Amaç/kapsamı ve ürün veri mimarisini tanımlarız",
+            "Amaç, kapsam ve ürün veri yapısını tanımlarız",
             "Veri setlerini kanıt disipliniyle toplar ve doğrularız",
-            "LCA/EPD çıktıları ve dokümantasyon paketlerini oluştururuz",
+            "LCA/EPD raporlarını ve dokümantasyon paketlerini oluştururuz",
             "Doğrulama ve alıcı/stakeholder incelemesine hazırlarız"
           ],
           "outputs": [
             "Ürün veri yapısı ve veri şablonları",
-            "LCA modeli ve hesaplama çıktıları",
+            "LCA modeli ve hesaplama sonuçları",
             "EPD girdileri ve doğrulama dosyası",
             "Ürün sürdürülebilirliği teknik dosyası"
           ],
@@ -1007,9 +1006,9 @@
               "noteShort": "Dijital araçlar danışmanlığın yerini almaz; veri ve kanıt akışını daha izlenebilir ve tutarlı kılar.",
               "card": {
                 "title": "Digital Product Passport Platform",
-                "body": "LCA, EPD ve ürün düzeyindeki çalışma; Dijital Ürün Pasaportu beklentileriyle uyumlu ürün verisi, teknik kayıtlar ve izlenebilirlikle tek bir mimaride tutulur; ANKA teknik dosya danışmanlığınızla aynı çizgide ilerletilir.",
+                "body": "LCA, EPD ve ürün düzeyindeki çalışma; Dijital Ürün Pasaportu beklentileriyle uyumlu ürün verisi, teknik kayıtlar ve izlenebilirlik tek yapıda tutulur; ANKA teknik dosya danışmanlığınızla aynı çizgide ilerler.",
                 "bullets": [
-                  "Karmaşık ürün setleri için veri ve kayıt mimarisi",
+                  "Karmaşık ürün setleri için veri ve kayıt yapısı",
                   "İncelemeye hazır açıklamaları destekleyen açık varsayımlar ve kontrol notları",
                   "EPD/DPP veri hazırlığını hizalamak için tutarlı çalışma alanı"
                 ],
@@ -1689,7 +1688,7 @@
                 "bullets": [
                   "Saha ve faaliyet verisinin düzenli kayıt altına alınması",
                   "Hesaplama ve doğrulamaya yönelik daha kontrollü iş akışı",
-                  "Portföy ve hazırlık çalışmaları boyunca uçtan uca görünürlük"
+                  "Portföy ve hazırlık boyunca tek bakışta görünürlük"
                 ],
                 "cta": "Dijital Yetkinlikleri İnceleyin"
               },
@@ -1825,9 +1824,9 @@
               ]
             },
             "outputs": {
-              "eyebrow": "ÇIKTILAR",
-              "title": "Oluşturulan Çıktılar",
-              "intro": "Çıktılar; işletmenin içinde güncellenebilir ve izlenebilir bir hazırlık düzenine dönüşecek şekilde yapılandırılır.",
+              "eyebrow": "SONUÇLAR",
+              "title": "Elde Edilen Sonuçlar",
+              "intro": "Sonuçlar; işletmenin içinde güncellenebilir ve izlenebilir bir hazırlık düzenine dönüşecek şekilde yapılandırılır.",
               "items": [
                 "GSTC / sürdürülebilir turizm boşluk analizi",
                 "Kriter bazlı aksiyon planı",
@@ -1989,17 +1988,17 @@
   "softwarePage": {
     "meta": {
       "title": "Yazılım Çözümleri",
-      "description": "Sürdürülebilirlik, uyum ve teknik çalışma süreçleri için yapılandırılmış dijital çalışma alanları."
+      "description": "Sürdürülebilirlik, uyum ve teknik çalışma süreçleri için yapılandırılmış dijital çalışma alanları"
     },
     "hero": {
       "eyebrow": "Yazılım Çözümleri",
-      "title": "Sürdürülebilirlik ve uyum için dijital çalışma alanları",
-      "description": "ANKA; sürdürülebilirlik, uyum ve teknik çalışmalarda danışmanlığı, veri toplama, hesaplama, izlenebilirlik ve raporlamaya hazırlık için düzenlenmiş dijital ortamlarla tamamlar.",
+      "title": "Sürdürülebilirlik Ve Uyum İçin Dijital Çalışma Alanları",
+      "description": "ANKA; sürdürülebilirlik, uyum ve teknik çalışmalarda danışmanlığı, veri toplama, hesaplama, izlenebilirlik ve raporlamaya hazırlık için düzenlenmiş dijital ortamlarla tamamlar",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "Portföyü inceleyin",
       "panel": {
-        "title": "Yapılandırılmış dijital iş akışı",
-        "description": "Danışmanlığı tamamlayan pratik çalışma alanları: daha net veri, daha okunur izlenebilirlik ve daha yönetilebilir çıktılar.",
+        "title": "Yapılandırılmış Dijital İş Akışı",
+        "description": "Danışmanlığı tamamlayan pratik çalışma alanları: daha net veri, daha okunur izlenebilirlik ve daha yönetilebilir raporlar",
         "items": [
           "Veri toplama",
           "Hesaplama disiplini",
@@ -2011,24 +2010,24 @@
     "arvenzaAnnouncement": {
       "badge": "Yeni Marka Duyurusu",
       "title": "Yazılım Çözümlerimiz Artık ARVENZA Markası Altında",
-      "description": "ANKA Sustainability tarafından geliştirilen dijital uyum, sürdürülebilirlik ve hesaplama platformlarımız artık ARVENZA markası altında konumlanıyor. ARVENZA; regülasyon odaklı veri yönetimi, doğrulanabilir hesaplama süreçleri ve profesyonel raporlama çıktıları için tasarlanmış teknoloji markamızdır.",
-      "secondDescription": "Bu yeni marka yapısı, geliştirdiğimiz yazılımları tek bir kurumsal kimlik altında toplarken; müşterilerimize daha izlenebilir, daha ölçeklenebilir ve daha güvenilir dijital çalışma alanları sunma hedefimizi temsil eder.",
-      "footnote": "Regülasyon bilgisini, hesaplama disiplinini ve yazılım gücünü tek bir dijital ekosistemde birleştiriyoruz.",
-      "attribution": "ANKA Sustainability tarafından geliştirildi.",
+      "description": "ANKA Sustainability tarafından geliştirilen dijital uyum, sürdürülebilirlik ve hesaplama platformlarımız artık ARVENZA markası altında konumlanıyor. ARVENZA; regülasyon odaklı veri yönetimi, doğrulanabilir hesaplama süreçleri ve profesyonel raporlama paketleri için tasarlanmış teknoloji markamızdır",
+      "secondDescription": "Bu yeni marka yapısı, geliştirdiğimiz yazılımları tek bir kurumsal kimlik altında toplarken; müşterilerimize daha izlenebilir, daha ölçeklenebilir ve daha güvenilir dijital çalışma alanları sunma hedefimizi temsil eder",
+      "footnote": "Regülasyon bilgisini, hesaplama disiplinini ve yazılım gücünü tek bir dijital ekosistemde birleştiriyoruz",
+      "attribution": "ANKA Sustainability tarafından geliştirildi",
       "logoAlt": "ARVENZA by ANKA Sustainability logo"
     },
     "portfolio": {
       "title": "Yazılım Portföyümüz",
-      "description": "Gerçek kullanım senaryoları ve saha ihtiyaçları doğrultusunda şekillenen dijital çözümlerimizi inceleyin. Her ürün, veri yapısını daha düzenli, süreci daha izlenebilir ve çıktıları daha yönetilebilir hale getirmeyi amaçlar.",
+      "description": "Gerçek kullanım senaryoları ve saha ihtiyaçları doğrultusunda şekillenen dijital çözümlerimizi inceleyin. Her ürün, veri yapısını daha düzenli, süreci daha izlenebilir ve sonuçları daha yönetilebilir hale getirmeyi amaçlar",
       "actions": {
         "viewSolution": "Çözümü İnceleyin",
-        "requestDemo": "Demo Talep Edin",
+        "requestDemo": "Demo Planla",
         "explorePlatformStructure": "Platform Yapısını İnceleyin"
       },
-      "demoMailSubject": "Demo Talebi - {product}",
-      "demoMailBody": "Merhaba, {product} için demo talep etmek istiyorum.",
+      "demoMailSubject": "Demo Planlama - {product}",
+      "demoMailBody": "Merhaba, {product} için demo planlamak istiyorum",
       "modalClose": "Kapat",
-      "defaultModalTagline": "Danışmanlık sürecini daha izlenebilir ve uygulanabilir kılan dijital çalışma alanı.",
+      "defaultModalTagline": "Danışmanlık sürecini daha izlenebilir ve uygulanabilir kılan dijital çalışma alanı",
       "modal": {
         "labelValueProposition": "Kısa değer önermesi",
         "labelWhatFor": "Ne İçin Kullanılır?",
@@ -2040,10 +2039,10 @@
           "pill": "CBAM",
           "status": "selected_use",
           "title": "CBAM Calculation Engine",
-          "summary": "Tedarikçi verisi, gömülü emisyon hesaplaması, kanıt yönetimi ve raporlamaya hazır CBAM çıktıları için kontrollü yazılım çalışma alanı.",
-          "modalTagline": "CBAM Calculation Engine, şirketlerin tedarikçi verilerini, ürün bazlı gömülü emisyon hesaplamalarını, kanıt dokümanlarını ve raporlama hazırlığını tek bir kontrollü çalışma alanında yönetmesini sağlar.",
-          "modalWhatFor": "Platform; ürün, tesis, CN kodu, raporlama yılı, üretim verisi, elektrik tüketimi, öncül girdiler, hurda bilgileri ve kanıt dokümanlarını düzenli bir CBAM veri modeli altında toplar. Buyer ve supplier taraflarının aynı akış üzerinde çalışmasını sağlayarak veri toplama, inceleme, revizyon ve çıktı hazırlama süreçlerini daha kontrollü hale getirir.",
-          "modalTeamValue": "Dağınık Excel ve e-posta ile yürütülen veri taleplerini azaltır; izlenebilirliği güçlendirir ve danışmanlık ile doğrulama süreçlerine daha düzenli bir veri zemini sunar.",
+          "summary": "Tedarikçi verisi, gömülü emisyon hesaplaması, kanıt yönetimi ve raporlamaya hazır CBAM sonuçları için kontrollü yazılım çalışma alanı",
+          "modalTagline": "CBAM Calculation Engine, şirketlerin tedarikçi verilerini, ürün bazlı gömülü emisyon hesaplamalarını, kanıt dokümanlarını ve raporlama hazırlığını tek bir kontrollü çalışma alanında yönetmesini sağlar",
+          "modalWhatFor": "Platform; ürün, tesis, CN kodu, raporlama yılı, üretim verisi, elektrik tüketimi, öncül girdiler, hurda bilgileri ve kanıt dokümanlarını düzenli bir CBAM veri modeli altında toplar. Alıcı ve tedarikçi tarafları aynı akışta çalışır; veri toplama, inceleme, revizyon ve rapor hazırlama daha kontrollü yürür",
+          "modalTeamValue": "Dağınık Excel ve e-posta ile yürütülen veri taleplerini azaltır; izlenebilirliği güçlendirir ve danışmanlık ile doğrulama süreçlerine daha düzenli bir veri zemini sunar",
           "modalLabelValueProposition": "Kısa Değer Önermesi",
           "modalLabelWhatFor": "Ne İçin Kullanılır?",
           "modalLabelTeamValue": "Ekipler Ne Kazanır?",
@@ -2054,42 +2053,42 @@
             "Ürün, tesis, CN kodu ve raporlama yılı bazlı kayıt yapısı",
             "Doğrudan ve dolaylı emisyonların ayrı takibi",
             "Öncül girdi, hurda ve kanıt dokümanı yönetimi",
-            "Buyer review, onay ve revizyon akışı",
-            "Raporlamaya ve denetime hazır çıktı yapısı"
+            "Alıcı inceleme, onay ve revizyon akışı",
+            "Raporlamaya ve denetime hazır sonuç yapısı"
           ],
           "screenshotAlt": "CBAM portföy kontrol paneli ve tedarikçi inceleme akışı",
-          "heroText": "CBAM Calculation Engine; uzman CBAM danışmanlığının yerini almaz. Veri toplama, hesaplama, izlenebilirlik ve raporlama hazırlığını daha kontrollü ve tekrarlanabilir kılan dijital bir iş akışı altyapısıdır.",
+          "heroText": "CBAM Calculation Engine; uzman CBAM danışmanlığının yerini almaz. Veri toplama, hesaplama, izlenebilirlik ve raporlama hazırlığını daha kontrollü ve tekrarlanabilir kılan dijital bir iş akışı altyapısıdır",
           "solves": [
-            "Dağınık tedarikçi girdileri tek bir yönetilen çalışma mantığında birleşmelidir.",
-            "İzlenebilir varsayımlar, kaynaklar ve kanıt yönetimi.",
-            "Metodoloji disiplinli gömülü emisyon hesaplama akışı."
+            "Dağınık tedarikçi girdileri tek bir yönetilen çalışma mantığında birleşmelidir",
+            "İzlenebilir varsayımlar, kaynaklar ve kanıt yönetimi",
+            "Metodoloji disiplinli gömülü emisyon hesaplama akışı"
           ],
           "capabilities": [
             {
-              "title": "Girdi ve kontrol çerçevesi",
-              "description": "Tedarikçi verisi, sahiplik ve kanıt için yapılandırılmış akış."
+              "title": "Girdi Ve Kontrol Çerçevesi",
+              "description": "Tedarikçi verisi, sahiplik ve kanıt için yapılandırılmış akış"
             },
             {
-              "title": "Hesaplama mantığı",
-              "description": "Girdi ve varsayımların kontrollü yönetimi."
+              "title": "Hesaplama Mantığı",
+              "description": "Girdi ve varsayımların kontrollü yönetimi"
             },
             {
-              "title": "Çıktı hazırlığı",
-              "description": "Raporlama ve alıcı talepleri için açıklanabilir çıktılar."
+              "title": "Rapor Hazırlığı",
+              "description": "Raporlama ve alıcı talepleri için açıklanabilir sonuçlar"
             }
           ],
           "howItWorks": [
             {
-              "title": "Kapsam ve veri modeli",
-              "description": "Ürün, tesis ve tedarikçi kapsamını veri ihtiyaçlarıyla netleştirin."
+              "title": "Kapsam Ve Veri Modeli",
+              "description": "Ürün, tesis ve tedarikçi kapsamını veri ihtiyaçlarıyla netleştirin"
             },
             {
-              "title": "Tedarikçi doğrulama",
-              "description": "Kontroller ve kanıt akışıyla veri kalitesini güçlendirin."
+              "title": "Tedarikçi Doğrulama",
+              "description": "Kontroller ve kanıt akışıyla veri kalitesini güçlendirin"
             },
             {
-              "title": "Hesaplama ve çıktılar",
-              "description": "İş akışını çalıştırın ve raporlamaya hazır çıktıları oluşturun."
+              "title": "Hesaplama Ve Sonuçlar",
+              "description": "İş akışını çalıştırın ve raporlamaya hazır sonuçları oluşturun"
             }
           ],
           "whoItsFor": [
@@ -2101,17 +2100,17 @@
           "outputs": [
             "Ürün ve tesis bazlı hesaplama yapısı",
             "Tedarikçi verisi ve varsayımlar",
-            "Raporlamaya hazır çıktı paketi"
+            "Raporlamaya hazır sonuç paketi"
           ]
         },
         "agri-climate-platform": {
           "pill": "Tarım",
           "status": "selected_use",
           "title": "Agri-Climate Platform",
-          "summary": "Arazi, faaliyet, kanıt, hesaplama ve doğrulama hazırlığını tek bir izlenebilir çalışma düzeninde birleştirir.",
-          "modalTagline": "Arazi, faaliyet, kanıt, hesaplama ve doğrulama hazırlığını tek bir izlenebilir çalışma düzeninde birleştirir.",
-          "modalWhatFor": "Tarım, arazi kullanımı ve iklim etkisiyle ilişkili projelerde; parsel, faaliyet, hesaplama ve kanıt verilerinin tek bir dijital kayıt disiplini içinde yönetilmesi için kullanılır.",
-          "modalTeamValue": "Proje verilerinin dağılmasını önler, doğrulama hazırlığını güçlendirir, kanıt eksiklerini daha görünür hale getirir ve portföy düzeyinde ilerleme takibini kolaylaştırır.",
+          "summary": "Arazi, faaliyet, kanıt, hesaplama ve doğrulama hazırlığını tek bir izlenebilir çalışma düzeninde birleştirir",
+          "modalTagline": "Arazi, faaliyet, kanıt, hesaplama ve doğrulama hazırlığını tek bir izlenebilir çalışma düzeninde birleştirir",
+          "modalWhatFor": "Tarım, arazi kullanımı ve iklim etkisiyle ilişkili projelerde; parsel, faaliyet, hesaplama ve kanıt verilerinin tek bir dijital kayıt disiplini içinde yönetilmesi için kullanılır",
+          "modalTeamValue": "Proje verilerinin dağılmasını önler, doğrulama hazırlığını güçlendirir, kanıt eksiklerini daha görünür hale getirir ve portföy düzeyinde ilerleme takibini kolaylaştırır",
           "bullets": [
             "Arazi ve faaliyet kayıtları",
             "Hesaplama ve doğrulama akışı",
@@ -2119,7 +2118,7 @@
             "Portföy hazırlık takibi"
           ],
           "screenshotAlt": "Agri-Climate Platform gerçek ürün ekranı",
-          "heroText": "Agri-Climate Platform, arazi temelli iklim çalışmalarında saha verisini ve izlenebilirlik mantığını yönetilen bir iş akışında birleştirir.",
+          "heroText": "Agri-Climate Platform, arazi temelli iklim çalışmalarında saha verisini ve izlenebilirlik mantığını yönetilen bir iş akışında birleştirir",
           "solves": [
             "Tutarlı saha verisi toplama",
             "İzlenebilir kayıtlar",
@@ -2127,14 +2126,14 @@
           ],
           "capabilities": [
             {
-              "title": "Saha veri ve kayıt düzeni",
-              "description": "Kayıt mantığı ve doğrulama noktalarıyla veri kalitesini güçlendirir."
+              "title": "Saha Veri Ve Kayıt Düzeni",
+              "description": "Kayıt mantığı ve doğrulama noktalarıyla veri kalitesini güçlendirir"
             }
           ],
           "howItWorks": [
             {
-              "title": "Kayıtlar ve izlenebilirlik",
-              "description": "Yapılandırılmış veri akışı ve kayıt tasarımı tanımlayın."
+              "title": "Kayıtlar Ve İzlenebilirlik",
+              "description": "Yapılandırılmış veri akışı ve kayıt tasarımı tanımlayın"
             }
           ],
           "whoItsFor": [
@@ -2151,49 +2150,49 @@
           "pill": "Uyum",
           "status": "selected_use",
           "title": "CBAM Compliance Console",
-          "summary": "Gömülü emisyonları hesaplamak, tedarikçi verilerini yönetmek ve ithalat portföyünüzdeki CBAM maruziyetini izlemek için merkezi platform.",
-          "modalTagline": "Gömülü emisyonları hesaplamak, tedarikçi verilerini yönetmek ve ithalat portföyünüzdeki CBAM maruziyetini izlemek için merkezi platform.",
-          "modalWhatFor": "CBAM Compliance Console; ithalatçı firmaların CN kodlarını, tedarikçi beyanlarını, gömülü emisyon verilerini, sertifika maruziyetini ve raporlama iş akışlarını tek bir kontrollü çalışma alanında yönetmesine yardımcı olur. Platform; CBAM hazırlığı, tedarikçi takibi, hesaplama izlenebilirliği ve beyan dönemleri öncesi yönetim seviyesinde görünürlük sağlamak üzere tasarlanmıştır.",
-          "modalTeamValue": "Tedarikçi verisini tekil dosya takibinden çıkarır, hesaplama süreçlerini standardize eder, eksik veri noktalarını görünür kılar ve ithalatçı ekiplerin risk/maruziyet takibini güçlendirir.",
+          "summary": "Gömülü emisyonları hesaplamak, tedarikçi verilerini yönetmek ve ithalat portföyünüzdeki CBAM maruziyetini izlemek için merkezi platform",
+          "modalTagline": "Gömülü emisyonları hesaplamak, tedarikçi verilerini yönetmek ve ithalat portföyünüzdeki CBAM maruziyetini izlemek için merkezi platform",
+          "modalWhatFor": "CBAM Compliance Console; ithalatçı firmaların CN kodlarını, tedarikçi beyanlarını, gömülü emisyon verilerini, sertifika maruziyetini ve raporlama iş akışlarını tek bir kontrollü çalışma alanında yönetmesine yardımcı olur. Platform; CBAM hazırlığı, tedarikçi takibi, hesaplama izlenebilirliği ve beyan dönemleri öncesi yönetim seviyesinde görünürlük sağlamak üzere tasarlanmıştır",
+          "modalTeamValue": "Tedarikçi verisini tekil dosya takibinden çıkarır, hesaplama süreçlerini standardize eder, eksik veri noktalarını görünür kılar ve ithalatçı ekiplerin risk/maruziyet takibini güçlendirir",
           "bullets": [
             "Satır bazlı ve toplu CBAM hesaplamaları",
             "Tedarikçi veri toplama akışı",
             "Referans destekli doğrulama mantığı",
             "İthalatçı ekipler için maruziyet görünürlüğü"
           ],
-          "screenshotAlt": "CBAM Compliance Console dashboard interface showing emissions, supplier exposure, and CBAM workflow monitoring.",
-          "heroText": "CBAM Compliance Console; ithalatçı firmaların CN kodlarını, tedarikçi beyanlarını, gömülü emisyon verilerini, sertifika maruziyetini ve raporlama iş akışlarını tek bir kontrollü çalışma alanında yönetmesine yardımcı olur. Platform; CBAM hazırlığı, tedarikçi takibi, hesaplama izlenebilirliği ve beyan dönemleri öncesi yönetim seviyesinde görünürlük sağlamak üzere tasarlanmıştır.",
+          "screenshotAlt": "Emisyonlar, tedarikçi maruziyeti ve CBAM iş akışı izlemesini gösteren CBAM Compliance Console paneli",
+          "heroText": "CBAM Compliance Console; ithalatçı firmaların CN kodlarını, tedarikçi beyanlarını, gömülü emisyon verilerini, sertifika maruziyetini ve raporlama iş akışlarını tek bir kontrollü çalışma alanında yönetmesine yardımcı olur. Platform; CBAM hazırlığı, tedarikçi takibi, hesaplama izlenebilirliği ve beyan dönemleri öncesi yönetim seviyesinde görünürlük sağlamak üzere tasarlanmıştır",
           "solves": [
-            "İthalatçı ekiplerinin satırlar ve partiler arasında tutarlı CBAM hesaplama mantığına ihtiyacı vardır.",
-            "Tedarikçi kanıtı ve referans kontrolleri hacim arttıkça disiplinli kalmalıdır.",
-            "Maruziyet ve yükümlülük sinyalleri karar vericiler için görünür olmalıdır."
+            "İthalatçı ekiplerinin satırlar ve partiler arasında tutarlı CBAM hesaplama mantığına ihtiyacı vardır",
+            "Tedarikçi kanıtı ve referans kontrolleri hacim arttıkça disiplinli kalmalıdır",
+            "Maruziyet ve yükümlülük sinyalleri karar vericiler için görünür olmalıdır"
           ],
           "capabilities": [
             {
-              "title": "Topluma hazır hesaplama görünümü",
-              "description": "Satırlar arasında tutarlı metodoloji ve kontrollerle çalışın."
+              "title": "Toplu Hesaba Hazır Görünüm",
+              "description": "Satırlar arasında tutarlı metodoloji ve kontrollerle çalışın"
             },
             {
-              "title": "Tedarikçi girişi ve kontroller",
-              "description": "Doğrulama ve kanıt bağlantılarıyla yapılandırılmış veri talepleri."
+              "title": "Tedarikçi Girişi Ve Kontroller",
+              "description": "Doğrulama ve kanıt bağlantılarıyla yapılandırılmış veri talepleri"
             },
             {
-              "title": "Maruziyet görünürlüğü",
-              "description": "Finans ve uyum paydaşları için net görünümler."
+              "title": "Maruziyet Görünürlüğü",
+              "description": "Finans ve uyum paydaşları için net görünümler"
             }
           ],
           "howItWorks": [
             {
               "title": "Birleştir",
-              "description": "Tedarikçi girdilerini ve referans verisini tek kontrol yüzeyinde toplayın."
+              "description": "Tedarikçi girdilerini ve referans verisini tek kontrol yüzeyinde toplayın"
             },
             {
               "title": "Doğrula",
-              "description": "Nihai hesaplamalardan önce referans destekli kontrolleri uygulayın."
+              "description": "Nihai hesaplamalardan önce referans destekli kontrolleri uygulayın"
             },
             {
-              "title": "Raporlamaya hazır çıktılar",
-              "description": "İç inceleme ve dış talepler için çıktıları paketleyin."
+              "title": "Raporlamaya Hazır Sonuçlar",
+              "description": "İç inceleme ve dış talepler için sonuçları paketleyin"
             }
           ],
           "whoItsFor": [
@@ -2203,7 +2202,7 @@
             "Ticari operasyon ekipleri"
           ],
           "outputs": [
-            "Toplu hesaplama çıktıları",
+            "Toplu hesaplama sonuçları",
             "Doğrulama notları",
             "Maruziyet özetleri"
           ]
@@ -2212,55 +2211,55 @@
           "pill": "DPP",
           "status": "selected_use",
           "title": "Digital Product Passport Platform",
-          "summary": "Ürün verisini, teknik kayıtları, izlenebilirlik bilgisini ve sürdürülebilirlik beyanlarını Dijital Ürün Pasaportu gerekliliklerine daha hazır, düzenli ve yönetilebilir bir yapıya taşır.",
-          "modalTagline": "Ürün verisini, teknik kayıtları, izlenebilirlik bilgisini ve sürdürülebilirlik beyanlarını Dijital Ürün Pasaportu gerekliliklerine daha hazır, düzenli ve yönetilebilir bir yapıya taşır.",
-          "modalWhatFor": "Ürün veri mimarisi, malzeme bilgileri, tedarik zinciri kayıtları, teknik dokümanlar, uygunluk beyanları ve pazar bazlı veri ihtiyaçlarının DPP mantığına göre tek bir çalışma düzeninde takip edilmesi için kullanılır.",
-          "modalTeamValue": "Ürün verisinin ekipler, tedarikçiler ve pazar gereklilikleri arasında dağılmasını azaltır; izlenebilirliği güçlendirir ve pasaporta hazır kayıt yapısının daha erken kurulmasına yardımcı olur.",
+          "summary": "Ürün verisini, teknik kayıtları, izlenebilirlik bilgisini ve sürdürülebilirlik beyanlarını Dijital Ürün Pasaportu gerekliliklerine daha hazır, düzenli ve yönetilebilir bir yapıya taşır",
+          "modalTagline": "Ürün verisini, teknik kayıtları, izlenebilirlik bilgisini ve sürdürülebilirlik beyanlarını Dijital Ürün Pasaportu gerekliliklerine daha hazır, düzenli ve yönetilebilir bir yapıya taşır",
+          "modalWhatFor": "Ürün veri yapısını, malzeme bilgilerini, tedarik zinciri kayıtlarını, teknik dokümanları, uygunluk beyanlarını ve pazara özel veri ihtiyaçlarını DPP mantığına göre tek çalışma düzeninde izlemek için kullanılır",
+          "modalTeamValue": "Ürün verisinin ekipler, tedarikçiler ve pazar gereklilikleri arasında dağılmasını azaltır; izlenebilirliği güçlendirir ve pasaporta hazır kayıt yapısının daha erken kurulmasına yardımcı olur",
           "modalLabelValueProposition": "Kısa değer önermesi",
           "modalLabelWhatFor": "Ne için kullanılır?",
           "modalLabelTeamValue": "Ekiplere ne kazandırır?",
           "modalLabelCoreCapabilities": "Temel kapasiteler",
           "bullets": [
-            "Ürün veri mimarisi",
+            "Ürün veri yapısı",
             "Malzeme ve bileşen kayıtları",
             "Tedarik zinciri izlenebilirliği",
             "Teknik ürün veri alanları",
             "Uygunluk ve beyan takibi",
             "Pasaporta hazır kayıt yapısı"
           ],
-          "screenshotAlt": "Digital Product Passport Platform dashboard showing product portfolio, passport completion, supplier compliance, market readiness and launch preparation.",
-          "heroText": "Digital Product Passport Platform; ürün verisi, teknik kayıtlar, izlenebilirlik ve sürdürülebilirlik beyanlarını pasaport beklentileriyle uyumlu, yönetilebilir bir yapıda bir araya getirir.",
+          "screenshotAlt": "Ürün portföyü, pasaport tamamlanma durumu, tedarikçi uyumu, pazar hazırlığı ve lansman hazırlığını gösteren Digital Product Passport Platform paneli",
+          "heroText": "Digital Product Passport Platform; ürün verisi, teknik kayıtlar, izlenebilirlik ve sürdürülebilirlik beyanlarını pasaport beklentileriyle uyumlu, yönetilebilir bir yapıda bir araya getirir",
           "solves": [
-            "Pasaport kapsamındaki gereklilikler için tutarlı bir ürün veri mimarisine ihtiyaç vardır.",
-            "İzlenebilirlik ve kayıt mantığı veri kaynakları çoğaldıkça disiplinli kalmalıdır.",
-            "Çıktılar iç inceleme ve dış talepler için açıklanabilir olmalıdır."
+            "Pasaport gereklilikleri için tutarlı bir ürün veri yapısı gerekir",
+            "İzlenebilirlik ve kayıt mantığı veri kaynakları çoğaldıkça disiplinli kalmalıdır",
+            "Sonuçlar iç inceleme ve dış talepler için açıklanabilir olmalıdır"
           ],
           "capabilities": [
             {
-              "title": "Ürün veri mimarisi",
-              "description": "Pasaportla ilişkili veri nesneleri için varlıklar, sahiplik ve güncelleme disiplinini tanımlayın."
+              "title": "Ürün Veri Yapısı",
+              "description": "Pasaportla ilişkili veri nesneleri için varlıklar, sahiplik ve güncelleme disiplinini tanımlayın"
             },
             {
-              "title": "İzlenebilirlik ve kayıtlar",
-              "description": "Kanıt, revizyon ve destekleyici dokümantasyonu tek çerçevede bağlayın."
+              "title": "İzlenebilirlik Ve Kayıtlar",
+              "description": "Kanıt, revizyon ve destekleyici dokümantasyonu tek çerçevede bağlayın"
             },
             {
-              "title": "Pasaporta hazır çıktılar",
-              "description": "Beklenen pasaport veri ihtiyaçlarıyla uyumlu yapılandırılmış çıktılar hazırlayın."
+              "title": "Pasaporta Hazır Kayıtlar",
+              "description": "Beklenen pasaport veri ihtiyaçlarıyla uyumlu yapılandırılmış kayıtlar hazırlayın"
             }
           ],
           "howItWorks": [
             {
-              "title": "Pasaport yüzeyini kapsamlandırın",
-              "description": "Ürün kapsamını, pazarları ve yönetilmesi gereken veri nesnelerini netleştirin."
+              "title": "Pasaport kapsamını netleştirin",
+              "description": "Ürün kapsamını, pazarları ve yönetilmesi gereken veri nesnelerini netleştirin"
             },
             {
-              "title": "Kayıt ve kanıtı yapılandırın",
-              "description": "Teknik kayıtlar, izlenebilirlik sinyalleri ve beyan desteğini tek modele hizalayın."
+              "title": "Kayıt Ve Kanıtı Yapılandırın",
+              "description": "Teknik kayıtlar, izlenebilirlik sinyalleri ve beyan desteğini tek modele hizalayın"
             },
             {
-              "title": "İnceleme ve dışa aktarım",
-              "description": "Kontrolleri çalıştırın ve sonraki açıklama adımı için yapılandırılmış çıktıları hazırlayın."
+              "title": "İnceleme Ve Dışa Aktarım",
+              "description": "Kontrolleri çalıştırın ve sonraki açıklama adımı için yapılandırılmış sonuçları hazırlayın"
             }
           ],
           "whoItsFor": [
@@ -2279,56 +2278,56 @@
           "pill": "Ambalaj",
           "status": "selected_use",
           "title": "Packaging Compliance Tool",
-          "summary": "Ambalaj verilerini, tedarikçi belgelerini, ülke/pazar bazlı yükümlülükleri ve uyum durumunu tek merkezden yönetmek için geliştirilmiş dijital çalışma alanı.",
-          "modalTagline": "Packaging Compliance Tool; ambalaj reçeteleri, malzeme bilgileri, belge hazırlığı, pazar kapsamı ve açık uyum bulgularını tek ekranda görünür hale getirir. E-posta, Excel ve dağınık klasörlerle yürütülen takip süreçlerini daha kontrollü, izlenebilir ve yönetilebilir bir yapıya taşır.",
-          "modalWhatFor": "Ambalaj bazlı veri setlerinin oluşturulması, tedarikçilerden belge ve beyan toplanması, ülke/pazar gerekliliklerinin izlenmesi, açık bulguların önceliklendirilmesi ve raporlama hazırlığının yönetilmesi için kullanılır.",
-          "modalTeamValue": "Satın alma, sürdürülebilirlik, kalite, mevzuat ve dış ticaret ekipleri aynı çalışma alanında buluşur. Sorumluluklar netleşir, eksik belgeler görünür hale gelir, pazar bazlı riskler izlenir ve müşteri/denetim taleplerine daha hızlı yanıt verilir.",
+          "summary": "Ambalaj verilerini, tedarikçi belgelerini, ülke/pazar bazlı yükümlülükleri ve uyum durumunu tek merkezden yönetmek için geliştirilmiş dijital çalışma alanı",
+          "modalTagline": "Packaging Compliance Tool; ambalaj reçeteleri, malzeme bilgileri, belge hazırlığı, pazar kapsamı ve açık uyum bulgularını tek ekranda görünür hale getirir. E-posta, Excel ve dağınık klasörlerle yürütülen takip süreçlerini daha kontrollü, izlenebilir ve yönetilebilir bir yapıya taşır",
+          "modalWhatFor": "Ambalaj bazlı veri setlerinin oluşturulması, tedarikçilerden belge ve beyan toplanması, ülke/pazar gerekliliklerinin izlenmesi, açık bulguların önceliklendirilmesi ve raporlama hazırlığının yönetilmesi için kullanılır",
+          "modalTeamValue": "Satın alma, sürdürülebilirlik, kalite, mevzuat ve dış ticaret ekipleri aynı çalışma alanında buluşur. Sorumluluklar netleşir, eksik belgeler görünür hale gelir, pazar bazlı riskler izlenir ve müşteri/denetim taleplerine daha hızlı yanıt verilir",
           "modalLabelValueProposition": "Kısa Değer Önermesi",
           "modalLabelWhatFor": "Ne İçin Kullanılır?",
           "modalLabelTeamValue": "Ekipler Ne Kazanır?",
           "modalLabelCoreCapabilities": "Temel Kapasiteler",
-          "modalVisualCaption": "Ambalaj uyumu, belge takibi ve pazar kapsamı tek çalışma alanında.",
+          "modalVisualCaption": "Ambalaj uyumu, belge takibi ve pazar kapsamı tek çalışma alanında",
           "bullets": [
             "Ambalaj ve malzeme veri seti yönetimi",
             "Tedarikçi belge ve beyan takibi",
             "Ülke ve pazar bazlı uyum görünümü",
             "Açık bulgu ve aksiyon listesi",
-            "Belge hazırlığı ve çıktı paketi takibi",
+            "Belge hazırlığı ve rapor paketi takibi",
             "Yönetim paneli, önceliklendirme ve durum izleme"
           ],
           "screenshotAlt": "Packaging Compliance Tool yönetim paneli ve uyum görünümü",
-          "heroText": "Packaging Compliance Tool; ambalaj bileşenleri, malzemeler, pazar bazlı veri ihtiyaçları ve uyum kontrol noktalarını tek pratik çalışma alanında yönetmeye yardımcı olur.",
+          "heroText": "Packaging Compliance Tool; ambalaj bileşenleri, malzemeler, pazar bazlı veri ihtiyaçları ve uyum kontrol noktalarını tek pratik çalışma alanında yönetmeye yardımcı olur",
           "solves": [
-            "Ambalaj verisi tedarikçi, malzeme ve pazar kurallarına göre parçalanmıştır.",
-            "Kontrol noktaları gereksinimler evrildikçe net not ve sahiplik ister.",
-            "Ekipler inceleme döngüleri için özlü rapor çıktılarına ihtiyaç duyar."
+            "Ambalaj verisi tedarikçi, malzeme ve pazar kurallarına göre parçalanmıştır",
+            "Kontrol noktaları gereksinimler evrildikçe net not ve sahiplik ister",
+            "Ekipler inceleme döngüleri için özlü raporlara ihtiyaç duyar"
           ],
           "capabilities": [
             {
-              "title": "Ambalaj veri seti",
-              "description": "Bileşenleri, malzemeleri ve tedarikçi girdilerini tek yönetilen yapıda birleştirin."
+              "title": "Ambalaj Veri Seti",
+              "description": "Bileşenleri, malzemeleri ve tedarikçi girdilerini tek yönetilen yapıda birleştirin"
             },
             {
-              "title": "Uyum kontrol noktaları",
-              "description": "Her kontrol noktası için kararları, boşlukları ve kanıt bağlantılarını izleyin."
+              "title": "Uyum Kontrol Noktaları",
+              "description": "Her kontrol noktası için kararları, boşlukları ve kanıt bağlantılarını izleyin"
             },
             {
-              "title": "Özet raporlama",
-              "description": "İç uyum ve harici talepler için net özetler üretin."
+              "title": "Özet Raporlama",
+              "description": "İç uyum ve harici talepler için net özetler üretin"
             }
           ],
           "howItWorks": [
             {
-              "title": "Ambalaj kapsamını modelleyin",
-              "description": "Bileşenleri, malzemeleri ve pazar bazlı yükümlülükleri tanımlayın."
+              "title": "Ambalaj Kapsamını Modelleyin",
+              "description": "Bileşenleri, malzemeleri ve pazar bazlı yükümlülükleri tanımlayın"
             },
             {
-              "title": "Kontrolleri çalıştırın ve notları yakalayın",
-              "description": "Veri seti olgunlaştıkça kararları, açıkları ve kanıt bağlantılarını kaydedin."
+              "title": "Kontrolleri Çalıştırın Ve Notları Yakalayın",
+              "description": "Veri seti olgunlaştıkça kararları, açıkları ve kanıt bağlantılarını kaydedin"
             },
             {
-              "title": "Çıktıları hazırlayın",
-              "description": "İnceleme toplantıları ve raporlama adımları için özetleri paketleyin."
+              "title": "Raporları Hazırlayın",
+              "description": "İnceleme toplantıları ve raporlama adımları için özetleri paketleyin"
             }
           ],
           "whoItsFor": [
@@ -2340,15 +2339,15 @@
           "outputs": [
             "Ambalaj veri seti görünümleri",
             "Uyum kontrol notları",
-            "Özet raporlama çıktıları"
+            "Özet raporlama paketleri"
           ]
         }
       }
     },
     "workflows": {
       "eyebrow": "Çalışma düzeni",
-      "title": "Veri, hesaplama ve raporlama için daha net dijital iş düzeni",
-      "description": "Veri toplama, kontroller, hesaplamalar ve raporlamaya hazırlık boyunca daha düzenli, izlenebilir ve yönetilebilir bir çalışma biçimi kurulur.",
+      "title": "Veri, Hesaplama Ve Raporlama İçin Daha Net Dijital İş Düzeni",
+      "description": "Veri toplama, kontroller, hesaplamalar ve raporlamaya hazırlık boyunca daha düzenli, izlenebilir ve yönetilebilir bir çalışma biçimi kurulur",
       "c1": "Veri toplama",
       "c2": "İzlenebilirlik",
       "c3": "Hesaplama ve senaryolar",
@@ -2357,8 +2356,8 @@
       "c6": "Ekip koordinasyonu"
     },
     "consultingSoftware": {
-      "title": "Dijital destekle daha izlenebilir ve yönetilebilir danışmanlık süreçleri",
-      "description": "Dijital çalışma alanları; veri sahipliği, kontroller ve kanıt düzenini netleştirerek danışmanlığın izlenebilir, uygulanabilir ve kurum içinde sürdürülebilir kalmasına yardımcı olur."
+      "title": "Dijital Destekle Daha İzlenebilir Ve Yönetilebilir Danışmanlık Süreçleri",
+      "description": "Dijital çalışma alanları; veri sahipliği, kontroller ve kanıt düzenini netleştirerek danışmanlığın izlenebilir, uygulanabilir ve kurum içinde sürdürülebilir kalmasına yardımcı olur"
     },
     "detail": {
       "backToSoftware": "Yazılım Çözümlerine Dön",
@@ -2367,17 +2366,17 @@
         "keyCapabilities": "Temel yetkinlikler",
         "howItWorks": "Temel iş akışı",
         "whoItsFor": "Kimler için",
-        "outputs": "Çıktılar"
+        "outputs": "Sonuçlar"
       },
-      "whoSupportingNote": "Dijital altyapı tamamlayıcıdır; veri ve kanıt akışını daha yönetilebilir kılar—uzman danışmanlığın yerini almaz.",
+      "whoSupportingNote": "Dijital altyapı destek katmanıdır; veri ve kanıt akışını yönetilebilir kılar—uzman danışmanlığın yerini almaz",
       "finalCta": {
-        "title": "Dijital kapsamı birlikte netleştirelim",
-        "description": "Kullanım senaryonuzu, veri gerçekliğinizi ve doğru erişim modelini birlikte gözden geçirelim."
+        "title": "Dijital Kapsamı Birlikte Netleştirelim",
+        "description": "Kullanım senaryonuzu, veri gerçekliğinizi ve doğru erişim modelini birlikte gözden geçirelim"
       }
     },
     "finalCta": {
       "title": "İhtiyacınıza Uygun Dijital Çözümü Birlikte Belirleyelim",
-      "description": "Kurumsal veri yapınızı, uyum gerekliliklerinizi ve operasyonel ihtiyacınızı birlikte değerlendirerek size en uygun dijital çalışma kurgusunu netleştirelim.",
+      "description": "Kurumsal veri yapınızı, uyum gerekliliklerinizi ve operasyonel ihtiyacınızı birlikte değerlendirerek size en uygun dijital çalışma kurgusunu netleştirelim",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "İletişime Geçin"
     }
@@ -2448,7 +2447,7 @@
       "body2": "Bizim için önemli olan, kurumların neyi, neden ve nasıl yapması gerektiğini net biçimde görebilmesi ve bu yapıyı kendi içinde sürdürebilmesidir. Regülasyon beklentilerini yalnızca anlatmakla yetinmiyoruz; veriyi, kanıtı, sorumlulukları ve süreç adımlarını kurum içinde gerçekten kullanılabilir bir düzene oturtuyoruz.",
       "body3": "Yaklaşık 20 yıllık mesleki deneyim; sürdürülebilirlik, karbon yönetimi, doğrulama, LCA, EPD ve AB uyumunda teknik netlik ile saha gerçekliğini aynı masa üzerinde tutmayı mümkün kılıyor.",
       "name": "Burcu Şimşek",
-      "quote": "ANKA’da yalnızca bir rapor veya uyum dosyası teslim etmekle yetinmiyoruz. Kurumların sürdürülebilirlik ve uyum başlıklarını daha net görmesini, kararlarını veriye dayandırmasını ve süreci kendi içinde sürdürmesini istiyoruz.\n\nBu yüzden teknik doğruluk kadar uygulanabilirliğe de yer veriyoruz. Regülasyonu, veriyi ve kanıt düzenini günlük işleyişinize bağlayarak daha güvenilir ve savunulabilir bir çıktı üretiyoruz.",
+      "quote": "ANKA’da yalnızca bir rapor veya uyum dosyası hazırlamakla yetinmiyoruz. Kurumların sürdürülebilirlik ve uyum başlıklarını daha net görmesini, kararlarını veriye dayandırmasını ve süreci kendi içinde sürdürmesini istiyoruz.\n\nBu yüzden teknik doğruluk kadar uygulanabilirliğe de yer veriyoruz. Regülasyonu, veriyi ve kanıt düzenini günlük işleyişinize bağlayarak daha güvenilir ve savunulabilir sonuçlar üretiyoruz.",
       "stats": [
         { "headline": "20+ Yıl Uzmanlık Deneyimi" },
         { "headline": "AB ve Türkiye Regülasyon Yaklaşımı" },
@@ -2533,28 +2532,28 @@
       "title": "Kurumsal Olarak Nasıl Konumlanıyoruz?",
       "intro": "Kısa ve net bir kurumsal çerçeveyle çalışma yaklaşımımızı görünür kılarız.",
       "name": {
-        "label": "Company Name",
+        "label": "Şirket Adı",
         "value": "ANKA Sustainability Consulting B.V."
       },
       "base": {
-        "label": "Base",
-        "value": "Utrecht, Netherlands"
+        "label": "Merkez",
+        "value": "Utrecht, Hollanda"
       },
       "founder": {
-        "label": "Founder",
+        "label": "Kurucu",
         "value": "Burcu Şimşek"
       },
       "focus": {
-        "label": "International Focus",
-        "value": "Europe-facing sustainability and compliance advisory"
+        "label": "Uluslararası Odak",
+        "value": "Avrupa odaklı sürdürülebilirlik ve uyum danışmanlığı"
       },
       "digital": {
-        "label": "Digital Orientation",
-        "value": "Consulting supported by software and digital tools"
+        "label": "Dijital Yönelim",
+        "value": "Yazılım ve dijital araçlarla desteklenen danışmanlık"
       },
       "linkedin": {
-        "label": "LinkedIn Presence",
-        "value": "Company LinkedIn page available"
+        "label": "LinkedIn Varlığı",
+        "value": "Şirket LinkedIn sayfası mevcut"
       }
     },
     "capabilities": {
@@ -2566,7 +2565,7 @@
       "engineering": "Mühendislik",
       "softwareConsulting": "Yazılım danışmanlığı"
     },
-    "team": "Eğitmenlerimiz, danışmanlarımız ve denetçilerimiz; kendi uzmanlık alanlarında yetkin, sahayı ve süreci birlikte okuyabilen profesyonellerden oluşur. Teknik doğruluğu, yönetilebilir akışlara ve uygulanabilir çıktılara dönüştüren bir çalışma biçimiyle ilerleriz.",
+    "team": "Eğitmenlerimiz, danışmanlarımız ve denetçilerimiz; kendi uzmanlık alanlarında yetkin, sahayı ve süreci birlikte okuyabilen profesyonellerden oluşur. Teknik doğruluğu, yönetilebilir akışlara ve uygulanabilir sonuçlara dönüştüren bir çalışma biçimiyle ilerleriz.",
     "closing": "ANKA hakkında daha fazla bilgi almak ve ihtiyaçlarınıza uygun çözüm yapısını değerlendirmek için bizimle iletişime geçebilirsiniz.",
     "trust": {
       "aria": "Güven unsurları",
@@ -2609,93 +2608,6 @@
       "secondaryCta": "Hizmetleri İnceleyin"
     }
   },
-  "partnersPage": {
-    "meta": {
-      "title": "Çözüm Ortaklarımız",
-      "description": "ANKA, sürdürülebilirlik ve uyum çalışmalarında tamamlayıcı uzmanlıkları seçili iş birlikleriyle bir araya getiriyor."
-    },
-    "hero": {
-      "eyebrow": "Çözüm Ortaklarımız",
-      "title": "Doğrulama, uyum ve dijital ürün verisi için seçili iş birlikleri",
-      "description": "ANKA, sürdürülebilirlik ve uyum projelerinde ihtiyaç duyulduğunda seçili çözüm ortaklarıyla yan yana çalışır. Doğrulama, belgelendirme, dijital ürün verisi, izlenebilirlik ve ürün pasaportu gibi başlıklarda danışmanlık çerçevesini birlikte netleştiriyoruz.",
-      "primaryCta": "Görüşme Planlayın",
-      "secondaryCta": "Hizmetleri İnceleyin",
-      "panel": {
-        "eyebrow": "",
-        "title": "İş Birliği Çerçevesi",
-        "description": "Çözüm ortaklarımızla amaç, kurumların sürdürülebilirlik, uyum, doğrulama ve dijital ürün verisi ihtiyaçlarını daha koordineli ve uygulanabilir bir yapıda ele almaktır.",
-        "items": [
-          "Tamamlayıcı Uzmanlık",
-          "Doğrulama ve Güven",
-          "Dijital Ürün Verisi",
-          "Pazar Hazırlığı"
-        ]
-      }
-    },
-    "ecosystem": {
-      "eyebrow": "Çözüm ortakları",
-      "title": "Doğrulama ve dijital ürün verisinde tamamlayıcı uzmanlıklar",
-      "description": "Her proje aynı uzmanlık bileşenlerini gerektirmez. Kapsam gerektiğinde doğrulama, belgelendirme ve dijital ürün verisi tarafını seçili ortaklarımızla birlikte devreye alıyor; çalışmayı ANKA’nın danışmanlık çizgisiyle uyumlu ve izlenebilir tutuyoruz."
-    },
-    "partners": {
-      "meva": {
-        "name": "Meva Global Certification Services B.V.",
-        "logoSrc": "/partners/meva-global-logo.png",
-        "initials": "MG",
-        "category": "Doğrulama, belgelendirme ve uygunluk değerlendirme",
-        "description": "Meva Global Certification Services B.V., doğrulama, belgelendirme ve uygunluk değerlendirme konusunda teknik hazırlık ve kanıt dosyası işlerini bizimle birlikte tamamlayan güçlü bir ortaktır. Doğrulama hazırlığı, belge düzeni ve pazar güveninin kritik olduğu adımlarda birlikte çalışıyoruz.",
-        "focus": [
-          "Doğrulama ve belgelendirme uzmanlığı",
-          "Kanıt dosyası ve teknik hazırlıkta birlikte çalışma",
-          "Pazar güveni ve uygunluk değerlendirme pratiği"
-        ],
-        "websiteCta": "Web Sitesini Ziyaret Edin",
-        "websiteUrl": "https://www.mevaglobalcertification.com"
-      },
-      "beyond": {
-        "name": "Beyond Barcode",
-        "logoSrc": "/partners/beyond-barcode-logo.png",
-        "initials": "BB",
-        "category": "Dijital Ürün Pasaportu, Ürün Verisi ve Değer Zinciri Uyumu",
-        "description": "Beyond Barcode; Dijital Ürün Pasaportu ve ürün verisi yönetiminde ANKA’nın yanında duran teknoloji tarafıdır. Karmaşık değer zincirlerinde ürün verisini düzenlemek, paylaşmak ve AB gerekliliklerine uygun yönetmek gerektiğinde danışmanlık yaklaşımımızı dijital ürün veri altyapısıyla bir araya getiriyoruz.",
-        "focus": [
-          "Dijital Ürün Pasaportu veri yapısı",
-          "Karmaşık değer zincirlerinde ürün veri yönetimi",
-          "AB regülasyonlarına uyumlu veri hazırlığı ve sunumu",
-          "Operasyonel yükü azaltan dijital izlenebilirlik yaklaşımı"
-        ],
-        "websiteCta": "Web Sitesini Ziyaret Edin",
-        "websiteUrl": "https://www.beyondbarcode.com/"
-      }
-    },
-    "model": {
-      "eyebrow": "İş Birliği Modeli",
-      "title": "Çözüm ortaklarımızı, projenin gerçek ihtiyacına göre sürece dahil ediyoruz",
-      "intro": "Her iş birliğini projenin kapsamına, teknik ihtiyacına ve kurumun önceliklerine göre birlikte şekillendiriyoruz. ANKA olarak danışmanlık sorumluluğunu net şekilde üstleniyor, çözüm ortaklarımızın uzmanlığını ise gerçekten ihtiyaç duyulan aşamada devreye alıyoruz.",
-      "s1": {
-        "title": "İhtiyacı Netleştiririz",
-        "body": "Hangi uzmanlık bileşenlerinin devreye girmesi gerektiğini birlikte netleştiriyoruz."
-      },
-      "s2": {
-        "title": "Kapsamı Eşleştiririz",
-        "body": "Danışmanlık, doğrulama, dijital ürün verisi veya teknik destek ihtiyacını doğru ortakla eşleştiriyoruz."
-      },
-      "s3": {
-        "title": "Rol ve Sorumlulukları Ayırırız",
-        "body": "Danışmanlık, teknik hazırlık, doğrulama ve dijital destek rollerini tek tek ayırıp herkesin sorumluluğunu görünür kılıyoruz."
-      },
-      "s4": {
-        "title": "Çalışmayı Koordine Ederiz",
-        "body": "Kurumun tekil ihtiyacına uygun, daha düzenli ve izlenebilir bir çalışma akışı oluşturuyoruz."
-      }
-    },
-    "finalCta": {
-      "title": "Projeniz için doğru uzmanlık bileşenlerini birlikte seçelim",
-      "description": "Sürdürülebilirlik, uyum, doğrulama veya dijital ürün verisi ihtiyacınızı birlikte masaya koyup danışmanlık ile ortak kapsamını şeffaf biçimde netleştirelim.",
-      "primaryCta": "Görüşme Planlayın",
-      "secondaryCta": "İletişime Geçin"
-    }
-  },
   "contactPage": {
     "meta": {
       "title": "İletişim",
@@ -2724,7 +2636,7 @@
       "opt1Description": "Hizmet alanlarımız, çalışma modelimiz ve olası iş birliği kapsamı hakkında kısa bir değerlendirme yapabiliriz.",
       "opt2Title": "Danışmanlık ve Proje Görüşmeleri",
       "opt2Description": "Kapsam, öncelik, veri ihtiyacı ve regülasyon gündeminize göre başlangıç çerçevesini birlikte netleştirebiliriz.",
-      "opt3Title": "Yazılım ve Demo Talepleri",
+      "opt3Title": "Yazılım ve Demo Planlama",
       "opt3Description": "Dijital çözümlerimizin kullanım senaryolarını, demo ihtiyacınızı ve uygun ürün kurgusunu birlikte değerlendirebiliriz."
     },
     "form": {
@@ -3025,7 +2937,7 @@
           "title": "CBAM İçin Veri ve Mali Etki Hazırlığı Nasıl Yapılandırılmalı?",
           "description": "Sadece raporlama değil; mali etki, veri kalitesi ve tedarikçi bilgisi açısından daha kontrollü bir hazırlık çerçevesi.",
           "cta": "İçeriği İnceleyin",
-          "body": "CBAM hazırlığı iki katmanlıdır: (1) gömülü emisyon hesabı için veri ve metodoloji disiplini, (2) mali etkiyi yönetim diline taşıyan görünürlük.\n\nSağlam bir yapı için:\n- Ürün/tesis kırılımını ve metodoloji seçimlerini standardize edin\n- Tedarikçi verisini format, kalite ve izlenebilirlik açısından yönetin\n- Varsayılan değer kullanımını sınırlarıyla şeffaflaştırın\n- Emisyon çıktısını mali etkiyle ilişkilendiren senaryo mantığı kurun\n\nAmaç, raporlama döneminde “veri toplama telaşı” değil; kontrollü ve tekrarlanabilir bir hesaplama ve karar destek akışı oluşturmaktır."
+          "body": "CBAM hazırlığı iki katmanlıdır: (1) gömülü emisyon hesabı için veri ve metodoloji disiplini, (2) mali etkiyi yönetim diline taşıyan görünürlük.\n\nSağlam bir yapı için:\n- Ürün/tesis kırılımını ve metodoloji seçimlerini standardize edin\n- Tedarikçi verisini format, kalite ve izlenebilirlik açısından yönetin\n- Varsayılan değer kullanımını sınırlarıyla şeffaflaştırın\n- Emisyon sonuçlarını mali etkiyle ilişkilendiren senaryo mantığı kurun\n\nAmaç, raporlama döneminde “veri toplama telaşı” değil; kontrollü ve tekrarlanabilir bir hesaplama ve karar destek akışı oluşturmaktır."
         },
         "dppPrep": {
           "category": "Ürün",
@@ -3185,14 +3097,14 @@
         "evidence": "Kanıt hazırlığı",
         "evidenceHint": "Onaylı / toplam kanıt",
         "risks": "Açık bulgu",
-        "risksHint": "Ele alınması gereken kontrol çıktıları",
+        "risksHint": "Ele alınması gereken kontrol sonuçları",
         "technicalFiles": "Teknik dosyalar",
         "technicalFilesHint": "Çalışma alanındaki teknik dosyalar",
         "technicalFilesBlocked": "{count} bloke"
       },
       "tables": {
         "risksTitle": "Uyum riskleri (temel)",
-        "risksSubtitle": "Bulgular kural çerçevesinin yapılandırılmış çıktılarıdır. PPWR mantığı iteratif eklenir.",
+        "risksSubtitle": "Bulgular kural çerçevesinin yapılandırılmış sonuçlarıdır. PPWR mantığı iteratif eklenir.",
         "scenariosTitle": "Senaryo karşılaştırma",
         "scenariosSubtitle": "Mevcut ambalajı alternatiflerle karşılaştırın ve karar notları ekleyin.",
         "viewAll": "Tümünü gör",
@@ -3224,12 +3136,12 @@
           "description": "Sorumluluk şablonlarını tanımlayın ve izlenebilir varsayımlarla SKU/pazar bazında uygulayın."
         },
         "market": {
-          "title": "Pazar overlay’leri",
-          "description": "Ulusal nüansları ürün sayfalarına gömmeden ülke overlay’leri ekleyin."
+          "title": "Pazar katmanları",
+          "description": "Ulusal nüansları ürün sayfalarına gömmeden ülke katmanları ekleyin."
         },
         "audit": {
-          "title": "Denetime hazır çıktı",
-          "description": "Müşteri/ithalatçı için hazır sorumluluk çıktı paketleri hazırlayın."
+          "title": "Denetime hazır dosya",
+          "description": "Müşteri/ithalatçı için hazır sorumluluk raporlama paketleri hazırlayın."
         }
       },
       "table": {
@@ -3242,7 +3154,7 @@
       "subtitle": "Kural kontrollerini çalıştırın ve bulguları pazar, SKU, BOM ve kanıt bağlamında triage edin.",
       "table": {
         "title": "Bulgular",
-        "subtitle": "Önem ve kategori kural odaklıdır; efektif tarih ve ülke overlay’leri mimaride birinci sınıftır."
+        "subtitle": "Önem ve kategori kural odaklıdır; yürürlük tarihi ve ülke katmanları veri modelinin merkezindedir."
       }
     },
     "evidence": {
@@ -3266,12 +3178,12 @@
       },
       "table": {
         "title": "Senaryolar",
-        "subtitle": "Ağırlık deltası hesaplanır; uyum/dokümantasyon deltası PPWR kural çıktıları için ayrılmıştır."
+        "subtitle": "Ağırlık deltası hesaplanır; uyum/dokümantasyon deltası PPWR kural sonuçları için ayrılmıştır."
       }
     },
     "technicalFile": {
       "title": "Teknik Dosya",
-      "subtitle": "SKU bazında teknik dokümantasyon hazırlığını izleyin. Kanıt ve kural çıktıları hazırlık görünümüne beslenir.",
+      "subtitle": "SKU bazında teknik dokümantasyon hazırlığını izleyin. Kanıt ve kural sonuçları hazırlık görünümüne beslenir.",
       "kpis": {
         "total": "İzlenen SKU",
         "ready": "Hazır",
@@ -3293,10 +3205,10 @@
     },
     "markets": {
       "title": "Pazarlar",
-      "subtitle": "Pazar kapsamını yönetin ve ulusal EPR/administratif nüanslar için overlay alanlarını saklayın.",
+      "subtitle": "Pazar kapsamını yönetin ve ulusal EPR/idari nüanslar için katman alanlarını saklayın.",
       "table": {
         "title": "Pazar kapsamı",
-        "subtitle": "Overlay’ler pazar bazında eklenir; çekirdek PPWR yapısı dağılmaz."
+        "subtitle": "Katmanlar pazar bazında eklenir; PPWR ana yapısı dağılmaz."
       }
     },
     "settings": {
@@ -3309,17 +3221,17 @@
           "cards": {
             "roles": {
               "title": "Roller ve yetkiler",
-              "description": "Ürün, BOM, kanıt ve teknik dosya çıktıları için yetkileri tanımlayın."
+              "description": "Ürün, BOM, kanıt ve teknik dosyalar için yetkileri tanımlayın."
             },
             "markets": {
               "title": "Pazar kapsamı",
-              "description": "Pazarları aktif edin ve yerel nüanslar için overlay notları ekleyin."
+              "description": "Pazarları aktif edin ve yerel nüanslar için katman notları ekleyin."
             }
           }
         },
         "rules": {
           "title": "Kural motoru",
-          "subtitle": "Kataloglar, overlay’ler ve efektif tarih değerlendirme",
+          "subtitle": "Kataloglar, katmanlar ve yürürlük tarihi değerlendirmesi",
           "cards": {
             "catalogs": {
               "title": "Kural katalogları",

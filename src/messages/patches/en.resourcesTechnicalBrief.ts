@@ -48,7 +48,7 @@ export const enResourcesTechnicalBriefPatch: JsonObject = {
           technicalBrief: {
             paragraphs: [
               "In sustainability reporting, the main technical risk is managing data and evidence through unstructured email and file sharing. Without revision traceability and clear ownership, cross-functional projects lose control.",
-              "A digital workspace is not a software promise—it is a process architecture that makes collection, review, and delivery visible. This brief summarises which building blocks to establish first.",
+              "A digital workspace is not a software promise—it is a process architecture that makes collection, review, and reporting visible. This brief summarises which building blocks to establish first.",
             ],
           },
         },

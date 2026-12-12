@@ -4,8 +4,10 @@ import {
   SoftwareCapabilityStrip,
   SoftwareConsultingSection,
   SoftwareFinalCtaSection,
+  SoftwareFlagshipShowcase,
   SoftwareHeroSection,
-  SoftwarePortfolio,
+  SoftwareMoreModules,
+  SoftwareRegulationStrip,
 } from "@/components/software";
 import { routing } from "@/i18n/routing";
 
@@ -38,7 +40,9 @@ export default async function SoftwarePage({ params }: PageProps) {
   return (
     <>
       <SoftwareHeroSection t={t} />
-      <SoftwarePortfolio t={t} />
+      <SoftwareRegulationStrip t={t} />
+      <SoftwareFlagshipShowcase t={t} />
+      <SoftwareMoreModules t={t} />
       <SoftwareCapabilityStrip t={t} />
       <SoftwareConsultingSection t={t} />
       <SoftwareFinalCtaSection t={t} />

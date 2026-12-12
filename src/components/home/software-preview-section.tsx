@@ -1,15 +1,19 @@
-import Image from "next/image";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 import { AppButton } from "@/components/ui/app-button";
 import { Container } from "@/components/container";
 import { SectionHeading } from "@/components/section-heading";
+import { FlagshipMock } from "@/components/software/mocks/flagship-mock";
 import type { IntlTranslator } from "@/lib/i18n-types";
-import { homeCardClassName } from "@/lib/home-classes";
+import { readRawString } from "@/lib/intl-raw";
 import { SECTION_PAD_EMPHASIS } from "@/lib/section-layout";
 import { Link } from "@/i18n/navigation";
+import {
+  SOFTWARE_FLAGSHIP_ACCENT,
+  SOFTWARE_FLAGSHIP_SLUGS,
+  SOFTWARE_SUPPORTING_SLUGS,
+} from "@/lib/software-flagship";
 import { softwareHrefForDisplaySlug } from "@/lib/software-module-anchors";
-import type { SoftwarePortfolioDisplaySlug } from "@/lib/software-module-anchors";
-import { getSoftwareDashboardImageSrc, HOME_SOFTWARE_HIGHLIGHT_ORDER } from "@/lib/software-visual-assets";
 import { cn } from "@/lib/utils";
 
 type Props = Readonly<{
@@ -26,7 +30,7 @@ export function SoftwarePreviewSection({ t, tSoftware }: Props) {
       )}
     >
       <Container className="max-w-7xl xl:max-w-[86rem] 2xl:max-w-[92rem]">
-        <div className="mx-auto flex max-w-[min(100%,56rem)] flex-col gap-5 sm:mx-0 sm:max-w-none">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
           <SectionHeading
             titleAs="h2"
             accentRule
@@ -36,82 +40,86 @@ export function SoftwarePreviewSection({ t, tSoftware }: Props) {
             description={t("software.description")}
             descriptionClassName="max-w-[min(100%,52rem)] text-pretty text-[0.9375rem] leading-relaxed sm:text-lg sm:leading-[1.65]"
           />
+          <AppButton asChild className="shrink-0 self-start lg:self-auto">
+            <Link href="/software">
+              {t("software.cta")}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </AppButton>
         </div>
 
-        <div className="mt-10 sm:mt-12">
-          <article
-            className={cn(
-              homeCardClassName(true),
-              "border-l-[3px] border-l-accent/80 bg-background/95 p-6 sm:p-8 lg:p-9",
-            )}
-          >
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
-              <div className="min-w-0 max-w-prose flex-1">
-                {t("software.portfolioTitle") ? (
-                  <p className="text-balance text-base font-semibold tracking-tight text-foreground sm:text-lg">
-                    {t("software.portfolioTitle")}
-                  </p>
-                ) : null}
-                {t("software.portfolioSupport") ? (
-                  <p className="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground sm:text-[0.9375rem] sm:leading-relaxed">
-                    {t("software.portfolioSupport")}
-                  </p>
-                ) : null}
-                {t("software.note") ? (
-                  <p className="mt-4 text-pretty text-sm leading-relaxed text-muted-foreground">{t("software.note")}</p>
-                ) : null}
-              </div>
-            </div>
-
-            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {HOME_SOFTWARE_HIGHLIGHT_ORDER.map((slug: SoftwarePortfolioDisplaySlug) => {
-                const src = getSoftwareDashboardImageSrc(slug);
-                const href = softwareHrefForDisplaySlug(slug);
-                const tt = tSoftware as unknown as (key: string) => string;
-                const title = tt(`portfolio.products.${slug}.title`);
-                const alt = tt(`portfolio.products.${slug}.screenshotAlt`).trim() || title;
-
-                return (
-                  <Link
-                    key={slug}
-                    href={href}
-                    className={cn(
-                      "group flex min-h-0 flex-col overflow-hidden rounded-xl border border-border/70 bg-white/95 shadow-[0_14px_40px_-32px_rgba(15,23,42,0.28)] ring-1 ring-inset ring-primary/[0.04]",
-                      "transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:shadow-[0_22px_52px_-36px_rgba(8,145,178,0.35)]",
-                    )}
-                  >
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-b from-slate-50/95 to-white">
-                      {src ? (
-                        <Image
-                          src={src}
-                          alt={alt}
-                          fill
-                          sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 22vw"
-                          className="object-contain object-center p-2 sm:p-2.5"
-                          quality={88}
-                        />
+        <ul className="mt-10 grid gap-6 sm:mt-12 md:grid-cols-2 xl:grid-cols-4 lg:gap-7">
+          {SOFTWARE_FLAGSHIP_SLUGS.map((slug) => {
+            const title = readRawString(tSoftware, `portfolio.products.${slug}.title`);
+            const regulation = readRawString(tSoftware, `flagship.products.${slug}.regulation`);
+            const tagline = readRawString(tSoftware, `flagship.products.${slug}.tagline`);
+            const badge = readRawString(tSoftware, `flagship.products.${slug}.badge`);
+            const accent = SOFTWARE_FLAGSHIP_ACCENT[slug];
+            return (
+              <li key={slug} className="min-w-0">
+                <Link
+                  href={`/software/${slug}`}
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border/70 bg-white shadow-[0_24px_60px_-44px_rgba(15,23,42,0.5)] transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:shadow-[0_34px_80px_-44px_rgba(15,23,42,0.55)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                  style={{ borderTopColor: accent, borderTopWidth: 3 }}
+                >
+                  <div className="border-b border-border/60 bg-gradient-to-b from-slate-50 to-white p-3 sm:p-4">
+                    <div className="overflow-hidden rounded-xl ring-1 ring-slate-900/[0.06]">
+                      <FlagshipMock t={tSoftware} slug={slug} />
+                    </div>
+                  </div>
+                  <div className="flex flex-1 flex-col px-5 py-5 sm:px-6">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {regulation ? (
+                        <span
+                          className="inline-flex w-fit items-center gap-2 rounded-full px-2.5 py-0.5 text-[0.6875rem] font-semibold tracking-[0.06em]"
+                          style={{ backgroundColor: `${accent}14`, color: accent }}
+                        >
+                          <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: accent }} aria-hidden />
+                          {regulation}
+                        </span>
+                      ) : null}
+                      {badge ? (
+                        <span className="inline-flex w-fit items-center rounded-full bg-primary px-2.5 py-0.5 text-[0.6875rem] font-semibold tracking-[0.04em] text-primary-foreground">
+                          {badge}
+                        </span>
                       ) : null}
                     </div>
-                    <div className="border-t border-border/55 bg-white/95 px-3 py-3 sm:px-3.5 sm:py-3.5">
-                      <p className="text-center text-xs font-semibold leading-snug text-foreground sm:text-left sm:text-[0.8125rem]">
-                        {title}
+                    <p className="mt-3 text-balance text-lg font-semibold leading-snug tracking-tight text-foreground">
+                      {title}
+                    </p>
+                    {tagline ? (
+                      <p className="mt-1.5 text-pretty text-sm leading-relaxed text-muted-foreground sm:text-[0.9375rem]">
+                        {tagline}
                       </p>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </article>
-        </div>
+                    ) : null}
+                    <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-primary transition-colors group-hover:text-accent">
+                      {readRawString(tSoftware, "flagship.exploreCta")}
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                    </span>
+                  </div>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
 
-        <div className="mt-8 flex justify-center sm:mt-9 sm:justify-start">
-          <AppButton
-            variant="outline"
-            asChild
-            className="border-slate-300/90 bg-white/80 hover:border-accent/40 hover:bg-primary/[0.04] hover:text-primary"
-          >
-            <Link href="/software">{t("software.cta")}</Link>
-          </AppButton>
+        <div className="mt-8 flex flex-col gap-3 rounded-2xl border border-border/70 bg-background/80 px-5 py-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:px-6">
+          <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            {t("software.moreLabel")}
+          </p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {SOFTWARE_SUPPORTING_SLUGS.map((slug) => (
+              <li key={slug}>
+                <Link
+                  href={softwareHrefForDisplaySlug(slug)}
+                  className="inline-flex items-center gap-1 text-sm font-medium text-foreground/85 transition-colors hover:text-accent"
+                >
+                  {readRawString(tSoftware, `portfolio.products.${slug}.title`)}
+                  <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </Container>
     </section>

@@ -8,6 +8,9 @@ export const SOFTWARE_PORTFOLIO_SLUGS = [
   "supplier-data-evidence-workflow",
   "esg-evidence-reporting-workspace",
   "agri-climate-platform",
+  "cbam-atlas",
+  "lumen",
+  "aquatrack",
 ] as const;
 
 export type SoftwarePortfolioSlug = (typeof SOFTWARE_PORTFOLIO_SLUGS)[number];
@@ -15,13 +18,16 @@ export type SoftwarePortfolioSlug = (typeof SOFTWARE_PORTFOLIO_SLUGS)[number];
 /** Display order on /software. */
 export const SOFTWARE_PORTFOLIO_ORDER: readonly SoftwarePortfolioSlug[] = [
   "cbam-calculation-engine",
+  "cbam-atlas",
   "cbam-compliance-console",
   "eudr-due-diligence-traceability",
   "digital-product-passport-platform",
   "packaging-compliance-tool",
+  "agri-climate-platform",
+  "lumen",
+  "aquatrack",
   "supplier-data-evidence-workflow",
   "esg-evidence-reporting-workspace",
-  "agri-climate-platform",
 ] as const;
 
 export function isSoftwarePortfolioSlug(value: string): value is SoftwarePortfolioSlug {

@@ -20,7 +20,6 @@ const FOOTER_NAV_HREFS = [
   "/services",
   "/software",
   "/sectors",
-  "/partners",
   "/resources",
   "/contact",
 ] as const;
@@ -77,7 +76,6 @@ export async function AppFooter() {
     tNav("services"),
     tNav("software"),
     tNav("sectors"),
-    tNav("partners"),
     tNav("insights"),
     tNav("contact"),
   ] as const;

@@ -149,7 +149,7 @@ export const trSectorsDetailPatch: JsonObject = {
           },
           ankaApproach: {
             paragraphs: [
-              "ANKA, ambalaj ve malzeme çalışmalarında ürün-ambalaj veri mimarisini kurar; PPWR, LCA ve beyan gereksinimlerini aynı teknik dosya mantığında toplar.",
+              "ANKA, ambalaj ve malzeme çalışmalarında ürün-ambalaj veri yapısını kurar; PPWR, LCA ve beyan gereksinimlerini aynı teknik dosya mantığında toplar.",
               "Hesaplama, beyan ve kanıt akışını portföy düzeyinde yönetilebilir kılar; pazar ve regülasyon beklentilerine karşı tutarlı bir hazırlık ritmi oluştururuz.",
             ],
           },

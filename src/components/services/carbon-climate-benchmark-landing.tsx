@@ -131,7 +131,7 @@ export function CarbonClimateBenchmarkLanding({
         ] as const)
       : localeVariant === "nl"
         ? ([
-            "Organisaties die naar Europa leveren of koolstofdata leveren",
+            "Organisaties die producten of koolstofdata aan de Europese markt verstrekken",
             "Teams die antwoorden op CBAM- en inkoperdataverzoeken",
             "Directie, kwaliteit, compliance en duurzaamheid",
           ] as const)

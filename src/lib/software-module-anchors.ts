@@ -12,6 +12,9 @@ export const SOFTWARE_MODULE_ANCHORS = [
   "supplier-data",
   "esg-workspace",
   "agri-climate",
+  "cbam-atlas",
+  "lumen",
+  "aquatrack",
 ] as const;
 
 export type SoftwareModuleAnchorId = (typeof SOFTWARE_MODULE_ANCHORS)[number];
@@ -24,17 +27,21 @@ export type SoftwarePortfolioDisplaySlug =
 
 export const SOFTWARE_PORTFOLIO_DISPLAY_ORDER: readonly SoftwarePortfolioDisplaySlug[] = [
   "cbam-calculation-engine",
+  "cbam-atlas",
   "cbam-compliance-console",
   "eudr-due-diligence-traceability",
   "digital-product-passport-platform",
   "packaging-compliance-tool",
+  "agri-climate-platform",
+  "lumen",
+  "aquatrack",
   "supplier-data-evidence-workflow",
   "esg-evidence-reporting-workspace",
-  "agri-climate-platform",
 ] as const;
 
 const CBAM_DISPLAY_SLUGS = new Set<SoftwarePortfolioDisplaySlug>([
   "cbam-calculation-engine",
+  "cbam-atlas",
   "cbam-compliance-console",
 ]);
 
@@ -59,6 +66,9 @@ export const SOFTWARE_DISPLAY_TO_ANCHOR: Record<SoftwarePortfolioDisplaySlug, st
     "supplier-data-evidence-workflow": "supplier-data",
     "esg-evidence-reporting-workspace": "esg-workspace",
     "agri-climate-platform": "agri-climate",
+    "cbam-atlas": "cbam-atlas",
+    lumen: "lumen",
+    aquatrack: "aquatrack",
   };
 
 export function softwareHrefForDisplaySlug(

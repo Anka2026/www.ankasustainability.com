@@ -15,7 +15,7 @@ export const trResourcesTechnicalBriefPatch: JsonObject = {
         "cbam-data-financial-impact": {
           technicalBrief: {
             paragraphs: [
-              "CBAM’de teknik hazırlık, gömülü emisyon verisinin ürün ve tesis kırılımında tutarlı tanımlanmasıyla başlar. Metodoloji seçimi, varsayılan değer sınırları ve tedarikçi beyanları aynı kontrol çerçevesinde yönetilmezse hesaplama savunulabilirliği düşer.",
+              "CBAM (SKDM)’de teknik hazırlık, gömülü emisyon verisinin ürün ve tesis kırılımında tutarlı tanımlanmasıyla başlar. Metodoloji seçimi, varsayılan değer sınırları ve tedarikçi beyanları aynı kontrol çerçevesinde yönetilmezse hesaplama savunulabilirliği düşer.",
               "Finans ve operasyon ekipleri genelde mali etkiyi raporlama dönemine yakın ele alır. Bu rehber, veri kalitesi ile mali senaryoların nasıl aynı yapı altında toplanacağını özetler.",
             ],
           },
@@ -31,7 +31,7 @@ export const trResourcesTechnicalBriefPatch: JsonObject = {
         "ppwr-product-packaging-data": {
           technicalBrief: {
             paragraphs: [
-              "PPWR kapsamında ambalaj verisi, ürün master verisi ve uyum beyanı aynı mimaride yönetilmelidir. Malzeme kompozisyonu, ağırlık ve sorumluluk haritası parçalı tutulduğunda pazar yerleştirme riski artar.",
+              "PPWR için ambalaj verisi, ürün ana verisi ve uyum beyanı aynı yapıda yönetilmelidir. Malzeme kompozisyonu, ağırlık ve sorumluluk haritası parçalı tutulduğunda pazara giriş riski artar.",
               "Tasarım ve satın alma kararları çoğu zaman uyum verisi güncellenmeden alınır. Bu rehber, ambalaj envanteri ile regülasyon beklentilerini nasıl eşleştireceğinizi özetler.",
             ],
           },
@@ -48,7 +48,7 @@ export const trResourcesTechnicalBriefPatch: JsonObject = {
           technicalBrief: {
             paragraphs: [
               "Sürdürülebilirlik raporlamasında teknik risk, veri ve kanıtın e-posta ile dağınık yönetilmesidir. Revizyon izi, sorumluluk ve ilerleme görünürlüğü olmadan çok fonksiyonlu projeler kontrol dışına çıkar.",
-              "Dijital çalışma alanı bir yazılım vaadi değil; toplama, kontrol ve teslim adımlarını görünür kılan bir süreç mimarisidir. Bu rehber, hangi yapı taşlarının önce kurulması gerektiğini özetler.",
+              "Dijital çalışma alanı bir yazılım vaadi değil; toplama, kontrol ve raporlama adımlarını görünür kılan bir süreç yapısıdır. Bu rehber, hangi yapı taşlarının önce kurulması gerektiğini özetler.",
             ],
           },
         },

@@ -19,7 +19,7 @@ export const ESG_WORKSPACE_DASHBOARD_SRC =
 export const AGRI_CLIMATE_DASHBOARD_SRC =
   "/images/software/arvenza-agri-climate-platform-dashboard.png";
 
-const DASHBOARD_SRC_BY_SLUG = {
+const DASHBOARD_SRC_BY_SLUG: Partial<Record<SoftwarePortfolioDisplaySlug, string>> = {
   "cbam-calculation-engine": CBAM_CALCULATION_ENGINE_DASHBOARD_SRC,
   "cbam-compliance-console": CBAM_COMPLIANCE_CONSOLE_DASHBOARD_SRC,
   "eudr-due-diligence-traceability": EUDR_DASHBOARD_PREVIEW_SRC,
@@ -28,19 +28,7 @@ const DASHBOARD_SRC_BY_SLUG = {
   "supplier-data-evidence-workflow": SUPPLIER_DATA_DASHBOARD_SRC,
   "esg-evidence-reporting-workspace": ESG_WORKSPACE_DASHBOARD_SRC,
   "agri-climate-platform": AGRI_CLIMATE_DASHBOARD_SRC,
-} as const satisfies Record<SoftwarePortfolioDisplaySlug, string>;
-
-/** Home + marketing highlights — user-facing order (matches service narratives). */
-export const HOME_SOFTWARE_HIGHLIGHT_ORDER: readonly SoftwarePortfolioDisplaySlug[] = [
-  "cbam-calculation-engine",
-  "cbam-compliance-console",
-  "eudr-due-diligence-traceability",
-  "packaging-compliance-tool",
-  "digital-product-passport-platform",
-  "supplier-data-evidence-workflow",
-  "esg-evidence-reporting-workspace",
-  "agri-climate-platform",
-];
+};
 
 export type SoftwareCardPreviewKind = "dashboard" | "fallback";
 

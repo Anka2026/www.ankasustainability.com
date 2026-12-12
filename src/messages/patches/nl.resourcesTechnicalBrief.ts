@@ -39,7 +39,7 @@ export const nlResourcesTechnicalBriefPatch: JsonObject = {
         "scope-3-supplier-data": {
           technicalBrief: {
             paragraphs: [
-              "De technische uitdaging bij Scope 3 is leveranciersinformatie omzetten in een herhaalbare datastroom. Eenmalige enquêtes zonder segmentatie en kwaliteitscontroles leveren geen duurzame inventarisdata op.",
+              "De technische uitdaging bij Scope 3 is leveranciersinformatie omzetten in een herhaalbare datastroom. Eenmalige enquêtes zonder segmentatie en kwaliteitscontroles resulteren niet in duurzame inventarisdata.",
               "Organisaties starten met verzamelen voordat definities en bewijsregels zijn afgesproken, wat elke rapportagecyclus opnieuw onderhandeling vereist. Deze brief verduidelijkt een geprioriteerde leveranciersdatastructuur.",
             ],
           },
@@ -48,7 +48,7 @@ export const nlResourcesTechnicalBriefPatch: JsonObject = {
           technicalBrief: {
             paragraphs: [
               "In duurzaamheidsrapportage is het grootste technische risico data en bewijs via ongestructureerde e-mail en bestandsdeling te beheren. Zonder revisiespoor en helder eigenaarschap raken multidisciplinaire projecten uit controle.",
-              "Een digitale werkomgeving is geen softwarebelofte—het is een procesarchitectuur die verzamelen, review en oplevering zichtbaar maakt. Deze brief vat samen welke bouwstenen eerst moeten worden ingericht.",
+              "Een digitale werkomgeving is geen softwarebelofte—het is een procesarchitectuur die verzamelen, review en rapportage zichtbaar maakt. Deze brief vat samen welke bouwstenen eerst moeten worden ingericht.",
             ],
           },
         },

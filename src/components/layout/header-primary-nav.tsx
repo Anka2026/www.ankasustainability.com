@@ -43,7 +43,6 @@ const NAV_ROUTES = [
   { href: "/about", key: "about" as const },
   { href: "/software", key: "software" as const },
   { href: "/sectors", key: "sectors" as const },
-  { href: "/partners", key: "partners" as const },
   { href: "/resources", key: "insights" as const },
 ] as const;
 

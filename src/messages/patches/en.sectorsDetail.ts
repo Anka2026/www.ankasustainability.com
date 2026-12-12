@@ -198,7 +198,7 @@ export const enSectorsDetailPatch: JsonObject = {
           ankaApproach: {
             paragraphs: [
               "ANKA structures building-materials work around trustworthy product environmental profiles—linking LCA, EPD, carbon footprint, and technical declaration needs to how plants, products, and customer requests actually flow.",
-              "We help teams build repeatable calculation and documentation routines that support market access and review, rather than one-off project outputs that are hard to maintain across the portfolio.",
+              "We help teams build repeatable calculation and documentation routines that support market access and review, rather than one-off project results that are hard to maintain across the portfolio.",
             ],
           },
         },

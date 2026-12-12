@@ -141,7 +141,7 @@ export const trResourcesInsightsPatch: JsonObject = {
           sections: {
             whyMatters: {
               paragraphs: [
-                "Dijital Ürün Pasaportu (DPP), ürün bilgisini statik dosyalar yerine ilişkili ve güncellenebilir kayıtlar olarak ele almayı gerektirir. Pazara sunulan ürünlerde beyan, izlenebilirlik ve paylaşım beklentileri giderek veri mimarisi sorusuna dönüşüyor.",
+                "Dijital Ürün Pasaportu (DPP), ürün bilgisini statik dosyalar yerine ilişkili ve güncellenebilir kayıtlar olarak ele almayı gerektirir. Pazara sunulan ürünlerde beyan, izlenebilirlik ve paylaşım beklentileri giderek veri yapısı sorusuna dönüşüyor.",
                 "Alan listesi oluşturmak tek başına yeterli değildir; veri sahipliği, kanıt bağlantıları ve paylaşım senaryoları birlikte tasarlanmalıdır.",
               ],
             },
@@ -175,7 +175,7 @@ export const trResourcesInsightsPatch: JsonObject = {
             },
             ankaApproach: {
               paragraphs: [
-                "ANKA, DPP hazırlığını ürün veri mimarisi ve kanıt düzeni üzerinden kurgular. Kritik alanlar önceliklendirilir; sahiplik, doğrulama ve paylaşım akışları işletilebilir bir modele dönüştürülür.",
+                "ANKA, DPP hazırlığını ürün veri yapısı ve kanıt düzeni üzerinden kurgular. Kritik alanlar önceliklendirilir; sahiplik, doğrulama ve paylaşım akışları işletilebilir bir modele dönüşür.",
                 "Bu çalışma şirketlere hazırlık seviyelerini değerlendirme, öncelikli veri alanlarını netleştirme ve ürün düzeyinde daha izlenebilir bir beyan yapısı kurma imkânı sunar.",
               ],
             },
@@ -289,7 +289,7 @@ export const trResourcesInsightsPatch: JsonObject = {
             whyMatters: {
               paragraphs: [
                 "Raporlama projeleri; veri sahipliği, revizyon yönetimi, kanıt bağlantıları ve ilerleme takibi zayıf olduğunda hızla dağılır. E-posta, paylaşılan dosyalar ve dağınık listeler uzun vadede savunulabilir bir süreç üretmez.",
-                "Dijital çalışma alanı; toplama, kontrol ve teslim adımlarını görünür kılar. Danışmanlık ve iç ekipler aynı gerçeklik üzerinden çalışır.",
+                "Dijital çalışma alanı; toplama, kontrol ve raporlama adımlarını görünür kılar. Danışmanlık ve iç ekipler aynı gerçeklik üzerinden çalışır.",
               ],
             },
             whoItConcerns: {

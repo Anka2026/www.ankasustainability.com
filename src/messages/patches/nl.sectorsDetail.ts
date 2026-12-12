@@ -198,7 +198,7 @@ export const nlSectorsDetailPatch: JsonObject = {
           ankaApproach: {
             paragraphs: [
               "ANKA structureert bouwmaterialenwerk rond betrouwbare productmilieuprofielen—LCA, EPD, carbon footprint en technische verklaringen gekoppeld aan hoe fabrieken, producten en klantvragen daadwerkelijk lopen.",
-              "We helpen teams herhaalbare berekenings- en documentatieroutines op te bouwen die markttoegang en review ondersteunen, in plaats van eenmalige projectoutput die moeilijk over het portfolio te onderhouden is.",
+              "We helpen teams herhaalbare berekenings- en documentatieroutines op te bouwen die markttoegang en review ondersteunen, in plaats van eenmalige projectresultaten die moeilijk over het portfolio te onderhouden is.",
             ],
           },
         },

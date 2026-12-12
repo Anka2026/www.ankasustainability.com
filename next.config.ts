@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
           destination: `/${locale}/sectors`,
           permanent: true,
         },
+        {
+          source: `/${locale}/partners`,
+          destination: `/${locale}`,
+          permanent: true,
+        },
       );
     }
     list.push(

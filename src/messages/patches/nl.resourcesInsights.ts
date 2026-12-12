@@ -191,7 +191,7 @@ export const nlResourcesInsightsPatch: JsonObject = {
             whoItConcerns: {
               bullets: [
                 "Packaging- en productteams die specificaties en varianten beheren",
-                "Inkoop en leveranciers die verklaringen en bewijs leveren",
+                "Inkoop en leveranciers die verklaringen en bewijs verstrekken",
                 "Compliance en sustainability rond verpakkingsverplichtingen",
                 "Finance en operations die kosten- en heffingslogica willen doorzien",
               ],
@@ -238,7 +238,7 @@ export const nlResourcesInsightsPatch: JsonObject = {
               bullets: [
                 "Sustainability- en carbon-teams die Scope 3 rapporteren",
                 "Inkoop en supplier management die data opvragen en opvolgen",
-                "Finance die spend- en activiteitsdata levert",
+                "Finance die spend- en activiteitsdata verstrekt",
                 "Data- en governance-teams die definities en kwaliteit bewaken",
               ],
             },
