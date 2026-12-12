@@ -7,7 +7,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
       title: "AB Düzenlemeleri İçin Tasarlanmış Uzman Platformlar",
       description:
         "CBAM (SKDM) gömülü emisyon hesabından PPWR ambalaj uyumuna, EUDR özen yükümlülüğünden dijital ürün pasaportuna—Arvenza, mevzuatın talep ettiği veriyi, kanıtı ve onay izini tek çalışma alanında toplar",
-      cta: "Tüm yazılımları keşfedin",
+      cta: "Tüm Yazılımları İnceleyin",
       moreLabel: "Ek çalışma alanları",
     },
   },
@@ -23,7 +23,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
       description:
         "Arvenza; CBAM (SKDM) gömülü emisyon hesabını, PPWR ambalaj uyumunu, EUDR özen yükümlülüğünü ve dijital ürün pasaportlarını mevzuat maddelerine dayalı kurallar, tedarikçi kanıtı ve kesintisiz denetim iziyle yönetir",
       primaryCta: "Demo Planla",
-      secondaryCta: "Ürünleri keşfedin",
+      secondaryCta: "Ürünleri İnceleyin",
       trust: [
         "Mevzuat maddelerine izlenebilir kurallar",
         "Tedarikçi portalı ve onay akışı",
@@ -43,7 +43,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
     },
     flagship: {
       eyebrow: "Yazılımlar",
-      title: "Her Düzenleme İçin Uzman Bir Platform",
+      title: "Her Düzenlemeye Özel Bir Platform",
       description:
       "Her Arvenza ürünü, bir düzenlemenin ya da standardın gerçek iş akışına göre tasarlandı. Hangi verinin kimden ve hangi kanıtla alınacağı, hangi kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kesinleşeceği her üründe açıkça tanımlanır",
       exploreCta: "Ürünü İnceleyin",
@@ -121,19 +121,19 @@ export const trSoftwareShowcasePatch: JsonObject = {
           stats: [
             { value: "9", label: "ESPR Sektör Şablonu" },
             { value: "4", label: "Erişim Sınıfı" },
-            { value: "2FA", label: "Çok Kiracılı Yalıtım" },
+            { value: "2FA", label: "İki Faktörlü Doğrulama" },
           ],
         },
       },
     },
     moreModules: {
       eyebrow: "Ek çalışma alanları",
-      title: "Programınızı Tamamlayan Çalışma Alanları",
+      title: "Uyum Programınızı Güçlendiren Modüller",
       description:
         "Ana platformlarla aynı veri disiplinini paylaşan modüller: ithalat portföyü görünürlüğü, tedarikçi verisi, ESG kanıtı ve tarımsal iklim programları için",
       items: {
         "cbam-compliance-console":
-          "İthalat portföyü, CN kodları ve sertifika maruziyeti için ithalatçı odaklı CBAM kontrol yüzeyi",
+          "İthalatçılar için CBAM konsolu: ithalat portföyü, CN kodları ve sertifika yükümlülüğü tek ekranda",
         "supplier-data-evidence-workflow":
           "Yapılandırılmış veri talepleri, eksik alan takibi ve kanıta bağlı onay akışı",
         "esg-evidence-reporting-workspace":
@@ -149,7 +149,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
         "Tüm Arvenza ürünleri aynı mühendislik ilkelerine dayanır: veri sessizce düzeltilmez, her karar izlenir, her belge sürümüyle saklanır",
       items: [
         {
-          title: "Hata Durumunda Durdurma",
+          title: "Eksik Veride Kontrollü Durdurma",
           description:
             "Eksik ya da çelişkili veri sessizce varsayılana çevrilmez; işlem kodlu bir uyarıyla durur ve sorumluya yönlendirilir",
         },
@@ -159,17 +159,17 @@ export const trSoftwareShowcasePatch: JsonObject = {
             "Her değişiklik kim, ne zaman ve neden bilgisiyle kaydedilir; kritik kayıtlar hash zinciri ve anlık görüntülerle korunur",
         },
         {
-          title: "Rol Bazlı Erişim Ve Yalıtım",
+          title: "Rol Bazlı Erişim ve Veri Yalıtımı",
           description:
             "Alıcı, tedarikçi, inceleyici ve yönetici rolleri ayrıdır; her kuruluşun verisi çok kiracılı yapıda yalıtılır",
         },
         {
-          title: "Excel Ve CSV İçe Aktarma",
+          title: "Excel ve CSV İçe Aktarma",
           description:
             "Mevcut tablolarınız eşleme ve doğrulama adımlarıyla içeri alınır; geçiş için sıfırdan veri girişi gerekmez",
         },
         {
-          title: "Word Ve PDF Belgeler",
+          title: "Word ve PDF Belgeler",
           description:
             "Teknik dosya, beyan ve özet belgeler düzenlenebilir Word ve PDF olarak, revizyon numarasıyla hazırlanır",
         },
@@ -181,9 +181,9 @@ export const trSoftwareShowcasePatch: JsonObject = {
       ],
     },
     consultingSoftware: {
-      title: "Danışmanlık Ve Yazılım, Tek Ekip",
+      title: "Danışmanlık ve Yazılım Tek Ekipte",
       description:
-        "ANKA'nın düzenleyici uzmanlığı ile Arvenza yazılımları birlikte çalışır: metodoloji, veri disiplini ve iş akışı tasarımı kapsam belirlemeden raporlamaya kadar aynı ekipte kalır",
+        "ANKA'nın regülasyon uzmanlığı ve Arvenza yazılımları aynı ekipten çıkar: metodoloji, veri disiplini ve iş akışı tasarımı, kapsam belirlemeden raporlamaya kadar tek elden yürür",
     },
     detail: {
       sections: {
@@ -365,7 +365,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
           ],
           capabilities: [
             {
-              title: "Alıcı Ve Tedarikçi Portalları",
+              title: "Alıcı ve Tedarikçi Portalları",
               description:
                 "Çok kiracılı yapıda alıcılar tedarikçilerini davet eder; her tedarikçi yalnızca kendi tesislerini ve beyanlarını görür",
             },
@@ -375,7 +375,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
                 "Proses, öncüller, hurda, kanıt, hesaplama ve gönderim adımlarıyla eksiksiz beyan toplanır",
             },
             {
-              title: "Doğrudan, Dolaylı Ve Toplam SEE",
+              title: "Doğrudan, Dolaylı ve Toplam SEE",
               description:
                 "Doğrudan emisyonlar proses bazında, dolaylı emisyonlar MWh tüketimi ve şebeke emisyon faktörüyle hesaplanır",
             },
@@ -385,7 +385,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
                 "Gerçek veri, yalnız elektrik, Ek IV varsayılan değeri veya kendi hesabı yöntemleri öncül bazında seçilir ve kayda geçer",
             },
             {
-              title: "Ücretsiz Tahsis Ve Karbon Fiyatı",
+              title: "Ücretsiz Tahsis ve Karbon Fiyatı",
               description:
                 "Ücretsiz tahsis düzeltmesi ve menşe ülkede ödenen karbon fiyatı düşümü ayrı motorlarda, izlenebilir biçimde hesaplanır",
             },
@@ -416,7 +416,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
                 "Tedarikçiler sihirbazla proses, öncül, hurda ve enerji verisini girer, kanıt dosyalarını ekleyip gönderir",
             },
             {
-              title: "İnceleyin Ve Onaylayın",
+              title: "İnceleyin ve Onaylayın",
               description:
                 "Beyanları inceleyin, revizyon isteyin, onaylayın ve kesinleştirin; her adım denetim izine yazılır",
             },
@@ -443,7 +443,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
           detailPrimaryCta: "Demo Planla",
         },
         "packaging-compliance-tool": {
-          title: "Arvenza PPWR Ve Ambalaj Uyum Platformu",
+          title: "Arvenza PPWR ve Ambalaj Uyum Platformu",
           summary:
             "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir",
           screenshotAlt:
@@ -533,7 +533,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
         },
         "eudr-due-diligence-traceability": {
           pill: "EUDR",
-          title: "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
+          title: "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
           summary:
             "Üretim yeri geolokasyonundan lot ve sevkiyata kadar EUDR özen yükümlülüğünü kütle dengesi, tarama göstergeleri ve hash zincirli denetim iziyle yönetir",
           screenshotAlt:
@@ -650,7 +650,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
               description: "Her alan Herkese açık, Meşru menfaat, Yetkili makam veya Dahili olarak sınıflandırılır",
             },
             {
-              title: "Dört Göz Onayı Ve Yaşam Döngüsü",
+              title: "Dört Göz Onayı ve Yaşam Döngüsü",
               description:
                 "Taslak, İncelemede, Onaylandı, Yayında, Yerini aldı ve Geri çekildi durumları onay kuralıyla ilerler",
             },
@@ -669,7 +669,7 @@ export const trSoftwareShowcasePatch: JsonObject = {
               description: "Tedarikçiler veri ve kanıt yükler; CSV ve Excel dosyaları alan eşlemesiyle toplu alınır",
             },
             {
-              title: "Açık API Ve Güvenlik",
+              title: "Açık API ve Güvenlik",
               description:
                 "API anahtarlarıyla entegrasyon, denetim kaydı, iki faktörlü doğrulama ve çok kiracılı yalıtım",
             },

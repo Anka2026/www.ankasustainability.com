@@ -5,7 +5,7 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
     portfolio: {
       title: "Arvenza Softwareportfolio",
       description:
-        "Acht modules gevormd door echte importeur-, exporteur- en producentuse cases. Elk platform bundelt datamodellen, leveranciersopvolging, bewijs en goedkeuringsspoor in één zakelijke werkomgeving",
+        "Platforms die zijn ontworpen rond het dagelijkse compliancewerk van importeurs, exporteurs en producenten. Elk platform brengt uw datamodel, leveranciersopvolging, bewijsvoering en goedkeuringshistorie samen in één werkomgeving voor uw organisatie",
       actions: {
         viewSolution: "Oplossing Bekijken",
         requestDemo: "Demo plannen",
@@ -16,102 +16,102 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
         "cbam-compliance-console": {
           title: "Arvenza CBAM Compliance Console",
           summary:
-            "Biedt importeurteams een gecentraliseerde console voor ingesloten emissieberekeningen, leveranciersverklaringopvolging, certificaatblootstelling en CBAM-readiness over CN-codes en importlijnen",
+            "Eén console voor importteams: berekening van ingebedde emissies per CN-code en importregel, opvolging van leveranciersverklaringen, een vroege raming van de certificaatverplichting en voorbereiding van de CBAM-aangifte",
           modalVisualCaption:
-            "CBAM Compliance Console-dashboard met importportfolioblootstelling, leveranciersstatus en berekeningsmonitoring",
+            "CBAM Compliance Console-dashboard met het importportfolio, de status van leveranciersverklaringen en de voortgang van berekeningen",
           bullets: [
-            "Importportfolio- en CN-codeblootstellingszichtbaarheid",
-            "Ingesloten emissieberekeningen op lijn- en batchniveau",
-            "Leveranciersverklaringinname met validatiechecks",
-            "Certificaatkosten- en aansprakelijkheidsblootstellingssignalen",
-            "Managementdashboard voor rapportageperiode-readiness",
+            "Overzicht van het importportfolio per CN-code",
+            "Berekening van ingebedde emissies per importregel en per partij",
+            "Verzameling van leveranciersverklaringen met validatiecontroles",
+            "Raming van certificaatkosten en -verplichtingen",
+            "Managementdashboard voor de voorbereiding op de aangifteperiode",
           ],
           screenshotAlt:
-            "Arvenza CBAM Compliance Console met importblootstelling, leveranciersdatastatus en CBAM-workflowmonitoring",
+            "Arvenza CBAM Compliance Console met het importportfolio, de status van leveranciersdata en de voortgang van de CBAM-workflow",
           heroText:
-            "Arvenza CBAM Compliance Console centraliseert CN-codes, leveranciersverklaringen, ingesloten emissieresultaten en certificaatblootstelling in één importeurgerichte werkruimte. Finance-, trade- en complianceteams krijgen consistente berekeningslogica, zichtbare datahiaten en readiness-signalen op managementniveau vóór verklaringsperiodes—zonder regelgevingsinterpretatie te vervangen",
+            "Arvenza CBAM Compliance Console brengt CN-codes, leveranciersverklaringen, resultaten voor ingebedde emissies en de certificaatverplichting samen in één werkomgeving die is afgestemd op de importeur. Finance-, handels- en complianceteams werken met dezelfde rekenlogica, zien ontbrekende data op tijd en geven het management vóór de aangifteperiode een helder beeld van de voorbereiding. Het platform vervangt geen interpretatie van de regelgeving",
           solves: [
-            "Importportfolio's omvatten honderden CN-codes en leveranciers, maar CBAM-voorbereiding draait nog op verspreide spreadsheets en inboxopvolging",
-            "Ingesloten emissieberekeningen en leveranciersbewijs verliezen consistentie wanneer elke handelsroute eigen controles toepast",
-            "Certificaatblootstelling en kostensignalen blijven verborgen voor besluitvormers tot rapportagedeadlines het reviewvenster comprimeren",
+            "Een importportfolio telt honderden CN-codes en leveranciers, maar de CBAM-voorbereiding loopt nog via losse spreadsheets en e-mailverkeer",
+            "Als elke importregel op een andere manier wordt gecontroleerd, sluiten de berekeningen van ingebedde emissies en het leveranciersbewijs niet meer op elkaar aan",
+            "De certificaatverplichting en de kostenimpact bereiken besluitvormers vaak pas als de rapportagedeadline nadert en er weinig tijd voor beoordeling overblijft",
           ],
           capabilities: [
             {
-              title: "Importportfolio- en CN-codekoppeling",
+              title: "Importportfolio en CN-codes in kaart",
               description:
-                "Organiseert producten binnen scope, CN-codes en leveranciersrelaties in één portfolioview",
+                "Brengt producten binnen de scope, CN-codes en leveranciersrelaties samen in één portfoliooverzicht",
             },
             {
-              title: "Batch- en lijnberekeningen",
+              title: "Berekeningen per partij en importregel",
               description:
-                "Voert ingesloten emissieberekeningen uit over lijnen en batches met consistente methodologiecontroles",
+                "Berekent ingebedde emissies voor alle importregels en partijen met dezelfde methodologische controles",
             },
             {
-              title: "Leveranciersverklaringinname",
+              title: "Verzameling van leveranciersverklaringen",
               description:
-                "Structureert leveranciersdataverzoeken, antwoorden en opvolging ontbrekende velden in een traceerbare workflow",
+                "Brengt dataverzoeken aan leveranciers, hun antwoorden en de opvolging van ontbrekende velden samen in één traceerbare workflow",
             },
             {
-              title: "Referentie-ondersteunde validatiechecks",
+              title: "Validatie tegen referentiedata",
               description:
-                "Past validatielogica en referentiechecks toe vóór berekeningen voor rapportagegebruik worden geaccepteerd",
+                "Elke berekening doorloopt validatieregels en controles tegen referentiedata voordat ze voor rapportage wordt gebruikt",
             },
             {
-              title: "Certificaatblootstellingszichtbaarheid",
+              title: "Overzicht van de certificaatverplichting",
               description:
-                "Maakt certificaatvolume, kostenblootstelling en aansprakelijkheidssignalen zichtbaar voor finance en management",
+                "Toont het aantal certificaten, de kostenimpact en de geraamde verplichting in één scherm voor finance en management",
             },
             {
-              title: "Datahiaten- en statusmonitoring",
+              title: "Ontbrekende data en status",
               description:
-                "Markeert ontbrekende leveranciersdata, open revisies en readiness-status per product en leverancier",
+                "Toont per product en leverancier welke data ontbreekt, welke revisies openstaan en hoe ver de voorbereiding is",
             },
             {
-              title: "Interne reviewworkflow",
+              title: "Interne beoordeling",
               description:
-                "Ondersteunt reviewpoorten, notities en goedkeuringsstappen vóór resultaten naar rapportagevoorbereiding gaan",
+                "Beheert beoordelingsstappen, notities en goedkeuringen in één workflow voordat resultaten naar de rapportage gaan",
             },
             {
-              title: "Management readiness-dashboard",
+              title: "Managementdashboard voor de voorbereiding",
               description:
-                "Biedt executive visibility in CBAM-voorbereidingsvoortgang, prioriteiten en risicoconcentratie",
+                "Geeft het management een samenvatting van de voortgang van de CBAM-voorbereiding, de prioriteiten en de plekken waar het risico zich concentreert",
             },
           ],
           howItWorks: [
             {
-              title: "Consolideer importscope",
+              title: "Breng de importscope samen",
               description:
-                "Koppel CN-codes, leveranciers en importlijnen in één CBAM-controlevlak met duidelijk eigenaarschap",
+                "Breng CN-codes, leveranciers en importregels met hun verantwoordelijken in kaart in één CBAM-werkomgeving",
             },
             {
-              title: "Neem leveranciersdata in en valideer",
+              title: "Verzamel en valideer leveranciersdata",
               description:
-                "Verzamel verklaringen, pas referentiechecks toe en volg ontbrekende velden via gestructureerde opvolging",
+                "Verzamel verklaringen, voer referentiecontroles uit en volg ontbrekende velden gestructureerd op",
             },
             {
-              title: "Bereken en monitor blootstelling",
+              title: "Bereken en volg de verplichting",
               description:
-                "Voer batchberekeningen uit en monitor certificaatblootstelling naast datakwaliteitssignalen",
+                "Voer berekeningen per partij uit en volg de certificaatverplichting samen met indicatoren voor datakwaliteit",
             },
             {
-              title: "Review en bereid de rapportage voor",
+              title: "Beoordeel en bereid de rapportage voor",
               description:
-                "Rond de interne review af en maak berekeningsresultaten klaar voor de aangifteperiode",
+                "Rond de interne beoordeling af en maak de berekeningsresultaten klaar voor de aangifteperiode",
             },
           ],
           whoItsFor: [
-            "Import- en tradeoperationsteams",
-            "Financeteams die CBAM-kostenblootstelling beoordelen",
-            "Complianceteams die CBAM-berekeningsdiscipline beheren",
+            "Import- en handelsteams",
+            "Financeteams die de kostenimpact van CBAM beoordelen",
+            "Complianceteams die toezien op consistente CBAM-berekeningen",
             "Inkoopteams die leveranciersverklaringen coördineren",
-            "Managementteams die portfolioniveau-readiness visibility nodig hebben",
+            "Bestuurders die zicht willen op de voorbereiding van het hele portfolio",
           ],
           outputs: [
-            "Batchberekeningsresultaten met validatienotities",
-            "Leveranciersopvolgings- en ontbrekende-data logs",
-            "Certificaatblootstellingssamenvattingen",
-            "Interne review- en goedkeuringsrecords",
-            "Management readiness-dashboards",
+            "Berekeningsresultaten per partij met validatienotities",
+            "Logboeken van leveranciersopvolging en ontbrekende data",
+            "Samenvattingen van de certificaatverplichting",
+            "Vastlegging van interne beoordelingen en goedkeuringen",
+            "Managementdashboards voor de voorbereiding",
           ],
           detailPrimaryCta: "Demo plannen",
         },
@@ -119,63 +119,63 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
           pill: "Leveranciersdata",
           title: "Arvenza Leveranciersdata- en Bewijsworkflow",
           summary:
-            "Vervangt inbox-gedreven leveranciersopvolging door gestructureerde dataverzoeken, opvolging ontbrekende velden, bewijskoppeling en goedkeuringsworkflows—voor Scope 3, kopervragenlijsten en ketencomplianceprogramma's",
+            "Vervangt leveranciersopvolging per e-mail door gestructureerde dataverzoeken, opvolging van ontbrekende velden, gekoppeld bewijs en een goedkeuringsworkflow. Ontworpen voor Scope 3, vragenlijsten van afnemers en complianceprogramma's in de toeleveringsketen",
           modalVisualCaption:
-            "Leveranciersdata-werkruimte met verzoektracking, ontbrekende velden, bewijsdossiers en goedkeuringsstatus",
+            "Werkomgeving voor leveranciersdata met de status van verzoeken, ontbrekende velden, bewijsbestanden en goedkeuringen",
           bullets: [
-            "Sjabloon-gebaseerde leveranciersdataverzoeken en antwoordinname",
-            "Opvolging ontbrekende velden met eigenaarstoewijzing en deadlines",
-            "Bewijsdossierkoppeling aan antwoorden en controlestappen",
-            "Revisie-, goedkeurings- en audittraildiscipline",
-            "Readiness-paneel voor koper- en compliancevragen",
+            "Dataverzoeken aan leveranciers op basis van sjablonen, met centrale verzameling van antwoorden",
+            "Opvolging van ontbrekende velden met een verantwoordelijke en een deadline",
+            "Bewijsbestanden gekoppeld aan antwoorden en controlestappen",
+            "Vastlegging van revisies, goedkeuringen en audittrail",
+            "Voortgangsoverzicht voor vragen van afnemers en compliancevragen",
           ],
           screenshotAlt:
-            "Arvenza Leveranciersdata- en Bewijsworkflow-dashboard met verzoekstatus en bewijsopvolging",
+            "Dashboard van de Arvenza Leveranciersdata- en Bewijsworkflow met de status van verzoeken en bewijsstukken",
           heroText:
-            "Arvenza Leveranciersdata- en Bewijsworkflow centraliseert hoe organisaties leveranciersdata opvragen, valideren en goedkeuren. Duurzaamheids-, inkoop- en complianceteams gaan van verspreide e-mailuitwisseling naar gestructureerde verzoeken met zichtbare hiaten, gekoppeld bewijs en goedkeuringshistorie—voor sterkere antwoorden op Scope 3-programma's, koperaudits en regelgevingsdatabehoeften",
+            "De Arvenza Leveranciersdata- en Bewijsworkflow brengt het opvragen, valideren en goedkeuren van leveranciersdata samen op één plek. Duurzaamheids-, inkoop- en complianceteams laten losse e-mailwisselingen achter zich en werken met gestructureerde verzoeken: hiaten zijn zichtbaar, bewijs is gekoppeld aan het juiste veld en de goedkeuringshistorie blijft bewaard. Zo beantwoordt u Scope 3-programma's, audits van afnemers en datavragen vanuit wet- en regelgeving consistenter",
           solves: [
-            "Leveranciersdataprogramma's stagneren wanneer verzoeken, antwoorden en bewijs in e-mailthreads zitten zonder statuszichtbaarheid of eigenaarschap",
-            "Ontbrekende velden en revisiecycli zijn op schaal moeilijk te volgen, wat koperantwoorden en compliancedeadlines vertraagt",
-            "Bewijsdiscipline breekt af wanneer documenten niet aan specifieke datavelden, leveranciers en goedkeuringsstappen kunnen worden gekoppeld",
+            "Als verzoeken, antwoorden en bewijs in e-mailthreads blijven hangen, ziet niemand wie op wat wacht en loopt het leveranciersdataprogramma vast",
+            "Bij veel leveranciers raken ontbrekende velden en revisierondes uit beeld, waardoor zowel antwoorden aan afnemers als de compliancetijdlijn uitlopen",
+            "Als documenten niet aan het juiste dataveld, de leverancier en de goedkeuringsstap zijn gekoppeld, is onduidelijk welk bewijs wat onderbouwt",
           ],
           capabilities: [
             {
-              title: "Gestructureerde dataverzoeksjablonen",
+              title: "Sjablonen voor gestructureerde dataverzoeken",
               description:
-                "Zet standaardveldsets en verzoeklogica in afgestemd op programma- of kopervereisten",
+                "Verstuurt verzoeken consistent met standaardvelden die zijn afgestemd op het programma of de afnemer",
             },
             {
-              title: "Leveranciersantwoordinname",
+              title: "Verzameling van leveranciersantwoorden",
               description:
                 "Verzamelt antwoorden met validatieregels, veldnotities en communicatiehistorie",
             },
             {
-              title: "Opvolging ontbrekende velden",
+              title: "Opvolging van ontbrekende velden",
               description:
-                "Maakt incomplete velden zichtbaar met eigenaren, prioriteiten en opvolgstatus in één paneel",
+                "Toont onvolledige velden met verantwoordelijke, prioriteit en opvolgstatus in één paneel",
             },
             {
-              title: "Bewijsdossierbeheer",
+              title: "Beheer van bewijsbestanden",
               description:
                 "Koppelt certificaten, verklaringen en ondersteunende bestanden aan verzoeken, velden en goedkeuringen",
             },
             {
               title: "Revisie- en goedkeuringsworkflow",
               description:
-                "Beheert reviewpoorten, revisiecycli en sign-off-stappen met een duidelijk auditspoor",
+                "Beheert beoordeling, revisies en aftekening met een volledige audittrail",
             },
             {
-              title: "Leverancierscommunicatiezichtbaarheid",
+              title: "Communicatiehistorie met leveranciers",
               description:
-                "Legt verzoekhistorie, herinneringen en leveranciersinteracties vast naast datarecords",
+                "Bewaart verzoekhistorie, herinneringen en contact met leveranciers bij de bijbehorende datarecords",
             },
             {
-              title: "Programma- en koperverzoekmapping",
+              title: "Afstemming op programma's en afnemers",
               description:
-                "Stemt leveranciersdatacollectie af op Scope 3, CBAM, EUDR of koperspecifieke vereisten",
+                "Stemt het verzamelen van leveranciersdata af op Scope 3, CBAM, EUDR of specifieke eisen van afnemers",
             },
             {
-              title: "Readiness- en voltooiingsdashboard",
+              title: "Dashboard voor voortgang en volledigheid",
               description:
                 "Toont voltooiingspercentages, open hiaten en goedkeuringsstatus voor managementreview",
             },
@@ -184,37 +184,37 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Definieer verzoekscope en sjablonen",
               description:
-                "Stel leveranciersscope, vereiste velden, bewijsregels en eigenaarschap per programma in",
+                "Leg per programma de leveranciersscope, verplichte velden, bewijsregels en verantwoordelijken vast",
             },
             {
               title: "Verstuur verzoeken en verzamel antwoorden",
               description:
-                "Verstuur gestructureerde verzoeken, neem antwoorden in en volg ontbrekende velden realtime",
+                "Verstuur gestructureerde verzoeken, ontvang antwoorden en volg ontbrekende velden realtime",
             },
             {
-              title: "Koppel bewijs en voer review uit",
+              title: "Koppel bewijs en beoordeel",
               description:
                 "Voeg documenten toe, pas validatiechecks toe en beheer revisiecycli met reviewers",
             },
             {
               title: "Keur goed en exporteer dossiers",
               description:
-                "Rond goedkeuringen af en bereid gestructureerde records voor rapportage of kopersubmissie",
+                "Rond goedkeuringen af en zet gestructureerde records klaar voor rapportage of aanlevering aan afnemers",
             },
           ],
           whoItsFor: [
             "Keten- en inkoopteams",
-            "Duurzaamheidsteams die Scope 3-dataprogramma's runnen",
-            "Complianceteams die reageren op koper- en regelgevingsvragen",
+            "Duurzaamheidsteams die Scope 3-dataprogramma's uitvoeren",
+            "Complianceteams die vragen van afnemers en toezichthouders beantwoorden",
             "Kwaliteitsteams die leveranciersverklaringen valideren",
-            "Operationele teams die multi-leverancier datacollectie coördineren",
+            "Operationele teams die dataverzameling bij veel leveranciers coördineren",
           ],
           outputs: [
-            "Gestructureerde leveranciersdatarecords met veldhistorie",
+            "Leveranciersdatarecords met wijzigingshistorie per veld",
             "Logs voor ontbrekende velden en opvolging",
             "Bewijspakketten gekoppeld aan antwoorden",
-            "Goedkeurings- en revisiesporen",
-            "Readiness-dashboards en exportbestanden",
+            "Audittrail van goedkeuringen en revisies",
+            "Voortgangsdashboards en exportbestanden",
           ],
           detailPrimaryCta: "Demo plannen",
         },
@@ -222,204 +222,204 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
           pill: "ESG",
           title: "Arvenza ESG Bewijs- en Rapportagewerkruimte",
           summary:
-            "Creëert een CSRD/ESRS-gerichte werkruimte voor bewijsbibliotheken, disclosure-eigenaarschap, hiatentracking en rapportagevoorbereiding—zodat corporate sustainability reporting op auditbare records draait",
+            "Brengt de bewijsbibliotheek, de verantwoordelijken per disclosureveld, de opvolging van hiaten en de voortgang van de CSRD/ESRS-rapportage samen in één werkomgeving, zodat uw duurzaamheidsverslag op controleerbare gegevens rust",
           modalVisualCaption:
-            "ESG-rapportagewerkruimte met bewijsbibliotheek, disclosure-eigenaarschap en readiness-zichtbaarheid",
+            "ESG-rapportagewerkruimte met bewijsbibliotheek, verantwoordelijken per disclosureveld en voortgang",
           bullets: [
             "Bewijsbibliotheek gekoppeld aan disclosure- en datavelden",
-            "Eigenaarschap, taken en goedkeuringsworkflow voor rapportageteams",
-            "Hiatentracking en readiness-zichtbaarheid per disclosuregebied",
-            "Dubbele materialiteit- en datacollectiorecordstructuur",
-            "Revisiehistorie en auditvriendelijk documentatiespoor",
+            "Verantwoordelijkheden, taken en goedkeuringsworkflow voor rapportageteams",
+            "Opvolging van hiaten en voortgang per disclosuregebied",
+            "Vastlegging van dubbele materialiteit en dataverzameling",
+            "Revisiehistorie en auditklare documentatie",
           ],
           screenshotAlt:
-            "Arvenza ESG Bewijs- en Rapportagewerkruimte-dashboard met bewijsbibliotheek en readiness-paneel",
+            "Dashboard van de Arvenza ESG Bewijs- en Rapportagewerkruimte met bewijsbibliotheek en voortgangspaneel",
           heroText:
-            "Arvenza ESG Bewijs- en Rapportagewerkruimte structureert de bewijs-, eigenaarschaps- en readinessdiscipline die CSRD/ESRS-gerichte rapportage vereist. ESG-, finance- en complianceteams centraliseren documenten, disclosurevelden en goedkeuringsstappen in één werkruimte—ter verbetering van rapportagevoorbereiding en auditreadiness zonder materialiteitsbeoordeling of assurance te vervangen",
+            "De Arvenza ESG Bewijs- en Rapportagewerkruimte geeft CSRD/ESRS-rapportage de bewijsstructuur, de heldere rolverdeling en de voortgangsbewaking die ze vraagt. ESG-, finance- en complianceteams beheren documenten, disclosurevelden en goedkeuringsstappen op één plek. Het platform brengt orde in de rapportagevoorbereiding; het vervangt geen materialiteitsbeoordeling of assurance",
           solves: [
-            "ESG-bewijs en disclosuredata zit verspreid over shared drives, e-mail en departementale tools—met zwakke koppeling aan rapportagevelden",
-            "Eigenaarschap, hiaten en goedkeuringsstatus zijn onzichtbaar over disclosuregebieden, wat CSRD/ESRS-voorbereidingscycli vertraagt",
-            "Revisiehistorie en brondocumentatie zijn incompleet wanneer auditors of interne reviewteams verdedigbare records opvragen",
+            "ESG-bewijs en disclosuredata staan verspreid over gedeelde schijven, e-mail en afdelingstools, waardoor onduidelijk is welk document welke disclosure onderbouwt",
+            "Als niet zichtbaar is wie per disclosuregebied verantwoordelijk is, wat ontbreekt en wat is goedgekeurd, loopt de CSRD/ESRS-voorbereiding uit",
+            "Vragen auditors of interne beoordelaars om gegevens met een aantoonbare bron, dan blijken revisiehistorie en onderliggende documenten onvolledig",
           ],
           capabilities: [
             {
               title: "Bewijsbibliotheek en veldkoppeling",
               description:
-                "Koppelt documenten en databronnen aan disclosurevelden, metrics en controlestappen",
+                "Koppelt documenten en databronnen aan disclosurevelden, kengetallen en controlestappen",
             },
             {
-              title: "Disclosureveldstructuur",
+              title: "Structuur van disclosurevelden",
               description:
-                "Organiseert ESRS/CSRD-gerichte datavelden met definities, eigenaren en updatecadans",
+                "Definieert ESRS/CSRD-datavelden en legt per veld de verantwoordelijke en de updatefrequentie vast",
             },
             {
-              title: "Eigenaarschap- en taakbeheer",
+              title: "Verantwoordelijkheden en taken",
               description:
-                "Wijst verantwoordelijkheden, deadlines en goedkeuringstaken toe over rapportageworkstreams",
+                "Wijst verantwoordelijkheden, deadlines en goedkeuringstaken toe binnen alle rapportagestromen",
             },
             {
-              title: "Hiaten- en readinesstracking",
+              title: "Hiaten en voortgang",
               description:
                 "Maakt ontbrekende data, open vragen en voltooiingsstatus zichtbaar per disclosuregebied",
             },
             {
               title: "Goedkeurings- en revisieworkflow",
               description:
-                "Beheert reviewcycli, sign-offs en revisienotities met traceerbare historie",
+                "Beheert beoordelingsrondes, aftekeningen en revisienotities met een traceerbare historie",
             },
             {
-              title: "Dubbele materialiteitsrecordondersteuning",
+              title: "Vastlegging van dubbele materialiteit",
               description:
-                "Structureert inputs en bewijs gekoppeld aan materialiteitsbeoordeling en disclosurebeslissingen",
+                "Ordent de input en het bewijs bij de materialiteitsbeoordeling en de keuzes over disclosures",
             },
             {
-              title: "Cross-team samenwerkingsviews",
+              title: "Samenwerking tussen afdelingen",
               description:
-                "Stemt duurzaamheids-, finance-, legal- en operationsteams af op gedeelde rapportagerecords",
+                "Laat duurzaamheid, finance, juridische zaken en operations werken met dezelfde rapportagegegevens",
             },
             {
-              title: "Rapportagevoorbereidingsdashboard",
+              title: "Dashboard voor de rapportagevoorbereiding",
               description:
-                "Bundelt voortgang, prioriteiten en open bevindingen voor leadershipreview",
+                "Bundelt voortgang, prioriteiten en openstaande bevindingen in één overzicht voor de directie",
             },
           ],
           howItWorks: [
             {
               title: "Definieer disclosurescope en velden",
               description:
-                "Koppel rapportagevereisten, veldeigenaarschap en bewijsverwachtingen aan de werkruimte",
+                "Leg rapportagevereisten, verantwoordelijken per veld en bewijsverwachtingen vast in de werkruimte",
             },
             {
-              title: "Verzamel bewijs en datainputs",
+              title: "Verzamel bewijs en data",
               description:
-                "Verzamel documenten, metrics en bronrecords met gekoppeld eigenaarschap en status",
+                "Verzamel documenten, kengetallen en brongegevens, elk met een duidelijke verantwoordelijke en status",
             },
             {
-              title: "Review, keur goed en sluit hiaten",
+              title: "Beoordeel, keur goed en dicht hiaten",
               description:
                 "Voer goedkeuringsworkflows uit, volg revisies en los ontbrekende velden systematisch op",
             },
             {
               title: "Bereid rapportageklare dossiers voor",
               description:
-                "Exporteer gestructureerde records, readiness-samenvattingen en bewijspakketten voor disclosurestappen",
+                "Exporteer gestructureerde gegevens, voortgangssamenvattingen en bewijspakketten voor gebruik in het disclosureproces",
             },
           ],
           whoItsFor: [
-            "ESG- en corporate sustainability rapportageteams",
+            "ESG- en duurzaamheidsrapportageteams",
             "Organisaties die CSRD/ESRS-disclosure voorbereiden",
-            "Financeteams die sustainability rapportagedata coördineren",
-            "Compliance- en legal teams die disclosurebewijs beheren",
+            "Financeteams die data voor de duurzaamheidsrapportage coördineren",
+            "Compliance- en juridische teams die het bewijs voor disclosures beheren",
             "Consultants die dubbele materialiteit en rapportagevoorbereiding ondersteunen",
           ],
           outputs: [
             "Bewijsbibliotheken gekoppeld aan disclosurevelden",
-            "Eigenaarschap- en taaktrackingrecords",
-            "Hiatenanalyse- en readiness-dashboards",
-            "Revisie- en goedkeuringssporen",
-            "Rapportagevoorbereidingsexportpakketten",
+            "Overzichten van verantwoordelijkheden en taken",
+            "Hiatenanalyses en voortgangsdashboards",
+            "Audittrail van revisies en goedkeuringen",
+            "Exporteerbare pakketten voor de rapportagevoorbereiding",
           ],
           detailPrimaryCta: "Demo plannen",
         },
         "agri-climate-platform": {
           title: "Agri-Climate Platform",
           summary:
-            "Verbindt landpercelen, agrarische activiteiten, berekeningsinputs en verificatiebewijs in één traceerbare werkruimte—voor klimaat-, landgebruik- en ketenprogramma's die verdedigbare veldrecords vereisen",
+            "Brengt landpercelen, landbouwactiviteiten, berekeningsinput en verificatiebewijs samen in één werkomgeving. Ontworpen voor klimaat-, landgebruik- en ketenprogramma's die betrouwbare veldgegevens vereisen",
           modalVisualCaption:
-            "Agri-Climate-werkruimte met landrecords, activiteitstracking en verificatievoorbereidingsviews",
+            "Werkomgeving van het Agri-Climate Platform met perceelgegevens, activiteiten en de voorbereiding op verificatie",
           bullets: [
-            "Perceel- en landgebruiksactiviteitsrecordstructuur",
-            "Berekeningsinputs met methodologiegekoppeld bewijs",
-            "Document- en veldbewijszichtbaarheid",
-            "Verificatievoorbereidingsworkflow en hiatentracking",
-            "Portfolioniveau voortgangs- en readiness-dashboard",
+            "Vastlegging van percelen en landgebruiksactiviteiten",
+            "Berekeningsinput gekoppeld aan methodologie en bewijs",
+            "Documenten en veldbewijs in één overzicht",
+            "Voorbereiding op verificatie en opvolging van hiaten",
+            "Dashboard voor voortgang en gereedheid op portfolioniveau",
           ],
           screenshotAlt:
-            "Agri-Climate Platform-interface met landrecords en verificatievoorbereidingsworkflow",
+            "Agri-Climate Platform-interface met perceelgegevens en de workflow voor verificatievoorbereiding",
           heroText:
-            "Agri-Climate Platform structureert landgebaseerde klimaat- en duurzaamheidsprogramma's waarin velddata, activiteitsrecords en verificatiebewijs aligned moeten blijven. Projectteams, leveranciers en adviseurs werken vanuit één recorddiscipline—ter versterking van traceerbaarheid van perceelniveau-inputs tot portfolioreadiness-signalen",
+            "Agri-Climate Platform structureert klimaat- en duurzaamheidsprogramma's op het land, waarin velddata, activiteitsgegevens en verificatiebewijs met elkaar in lijn moeten blijven. Projectteams, leveranciers en adviseurs werken volgens dezelfde registratiestandaard, zodat elke stap van perceelinput tot gereedheid van het portfolio te herleiden is. Het platform vervangt geen technisch oordeel bij verificatie",
           solves: [
-            "Agrarisch en landgebruikprojectdata fragmenteert over spreadsheets, veldnotities en leveranciersbestanden—zonder consistent perceelrecordmodel",
-            "Berekeningsinputs en bewijs verliezen koppeling wanneer activiteitsrecords en ondersteunende documenten apart worden beheerd",
-            "Verificatievoorbereiding legt hiaten bloot wanneer portfoliovoortgang en ontbrekend bewijs niet zichtbaar zijn voor projecteigenaren",
+            "Projectdata over landbouw en landgebruik is versnipperd over spreadsheets, veldnotities en leveranciersbestanden, zonder een consistent registratiemodel per perceel",
+            "Als activiteitsgegevens en onderliggende documenten apart worden beheerd, raken berekeningsinput en bewijs van elkaar los",
+            "Zien projecteigenaren de voortgang van het portfolio en ontbrekend bewijs niet, dan komen hiaten pas bij de voorbereiding op verificatie aan het licht",
           ],
           capabilities: [
             {
               title: "Perceel- en landregister",
               description:
-                "Registreert landpercelen, grenzen en eigenaarschap met gestructureerde metadata en updatecontroles",
+                "Registreert percelen, perceelgrenzen en eigendom met gestructureerde metadata en gecontroleerde updates",
             },
             {
-              title: "Activiteits- en praktijkrecords",
+              title: "Activiteiten en teeltpraktijken",
               description:
-                "Legt teelt, landgebruikswijzigingen en activiteitsdata vast met datumgestempelde recorddiscipline",
+                "Legt teelt, wijzigingen in landgebruik en activiteitsdata vast, elke registratie met datum",
             },
             {
-              title: "Berekeningsinputbeheer",
+              title: "Beheer van berekeningsinput",
               description:
-                "Organiseert emissie- en klimaatberekeningsinputs met methodologienotities en bronnen",
+                "Ordent de input voor emissie- en klimaatberekeningen met methodologische toelichting en bronnen",
             },
             {
               title: "Bewijs- en documentkoppeling",
               description:
-                "Koppelt veldbewijs, remote sensing-data en documenten aan activiteitsrecords",
+                "Koppelt veldbewijs, remote sensing-data en documenten aan activiteitsgegevens",
             },
             {
               title: "Validatie- en kwaliteitscontrolepunten",
               description:
-                "Past datakwaliteitschecks en reviewpunten toe vóór records berekeningsworkflows ingaan",
+                "Voert datakwaliteitscontroles en beoordelingsmomenten uit voordat gegevens in de berekening worden gebruikt",
             },
             {
-              title: "Verificatievoorbereidingsworkflow",
+              title: "Workflow voor verificatievoorbereiding",
               description:
-                "Volgt verificatievereisten, open hiaten en readiness-stappen in een gestructureerde flow",
+                "Volgt verificatie-eisen, openstaande hiaten en voorbereidende stappen in een gestructureerde workflow",
             },
             {
-              title: "Leveranciers- en boerderijniveau coördinatie",
+              title: "Coördinatie met boerderijen en leveranciers",
               description:
-                "Coördineert datacollectie over boerderijen en leveranciers met zichtbaar eigenaarschap",
+                "Coördineert de dataverzameling bij boerderijen en leveranciers, met een duidelijke verantwoordelijke per taak",
             },
             {
-              title: "Portfolioreadiness-dashboard",
+              title: "Dashboard voor portfoliogereedheid",
               description:
-                "Maakt programmavoortgang, bewijshiaten en prioriteitsacties zichtbaar op portfolioniveau",
+                "Toont programmavoortgang, ontbrekend bewijs en prioritaire acties op portfolioniveau",
             },
           ],
           howItWorks: [
             {
-              title: "Registreer land en programmascope",
+              title: "Leg percelen en programmascope vast",
               description:
                 "Definieer percelen, activiteiten, leveranciers en datavereisten voor het programma",
             },
             {
               title: "Verzamel velddata en bewijs",
               description:
-                "Verzamel activiteitsrecords, berekeningsinputs en ondersteunende documenten in gekoppelde records",
+                "Verzamel activiteitsgegevens, berekeningsinput en onderliggende documenten in onderling gekoppelde dossiers",
             },
             {
               title: "Valideer en bereid berekeningen voor",
               description:
-                "Voer kwaliteitschecks uit en stem inputs af op methodologie vóór berekeningsstappen",
+                "Voer kwaliteitscontroles uit en stem de input af op de methodologie voordat u gaat rekenen",
             },
             {
-              title: "Volg verificatiereadiness",
+              title: "Volg de gereedheid voor verificatie",
               description:
-                "Monitor hiaten, rond reviewstappen af en houd het portefeuille-overzicht actueel",
+                "Bewaak hiaten, rond beoordelingsstappen af en houd het portfoliooverzicht actueel",
             },
           ],
           whoItsFor: [
             "Agrarische keten- en inkoopteams",
-            "Duurzaamheidsteams die landgebruikklimaatprogramma's runnen",
+            "Duurzaamheidsteams die klimaatprogramma's voor landgebruik uitvoeren",
             "Projectontwikkelaars die verificatiedocumentatie voorbereiden",
-            "Consultants die MRV en velddatacollectie ondersteunen",
-            "Organisaties die multi-site agrarische portfolio's beheren",
+            "Adviseurs die MRV en het verzamelen van velddata ondersteunen",
+            "Organisaties die agrarische portfolio's met meerdere locaties beheren",
           ],
           outputs: [
-            "Perceel- en activiteitsrecordexports",
-            "Berekeningsinput- en methodologiedocumentatie",
+            "Exports van perceel- en activiteitsgegevens",
+            "Documentatie van berekeningsinput en methodologie",
             "Bewijspakketten gekoppeld aan veldrecords",
-            "Verificatievoorbereidingshiatenrapporten",
-            "Portfolioreadiness-dashboards",
+            "Hiatenrapporten voor de verificatievoorbereiding",
+            "Dashboards voor portfoliogereedheid",
           ],
           detailPrimaryCta: "Demo plannen",
         },
@@ -428,17 +428,17 @@ export const nlSoftwarePortfolioPatch: JsonObject = {
     detail: {
       backToSoftware: "Terug Naar Softwareoplossingen",
       whoSupportingNote:
-        "Arvenza-platforms structureren data, bewijs en workflows—ze complementeren expertadvies en vervangen geen regelgevingsinterpretatie, assurance of juridisch oordeel",
+        "Arvenza-platforms structureren data, bewijs en workflows en werken samen met deskundig advies. Ze vervangen geen interpretatie van regelgeving, assurance of juridisch oordeel",
       finalCta: {
         title: "Bespreek de juiste platformscope voor uw organisatie",
         description:
-          "Deel uw regelgevingsblootstelling, datalandschap en operationele prioriteiten—wij stemmen module, toegangsmodel en rolloutpad af met uw team",
+          "Vertel ons welke regelgeving op u van toepassing is, hoe uw data is georganiseerd en wat uw operationele prioriteiten zijn. Samen met uw team bepalen we de juiste module, het toegangsmodel en het uitrolplan",
       },
     },
     finalCta: {
-      title: "Definieer de digitale setup die uw complianceprogramma nodig heeft",
+      title: "Bepaal samen met ons de digitale inrichting die uw complianceprogramma nodig heeft",
       description:
-        "Of u zich voorbereidt op CBAM, EUDR, verpakkingsregels, productpaspoortvereisten of ESG-rapportage—wij beoordelen uw datastructuur en prioriteiten om de juiste Arvenza-werkruimte aan te bevelen",
+        "Of u zich nu voorbereidt op CBAM, EUDR, de PPWR-verpakkingsregels, het Digital Product Passport of ESG-rapportage: wij beoordelen uw datastructuur en prioriteiten en adviseren het Arvenza-platform dat bij u past",
       primaryCta: "Plan Een Gesprek",
       secondaryCta: "Neem Contact Op",
     },

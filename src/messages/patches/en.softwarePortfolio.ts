@@ -5,7 +5,7 @@ export const enSoftwarePortfolioPatch: JsonObject = {
     portfolio: {
       title: "Arvenza Software Portfolio",
       description:
-        "Eight modules shaped by real importer, exporter and manufacturer use cases. Each platform structures data models, supplier follow-up, evidence and approval trail in one enterprise-ready workspace",
+        "Platforms designed around the day-to-day compliance work of importers, exporters and manufacturers. Each one brings your data model, supplier follow-up, evidence and approval history together in a single workspace dedicated to your organisation",
       actions: {
         viewSolution: "View Solution",
         requestDemo: "Book a Demo",
@@ -16,24 +16,24 @@ export const enSoftwarePortfolioPatch: JsonObject = {
         "cbam-compliance-console": {
           title: "Arvenza CBAM Compliance Console",
           summary:
-            "Gives importer teams a centralized console for embedded emissions calculations, supplier declaration follow-up, certificate exposure and CBAM readiness across CN codes and import lines",
+            "One console for importer teams: embedded emissions calculations by CN code and import line, supplier declaration follow-up, an early estimate of certificate obligations and CBAM declaration preparation",
           modalVisualCaption:
-            "CBAM Compliance Console dashboard with import portfolio exposure, supplier status and calculation monitoring",
+            "CBAM Compliance Console dashboard showing the import portfolio, supplier declaration status and calculation tracking",
           bullets: [
-            "Import portfolio and CN code exposure visibility",
+            "Import portfolio view by CN code",
             "Line-level and batch embedded emissions calculations",
-            "Supplier declaration intake with validation checks",
-            "Certificate cost and liability exposure signals",
-            "Management dashboard for reporting-period readiness",
+            "Supplier declaration collection with validation checks",
+            "Certificate cost and obligation estimates",
+            "Management dashboard for declaration-period preparation",
           ],
           screenshotAlt:
-            "Arvenza CBAM Compliance Console showing import exposure, supplier data status and CBAM workflow monitoring",
+            "Arvenza CBAM Compliance Console showing the import portfolio, supplier data status and CBAM workflow tracking",
           heroText:
-            "Arvenza CBAM Compliance Console centralizes CN codes, supplier declarations, embedded emissions results and certificate exposure in one importer-facing workspace. Finance, trade and compliance teams gain consistent calculation logic, visible data gaps and management-level readiness signals before declaration periods—without replacing regulatory interpretation",
+            "Arvenza CBAM Compliance Console brings CN codes, supplier declarations, embedded emissions results and certificate obligations into one workspace built around the importer's needs. Finance, trade and compliance teams work from the same calculation logic, see missing data in time and give management a clear picture of preparation before the declaration period. The platform does not replace regulatory interpretation",
           solves: [
-            "Import portfolios span hundreds of CN codes and suppliers, but CBAM preparation still runs on fragmented spreadsheets and inbox-driven follow-up",
-            "Embedded emissions calculations and supplier evidence lose consistency when each trade lane applies its own controls and reference checks",
-            "Certificate exposure and cost signals stay hidden from decision-makers until reporting deadlines compress the review window",
+            "Import portfolios span hundreds of CN codes and suppliers, yet CBAM preparation still runs on scattered spreadsheets and email chains",
+            "When each import line is checked a different way, embedded emissions calculations and supplier evidence stop matching up",
+            "Certificate obligations and their cost impact often reach decision-makers only when the reporting deadline is close and little time is left for review",
           ],
           capabilities: [
             {
@@ -44,44 +44,44 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Batch and line-level calculations",
               description:
-                "Runs embedded emissions calculations across lines and batches with consistent methodology controls",
+                "Calculates embedded emissions for every import line and batch under the same methodology controls",
             },
             {
               title: "Supplier declaration intake",
               description:
-                "Structures supplier data requests, responses and missing-field follow-up in a traceable workflow",
+                "Keeps supplier data requests, responses and missing-field follow-up in one traceable workflow",
             },
             {
-              title: "Reference-backed validation checks",
+              title: "Validation against reference data",
               description:
-                "Applies validation logic and reference checks before calculations are accepted for reporting use",
+                "Runs every calculation through validation rules and reference data checks before it is used for reporting",
             },
             {
-              title: "Certificate exposure visibility",
+              title: "Certificate obligation overview",
               description:
-                "Surfaces certificate volume, cost exposure and liability signals for finance and management review",
+                "Shows certificate volumes, cost impact and estimated obligations on one screen for finance and management review",
             },
             {
               title: "Data gap and status monitoring",
               description:
-                "Highlights missing supplier data, open revisions and readiness status by product and supplier",
+                "Highlights missing supplier data, open revisions and preparation status by product and supplier",
             },
             {
               title: "Internal review workflow",
               description:
-                "Supports review gates, notes and approval steps before results move to reporting preparation",
+                "Manages review steps, notes and approvals in one flow before results move into reporting",
             },
             {
               title: "Management readiness dashboard",
               description:
-                "Provides executive visibility into CBAM preparation progress, priorities and risk concentration",
+                "Gives management a summary of CBAM preparation progress, priorities and where risk is concentrated",
             },
           ],
           howItWorks: [
             {
               title: "Consolidate import scope",
               description:
-                "Map CN codes, suppliers and import lines into one CBAM control surface with clear ownership",
+                "Map CN codes, suppliers and import lines, each with a named owner, in one CBAM workspace",
             },
             {
               title: "Intake and validate supplier data",
@@ -89,9 +89,9 @@ export const enSoftwarePortfolioPatch: JsonObject = {
                 "Collect declarations, apply reference checks and track missing fields through structured follow-up",
             },
             {
-              title: "Calculate and monitor exposure",
+              title: "Calculate and track obligations",
               description:
-                "Run batch calculations and monitor certificate exposure alongside data quality signals",
+                "Run batch calculations and track certificate obligations alongside data quality indicators",
             },
             {
               title: "Review and prepare for reporting",
@@ -101,15 +101,15 @@ export const enSoftwarePortfolioPatch: JsonObject = {
           ],
           whoItsFor: [
             "Importer and trade operations teams",
-            "Finance teams assessing CBAM cost exposure",
-            "Compliance teams governing CBAM calculation discipline",
+            "Finance teams assessing the cost impact of CBAM",
+            "Compliance teams responsible for consistent CBAM calculations",
             "Procurement teams coordinating supplier declarations",
-            "Management teams requiring portfolio-level readiness visibility",
+            "Executives who need a clear view of preparation across the portfolio",
           ],
           outputs: [
             "Batch calculation results with validation notes",
             "Supplier follow-up and missing-data logs",
-            "Certificate exposure summaries",
+            "Certificate obligation summaries",
             "Internal review and approval records",
             "Management readiness dashboards",
           ],
@@ -119,30 +119,30 @@ export const enSoftwarePortfolioPatch: JsonObject = {
           pill: "Supplier data",
           title: "Arvenza Supplier Data Collection & Evidence Workflow",
           summary:
-            "Replaces inbox-driven supplier follow-up with structured data requests, missing-field tracking, evidence linkage and approval workflows—for Scope 3, buyer questionnaires and supply chain compliance programmes",
+            "Replaces supplier follow-up by email with structured data requests, missing-field tracking, linked evidence and an approval flow. Built for Scope 3, buyer questionnaires and supply chain compliance programmes",
           modalVisualCaption:
             "Supplier data workspace with request tracking, missing fields, evidence files and approval status",
           bullets: [
             "Template-based supplier data requests and response intake",
-            "Missing-field tracking with owner assignment and due dates",
-            "Evidence file linkage to responses and control steps",
-            "Revision, approval and audit trail discipline",
+            "Missing-field tracking with a named owner and due date",
+            "Evidence files linked to responses and control steps",
+            "Revision, approval and audit trail records",
             "Readiness panel for buyer and compliance requests",
           ],
           screenshotAlt:
             "Arvenza Supplier Data Collection and Evidence Workflow dashboard with request status and evidence tracking",
           heroText:
-            "Arvenza Supplier Data Collection & Evidence Workflow centralizes how organisations request, validate and approve supplier data. Sustainability, procurement and compliance teams move from scattered email exchanges to structured requests with visible gaps, linked evidence and approval history—strengthening responses to Scope 3 programmes, buyer audits and regulatory data needs",
+            "Arvenza Supplier Data Collection & Evidence Workflow brings the requesting, validating and approving of supplier data into one place. Sustainability, procurement and compliance teams leave scattered email traffic behind and work with structured requests in which gaps are visible, evidence is linked to the relevant field and approval history is kept. As a result, Scope 3 programmes, buyer audits and regulatory data requests receive more consistent answers",
           solves: [
-            "Supplier data programmes stall when requests, responses and evidence live in email threads without status visibility or ownership",
-            "Missing fields and revision cycles are hard to track at scale, delaying buyer responses and compliance deadlines",
-            "Evidence discipline breaks down when documents cannot be linked to specific data fields, suppliers and approval steps",
+            "When requests, responses and evidence sit in email threads, no one can see who is waiting on what, and the supplier data programme stalls",
+            "Across many suppliers, missing fields and revision rounds slip out of view, delaying both buyer responses and the compliance timeline",
+            "When documents are not linked to the relevant data field, supplier and approval step, it becomes unclear which evidence supports what",
           ],
           capabilities: [
             {
               title: "Structured data request templates",
               description:
-                "Deploys standardized field sets and request logic tailored to programme or buyer requirements",
+                "Sends requests consistently using standard field sets tailored to each programme or buyer",
             },
             {
               title: "Supplier response intake",
@@ -152,7 +152,7 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Missing-field and gap tracking",
               description:
-                "Surfaces incomplete fields with owners, priorities and follow-up status in one panel",
+                "Shows incomplete fields with their owner, priority and follow-up status in one panel",
             },
             {
               title: "Evidence file management",
@@ -162,12 +162,12 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Revision and approval workflow",
               description:
-                "Manages review gates, revision cycles and sign-off steps with a clear audit trail",
+                "Manages review, revision and sign-off steps with a complete audit trail",
             },
             {
-              title: "Supplier communication visibility",
+              title: "Supplier communication history",
               description:
-                "Records request history, reminders and supplier interactions alongside data records",
+                "Keeps request history, reminders and supplier interactions alongside the data records",
             },
             {
               title: "Programme and buyer request mapping",
@@ -184,12 +184,12 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Define request scope and templates",
               description:
-                "Set supplier scope, required fields, evidence rules and ownership for each programme",
+                "For each programme, set the supplier scope, required fields, evidence rules and owners",
             },
             {
               title: "Issue requests and collect responses",
               description:
-                "Send structured requests, intake responses and track missing fields in real time",
+                "Send structured requests, receive responses and track missing fields in real time",
             },
             {
               title: "Link evidence and run review",
@@ -207,10 +207,10 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             "Sustainability teams running Scope 3 data programmes",
             "Compliance teams responding to buyer and regulatory requests",
             "Quality teams validating supplier declarations",
-            "Operations teams coordinating multi-supplier data collection",
+            "Operations teams coordinating data collection across many suppliers",
           ],
           outputs: [
-            "Structured supplier data records with field-level history",
+            "Supplier data records with field-level change history",
             "Missing-field and follow-up logs",
             "Evidence packs linked to responses",
             "Approval and revision audit trails",
@@ -222,24 +222,24 @@ export const enSoftwarePortfolioPatch: JsonObject = {
           pill: "ESG",
           title: "Arvenza ESG Evidence & Reporting Workspace",
           summary:
-            "Creates a CSRD/ESRS-oriented workspace for evidence libraries, disclosure field ownership, gap tracking and reporting readiness—so corporate sustainability reporting runs on auditable records",
+            "Brings the evidence library, disclosure field owners, gap tracking and preparation status for CSRD/ESRS reporting into one workspace, so your corporate sustainability report rests on auditable records",
           modalVisualCaption:
-            "ESG reporting workspace with evidence library, disclosure field ownership and readiness visibility",
+            "ESG reporting workspace showing the evidence library, disclosure field owners and preparation status",
           bullets: [
             "Evidence library linked to disclosure and data fields",
-            "Ownership, tasks and approval workflow for reporting teams",
-            "Gap tracking and readiness visibility by disclosure area",
-            "Double materiality and data collection record structure",
-            "Revision history and audit-ready documentation trail",
+            "Responsibilities, tasks and approval flow for reporting teams",
+            "Gap tracking and preparation status by disclosure area",
+            "Double materiality and data collection records",
+            "Revision history and audit-ready documentation",
           ],
           screenshotAlt:
             "Arvenza ESG Evidence and Reporting Workspace dashboard with evidence library and readiness panel",
           heroText:
-            "Arvenza ESG Evidence & Reporting Workspace structures the evidence, ownership and readiness discipline that CSRD/ESRS-oriented reporting demands. ESG, finance and compliance teams centralize documents, disclosure fields and approval steps in one workspace—improving reporting preparation and audit readiness without replacing materiality judgement or assurance work",
+            "Arvenza ESG Evidence & Reporting Workspace gives CSRD/ESRS reporting the evidence structure, clear responsibilities and preparation tracking it requires. ESG, finance and compliance teams manage documents, disclosure fields and approval steps in one place. The platform brings order to reporting preparation; it does not replace the materiality assessment or assurance work",
           solves: [
-            "ESG evidence and disclosure data is scattered across shared drives, email and departmental tools—with weak linkage to reporting fields",
-            "Ownership, gaps and approval status are invisible across disclosure areas, slowing CSRD/ESRS preparation cycles",
-            "Revision history and source documentation are incomplete when auditors or internal review teams request defensible records",
+            "ESG evidence and disclosure data are spread across shared drives, email and departmental tools, so it is unclear which document supports which disclosure",
+            "When no one can see who owns each disclosure area, what is missing and what has been approved, CSRD/ESRS preparation drags on",
+            "When auditors or internal reviewers ask for records with a clear source, revision history and supporting documents turn out to be incomplete",
           ],
           capabilities: [
             {
@@ -250,7 +250,7 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Disclosure field structure",
               description:
-                "Organizes ESRS/CSRD-oriented data fields with definitions, owners and update cadence",
+                "Defines ESRS/CSRD data fields and sets an owner and update frequency for each",
             },
             {
               title: "Ownership and task management",
@@ -268,31 +268,31 @@ export const enSoftwarePortfolioPatch: JsonObject = {
                 "Manages review cycles, sign-offs and revision notes with a traceable history",
             },
             {
-              title: "Double materiality record support",
+              title: "Double materiality records",
               description:
                 "Structures inputs and evidence linked to materiality assessment and disclosure decisions",
             },
             {
-              title: "Cross-team collaboration views",
+              title: "Cross-team collaboration",
               description:
-                "Aligns sustainability, finance, legal and operations teams on shared reporting records",
+                "Brings sustainability, finance, legal and operations teams together on the same reporting records",
             },
             {
               title: "Reporting readiness dashboard",
               description:
-                "Consolidates progress, priorities and open findings for leadership review",
+                "Brings progress, priorities and open findings into one view for senior management review",
             },
           ],
           howItWorks: [
             {
               title: "Define disclosure scope and fields",
               description:
-                "Map reporting requirements, field ownership and evidence expectations to the workspace",
+                "Set out reporting requirements, field owners and evidence expectations in the workspace",
             },
             {
               title: "Collect evidence and data inputs",
               description:
-                "Gather documents, metrics and source records with linked ownership and status",
+                "Gather documents, metrics and source records, each with a clear owner and status",
             },
             {
               title: "Review, approve and close gaps",
@@ -302,7 +302,7 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Prepare reporting-ready records",
               description:
-                "Export structured records, readiness summaries and evidence packs for disclosure steps",
+                "Export structured records, preparation summaries and evidence packs for use in the disclosure process",
             },
           ],
           whoItsFor: [
@@ -314,33 +314,33 @@ export const enSoftwarePortfolioPatch: JsonObject = {
           ],
           outputs: [
             "Evidence libraries linked to disclosure fields",
-            "Ownership and task tracking records",
+            "Responsibility and task tracking records",
             "Gap analysis and readiness dashboards",
             "Approval and revision audit trails",
-            "Reporting preparation export packages",
+            "Exportable reporting preparation packages",
           ],
           detailPrimaryCta: "Book a Demo",
         },
         "agri-climate-platform": {
           title: "Agri-Climate Platform",
           summary:
-            "Connects land parcels, agricultural activities, calculation inputs and verification evidence in one traceable workspace—for climate, land-use and supply chain programmes that require defensible field records",
+            "Brings land parcels, agricultural activities, calculation inputs and verification evidence together in one workspace. Built for climate, land-use and supply chain programmes that need reliable field records",
           modalVisualCaption:
             "Agri-Climate workspace with land records, activity tracking and verification preparation views",
           bullets: [
-            "Parcel and land-use activity record structure",
-            "Calculation inputs with methodology-linked evidence",
-            "Document and field evidence visibility",
-            "Verification preparation workflow and gap tracking",
+            "Parcel and land-use activity records",
+            "Calculation inputs linked to methodology and evidence",
+            "Documents and field evidence in one view",
+            "Verification preparation and gap tracking",
             "Portfolio-level progress and readiness dashboard",
           ],
           screenshotAlt: "Agri-Climate Platform interface with land records and verification preparation workflow",
           heroText:
-            "Agri-Climate Platform structures land-based climate and sustainability programmes where field data, activity records and verification evidence must stay aligned. Project teams, suppliers and advisors work from one record discipline—strengthening traceability from parcel-level inputs to portfolio readiness signals without replacing technical verification judgement",
+            "Agri-Climate Platform structures land-based climate and sustainability programmes in which field data, activity records and verification evidence must stay consistent. Project teams, suppliers and advisors follow the same record-keeping standard, so every step from parcel-level input to portfolio readiness can be traced. The platform does not replace technical verification judgement",
           solves: [
-            "Agricultural and land-use project data fragments across spreadsheets, field notes and supplier files—with no consistent parcel-level record model",
-            "Calculation inputs and evidence lose linkage when activity records and supporting documents are managed separately",
-            "Verification preparation exposes gaps when portfolio progress and missing evidence are not visible to project owners",
+            "Agricultural and land-use project data is split across spreadsheets, field notes and supplier files, with no consistent parcel-level record model",
+            "When activity records and supporting documents are managed separately, calculation inputs lose their link to the evidence",
+            "When project owners cannot see portfolio progress or missing evidence, gaps only surface during verification preparation",
           ],
           capabilities: [
             {
@@ -351,7 +351,7 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Activity and practice records",
               description:
-                "Captures cultivation, land-use changes and activity data with date-stamped record discipline",
+                "Records cultivation, land-use change and activity data as date-stamped entries",
             },
             {
               title: "Calculation input management",
@@ -376,12 +376,12 @@ export const enSoftwarePortfolioPatch: JsonObject = {
             {
               title: "Supplier and farm-level coordination",
               description:
-                "Coordinates data collection across farms and suppliers with visible ownership",
+                "Coordinates data collection across farms and suppliers, with a clear owner for each task",
             },
             {
               title: "Portfolio readiness dashboard",
               description:
-                "Surfaces programme progress, evidence gaps and priority actions at portfolio level",
+                "Shows programme progress, evidence gaps and priority actions at portfolio level",
             },
           ],
           howItWorks: [
@@ -427,17 +427,17 @@ export const enSoftwarePortfolioPatch: JsonObject = {
     detail: {
       backToSoftware: "Back To Software Solutions",
       whoSupportingNote:
-        "Arvenza platforms structure data, evidence and workflows—they complement expert advisory and do not replace regulatory interpretation, assurance or legal judgement",
+        "Arvenza platforms structure data, evidence and workflows and work alongside expert advisory. They do not replace regulatory interpretation, assurance or legal judgement",
       finalCta: {
         title: "Discuss the right platform scope for your organisation",
         description:
-          "Share your regulatory exposure, data landscape and operational priorities—we will align the module, access model and rollout path with your team",
+          "Tell us which regulations affect you, how your data is organised and what your operational priorities are. We will agree the right module, access model and rollout plan with your team",
       },
     },
     finalCta: {
       title: "Define the digital setup your compliance programme needs",
       description:
-        "Whether you are preparing for CBAM, EUDR, packaging rules, product passport requirements or ESG reporting—we will assess your data structure and priorities to recommend the right Arvenza workspace",
+        "Whether you are preparing for CBAM, EUDR, PPWR packaging rules, the Digital Product Passport or ESG reporting, we will review your data structure and priorities and recommend the right Arvenza platform",
       primaryCta: "Book A Call",
       secondaryCta: "Contact Us",
     },

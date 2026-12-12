@@ -4,29 +4,29 @@ export const trServicesDigitalSolutionPatch: JsonObject = {
   servicesPage: {
     overview: {
       eyebrow: "Hizmet yaklaşımımız",
-      title: "Regülasyon yoğunluğunu, ekiplerinizin sürdürebileceği net bir çalışma ritmine dönüştürürüz",
-      text: "Karbon yönetimi, ESG, ürün, tedarik zinciri ve pazar odaklı programlarda öncelikleri, veri sahipliğini, kanıt disiplinini ve uygulanabilir iş akışlarını birbirine bağlarız; böylece beklentiler değiştikçe sürdürülebilirlik çalışması izlenebilir, savunulabilir ve yönetilebilir kalır.",
+      title: "Regülasyon yükünü ekiplerinizin sürdürebileceği bir çalışma düzenine dönüştürürüz",
+      text: "Karbon ayak izi yönetimi, ESG raporlaması, ürün sürdürülebilirliği, tedarik zinciri ve pazar hazırlığı çalışmalarında öncelikleri, veri sahipliğini, kanıt düzenini ve iş akışlarını birbirine bağlarız. Böylece regülasyon beklentileri değiştiğinde de çalışmanız kaynağı belli, denetimde açıklanabilir ve ekiplerinizin kontrolünde kalır.",
       strip: [
         { title: "Kapsam ve öncelik" },
         { title: "Veri sahipliği" },
         { title: "Kanıt ve izlenebilirlik" },
-        { title: "Yönetilebilir iş akışı" },
+        { title: "Uygulanabilir iş akışı" },
       ],
     },
     relatedDigitalSolution: {
       eyebrow: "DİJİTAL ÇALIŞMA DESTEĞİ",
-      mainTitle: "Bu Çalışmayı Destekleyen Dijital Yapı",
+      mainTitle: "Bu Çalışmayı Destekleyen Arvenza Yazılımları",
       intro:
-        "Burada yer alan dijital çözümler, danışmanlık çalışmasının yerine geçmez; veri toplama, kanıt düzeni, eksik alan takibi ve hazırlık görünürlüğünü daha kontrollü hale getirir. Böylece teknik değerlendirme süreci kurum içinde daha izlenebilir, savunulabilir ve yönetilebilir bir çalışma düzenine taşınır.",
+        "Buradaki yazılımlar danışmanlık çalışmasının yerine geçmez; veri toplamayı, kanıt düzenini, eksik alan takibini ve hazırlık durumunu kontrol altında tutmanızı sağlar. Teknik değerlendirme böylece kurum içinde kaynağı belli ve tekrarlanabilir bir düzende ilerler.",
       moduleCta: "Yazılım Çözümünü İnceleyin",
       allSoftwareCta: "Tüm Yazılım Çözümlerini Gör",
       cta: "Yazılım Çözümünü İnceleyin",
       previewBadge: "Dijital destek",
       modules: {
         cbam: {
-          title: "CBAM (SKDM) Hesaplama ve Uyum Operasyonunu Birlikte Yönetin",
+          title: "CBAM (SKDM) Hesaplamasını ve Uyum Sürecini Birlikte Yönetin",
           description:
-            "CBAM çalışmalarında yalnızca hesaplama yapmak yeterli değildir; ürün, tesis, tedarikçi verisi, kanıt dosyası ve beyan hazırlığı aynı çalışma düzeninde yönetilmelidir. Calculation Engine hesaplama tarafını, Compliance Console ise tedarikçi veri akışı ve uyum operasyonunu destekler.",
+            "CBAM'de hesaplama tek başına yeterli değildir; ürün, tesis, tedarikçi verisi, kanıt dosyası ve beyan hazırlığının aynı düzende yönetilmesi gerekir. CBAM Calculation Engine hesaplamayı, CBAM Compliance Console ise tedarikçi veri akışını ve uyum sürecini üstlenir.",
           submodules: [
             "Arvenza CBAM Calculation Engine",
             "Arvenza CBAM Compliance Console",
@@ -64,11 +64,11 @@ export const trServicesDigitalSolutionPatch: JsonObject = {
         "eudr-due-diligence-traceability": {
           title: "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
           description:
-            "EUDR kapsamındaki ürün ve tedarik zinciri verilerini; menşe, geolokasyon, risk değerlendirmesi ve beyan hazırlığı için daha izlenebilir bir kayıt düzeninde yönetmeye yardımcı olur.",
+            "EUDR kapsamındaki ürün ve tedarik zinciri verisini menşe, geolokasyon, risk değerlendirmesi ve beyan hazırlığı için tek bir kayıt düzeninde toplar.",
           chips: ["Menşe ve geolokasyon", "Risk değerlendirme", "Beyan hazırlığı"],
         },
         "digital-product-passport-platform": {
-          title: "Arvenza DPP Dijital Ürün Pasaportu Platformu",
+          title: "Arvenza Dijital Ürün Pasaportu Platformu",
           description:
             "Ürün verisi, beyan alanları, izlenebilirlik ve pasaport hazırlığı için veri düzenini destekler. LCA veya EPD teknik çalışmasının yerine geçmez.",
           chips: ["Ürün veri modeli", "İzlenebilirlik", "Beyan alanları"],
@@ -88,7 +88,7 @@ export const trServicesDigitalSolutionPatch: JsonObject = {
         "esg-evidence-reporting-workspace": {
           title: "Arvenza ESG Kanıt ve Raporlama Çalışma Alanı",
           description:
-            "CSRD/ESRS ve kurumsal raporlama süreçlerinde kanıt deposu, sorumluluk takibi ve hazırlık görünürlüğünü daha izlenebilir bir çalışma düzeninde destekler.",
+            "CSRD/ESRS ve kurumsal raporlamada kanıt deposunu, sorumluluk takibini ve hazırlık durumunu tek çalışma alanında yönetir.",
           chips: ["Kanıt deposu", "Sorumluluk takibi", "Hazırlık görünürlüğü"],
         },
       },

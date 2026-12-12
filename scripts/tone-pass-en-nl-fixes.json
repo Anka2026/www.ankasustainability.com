@@ -1,0 +1,1499 @@
+[
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Eight modules shaped by real importer, exporter and manufacturer use cases. Each platform structures data models, supplier follow-up, evidence and approval trail in one enterprise-ready workspace",
+    "new": "Platforms designed around the day-to-day compliance work of importers, exporters and manufacturers. Each one brings your data model, supplier follow-up, evidence and approval history together in a single workspace dedicated to your organisation",
+    "reason": "Unverified module count dropped (matches TR); 'enterprise-ready' filler removed"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Gives importer teams a centralized console for embedded emissions calculations, supplier declaration follow-up, certificate exposure and CBAM readiness across CN codes and import lines",
+    "new": "One console for importer teams: embedded emissions calculations by CN code and import line, supplier declaration follow-up, an early estimate of certificate obligations and CBAM declaration preparation",
+    "reason": "'certificate exposure' jargon; matches TR 'sertifika yükümlülüğü öngörüsü'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "CBAM Compliance Console dashboard with import portfolio exposure, supplier status and calculation monitoring",
+    "new": "CBAM Compliance Console dashboard showing the import portfolio, supplier declaration status and calculation tracking",
+    "reason": "'portfolio exposure' jargon"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Import portfolio and CN code exposure visibility",
+    "new": "Import portfolio view by CN code",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Supplier declaration intake with validation checks",
+    "new": "Supplier declaration collection with validation checks",
+    "reason": "'intake' jargon"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Certificate cost and liability exposure signals",
+    "new": "Certificate cost and obligation estimates",
+    "reason": "'exposure signals' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Management dashboard for reporting-period readiness",
+    "new": "Management dashboard for declaration-period preparation",
+    "reason": "Align with TR 'beyan dönemi hazırlığı'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Arvenza CBAM Compliance Console showing import exposure, supplier data status and CBAM workflow monitoring",
+    "new": "Arvenza CBAM Compliance Console showing the import portfolio, supplier data status and CBAM workflow tracking",
+    "reason": "'import exposure' jargon"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Arvenza CBAM Compliance Console centralizes CN codes, supplier declarations, embedded emissions results and certificate exposure in one importer-facing workspace. Finance, trade and compliance teams gain consistent calculation logic, visible data gaps and management-level readiness signals before declaration periods—without replacing regulatory interpretation",
+    "new": "Arvenza CBAM Compliance Console brings CN codes, supplier declarations, embedded emissions results and certificate obligations into one workspace built around the importer's needs. Finance, trade and compliance teams work from the same calculation logic, see missing data in time and give management a clear picture of preparation before the declaration period. The platform does not replace regulatory interpretation",
+    "reason": "'readiness signals' stack; clear limitation sentence as in TR"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Import portfolios span hundreds of CN codes and suppliers, but CBAM preparation still runs on fragmented spreadsheets and inbox-driven follow-up",
+    "new": "Import portfolios span hundreds of CN codes and suppliers, yet CBAM preparation still runs on scattered spreadsheets and email chains",
+    "reason": "'inbox-driven' jargon"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Embedded emissions calculations and supplier evidence lose consistency when each trade lane applies its own controls and reference checks",
+    "new": "When each import line is checked a different way, embedded emissions calculations and supplier evidence stop matching up",
+    "reason": "Plain cause→effect; 'trade lane' not in TR meaning"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Certificate exposure and cost signals stay hidden from decision-makers until reporting deadlines compress the review window",
+    "new": "Certificate obligations and their cost impact often reach decision-makers only when the reporting deadline is close and little time is left for review",
+    "reason": "'exposure and cost signals', 'compress the review window'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Runs embedded emissions calculations across lines and batches with consistent methodology controls",
+    "new": "Calculates embedded emissions for every import line and batch under the same methodology controls",
+    "reason": "Clearer verb"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Structures supplier data requests, responses and missing-field follow-up in a traceable workflow",
+    "new": "Keeps supplier data requests, responses and missing-field follow-up in one traceable workflow",
+    "reason": "Lighter verb"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Reference-backed validation checks",
+    "new": "Validation against reference data",
+    "reason": "Awkward compound"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Applies validation logic and reference checks before calculations are accepted for reporting use",
+    "new": "Runs every calculation through validation rules and reference data checks before it is used for reporting",
+    "reason": "Passive 'accepted for reporting use'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Certificate exposure visibility",
+    "new": "Certificate obligation overview",
+    "reason": "'exposure visibility'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Surfaces certificate volume, cost exposure and liability signals for finance and management review",
+    "new": "Shows certificate volumes, cost impact and estimated obligations on one screen for finance and management review",
+    "reason": "'exposure / liability signals'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Highlights missing supplier data, open revisions and readiness status by product and supplier",
+    "new": "Highlights missing supplier data, open revisions and preparation status by product and supplier",
+    "reason": "Consistent 'preparation'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Supports review gates, notes and approval steps before results move to reporting preparation",
+    "new": "Manages review steps, notes and approvals in one flow before results move into reporting",
+    "reason": "'review gates' jargon"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Provides executive visibility into CBAM preparation progress, priorities and risk concentration",
+    "new": "Gives management a summary of CBAM preparation progress, priorities and where risk is concentrated",
+    "reason": "'executive visibility' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Map CN codes, suppliers and import lines into one CBAM control surface with clear ownership",
+    "new": "Map CN codes, suppliers and import lines, each with a named owner, in one CBAM workspace",
+    "reason": "'control surface', ownership filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Calculate and monitor exposure",
+    "new": "Calculate and track obligations",
+    "reason": "'exposure'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Run batch calculations and monitor certificate exposure alongside data quality signals",
+    "new": "Run batch calculations and track certificate obligations alongside data quality indicators",
+    "reason": "'exposure', 'signals'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Finance teams assessing CBAM cost exposure",
+    "new": "Finance teams assessing the cost impact of CBAM",
+    "reason": "'cost exposure'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Compliance teams governing CBAM calculation discipline",
+    "new": "Compliance teams responsible for consistent CBAM calculations",
+    "reason": "'governing ... discipline'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Management teams requiring portfolio-level readiness visibility",
+    "new": "Executives who need a clear view of preparation across the portfolio",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Certificate exposure summaries",
+    "new": "Certificate obligation summaries",
+    "reason": "'exposure'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Replaces inbox-driven supplier follow-up with structured data requests, missing-field tracking, evidence linkage and approval workflows—for Scope 3, buyer questionnaires and supply chain compliance programmes",
+    "new": "Replaces supplier follow-up by email with structured data requests, missing-field tracking, linked evidence and an approval flow. Built for Scope 3, buyer questionnaires and supply chain compliance programmes",
+    "reason": "'inbox-driven'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Missing-field tracking with owner assignment and due dates",
+    "new": "Missing-field tracking with a named owner and due date",
+    "reason": "Lighter phrasing"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Evidence file linkage to responses and control steps",
+    "new": "Evidence files linked to responses and control steps",
+    "reason": "Nominalisation"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Revision, approval and audit trail discipline",
+    "new": "Revision, approval and audit trail records",
+    "reason": "'discipline' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Arvenza Supplier Data Collection & Evidence Workflow centralizes how organisations request, validate and approve supplier data. Sustainability, procurement and compliance teams move from scattered email exchanges to structured requests with visible gaps, linked evidence and approval history—strengthening responses to Scope 3 programmes, buyer audits and regulatory data needs",
+    "new": "Arvenza Supplier Data Collection & Evidence Workflow brings the requesting, validating and approving of supplier data into one place. Sustainability, procurement and compliance teams leave scattered email traffic behind and work with structured requests in which gaps are visible, evidence is linked to the relevant field and approval history is kept. As a result, Scope 3 programmes, buyer audits and regulatory data requests receive more consistent answers",
+    "reason": "Dangling '—strengthening' clause"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Supplier data programmes stall when requests, responses and evidence live in email threads without status visibility or ownership",
+    "new": "When requests, responses and evidence sit in email threads, no one can see who is waiting on what, and the supplier data programme stalls",
+    "reason": "'status visibility or ownership'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Missing fields and revision cycles are hard to track at scale, delaying buyer responses and compliance deadlines",
+    "new": "Across many suppliers, missing fields and revision rounds slip out of view, delaying both buyer responses and the compliance timeline",
+    "reason": "'delaying deadlines' is illogical"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Evidence discipline breaks down when documents cannot be linked to specific data fields, suppliers and approval steps",
+    "new": "When documents are not linked to the relevant data field, supplier and approval step, it becomes unclear which evidence supports what",
+    "reason": "'Evidence discipline breaks down'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Deploys standardized field sets and request logic tailored to programme or buyer requirements",
+    "new": "Sends requests consistently using standard field sets tailored to each programme or buyer",
+    "reason": "'Deploys ... request logic'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Surfaces incomplete fields with owners, priorities and follow-up status in one panel",
+    "new": "Shows incomplete fields with their owner, priority and follow-up status in one panel",
+    "reason": "'Surfaces'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Manages review gates, revision cycles and sign-off steps with a clear audit trail",
+    "new": "Manages review, revision and sign-off steps with a complete audit trail",
+    "reason": "'review gates'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Supplier communication visibility",
+    "new": "Supplier communication history",
+    "reason": "'visibility' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Records request history, reminders and supplier interactions alongside data records",
+    "new": "Keeps request history, reminders and supplier interactions alongside the data records",
+    "reason": "'Records ... records'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Set supplier scope, required fields, evidence rules and ownership for each programme",
+    "new": "For each programme, set the supplier scope, required fields, evidence rules and owners",
+    "reason": "'ownership'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Send structured requests, intake responses and track missing fields in real time",
+    "new": "Send structured requests, receive responses and track missing fields in real time",
+    "reason": "'intake' as verb"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Operations teams coordinating multi-supplier data collection",
+    "new": "Operations teams coordinating data collection across many suppliers",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Structured supplier data records with field-level history",
+    "new": "Supplier data records with field-level change history",
+    "reason": "Precision"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Creates a CSRD/ESRS-oriented workspace for evidence libraries, disclosure field ownership, gap tracking and reporting readiness—so corporate sustainability reporting runs on auditable records",
+    "new": "Brings the evidence library, disclosure field owners, gap tracking and preparation status for CSRD/ESRS reporting into one workspace, so your corporate sustainability report rests on auditable records",
+    "reason": "'-oriented', ownership/readiness stack"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "ESG reporting workspace with evidence library, disclosure field ownership and readiness visibility",
+    "new": "ESG reporting workspace showing the evidence library, disclosure field owners and preparation status",
+    "reason": "'readiness visibility'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Ownership, tasks and approval workflow for reporting teams",
+    "new": "Responsibilities, tasks and approval flow for reporting teams",
+    "reason": "'Ownership' overuse"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Gap tracking and readiness visibility by disclosure area",
+    "new": "Gap tracking and preparation status by disclosure area",
+    "reason": "'readiness visibility'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Double materiality and data collection record structure",
+    "new": "Double materiality and data collection records",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Revision history and audit-ready documentation trail",
+    "new": "Revision history and audit-ready documentation",
+    "reason": "Redundant 'trail'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Arvenza ESG Evidence & Reporting Workspace structures the evidence, ownership and readiness discipline that CSRD/ESRS-oriented reporting demands. ESG, finance and compliance teams centralize documents, disclosure fields and approval steps in one workspace—improving reporting preparation and audit readiness without replacing materiality judgement or assurance work",
+    "new": "Arvenza ESG Evidence & Reporting Workspace gives CSRD/ESRS reporting the evidence structure, clear responsibilities and preparation tracking it requires. ESG, finance and compliance teams manage documents, disclosure fields and approval steps in one place. The platform brings order to reporting preparation; it does not replace the materiality assessment or assurance work",
+    "reason": "'readiness discipline'; clear limitation sentence as in TR"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "ESG evidence and disclosure data is scattered across shared drives, email and departmental tools—with weak linkage to reporting fields",
+    "new": "ESG evidence and disclosure data are spread across shared drives, email and departmental tools, so it is unclear which document supports which disclosure",
+    "reason": "'weak linkage' → concrete problem (TR meaning)"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Ownership, gaps and approval status are invisible across disclosure areas, slowing CSRD/ESRS preparation cycles",
+    "new": "When no one can see who owns each disclosure area, what is missing and what has been approved, CSRD/ESRS preparation drags on",
+    "reason": "Noun stack"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Revision history and source documentation are incomplete when auditors or internal review teams request defensible records",
+    "new": "When auditors or internal reviewers ask for records with a clear source, revision history and supporting documents turn out to be incomplete",
+    "reason": "'defensible records' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Organizes ESRS/CSRD-oriented data fields with definitions, owners and update cadence",
+    "new": "Defines ESRS/CSRD data fields and sets an owner and update frequency for each",
+    "reason": "'-oriented', 'cadence'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Double materiality record support",
+    "new": "Double materiality records",
+    "reason": "Filler 'support'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Cross-team collaboration views",
+    "new": "Cross-team collaboration",
+    "reason": "Filler 'views'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Aligns sustainability, finance, legal and operations teams on shared reporting records",
+    "new": "Brings sustainability, finance, legal and operations teams together on the same reporting records",
+    "reason": "Plainer verb"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Consolidates progress, priorities and open findings for leadership review",
+    "new": "Brings progress, priorities and open findings into one view for senior management review",
+    "reason": "Match TR"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Map reporting requirements, field ownership and evidence expectations to the workspace",
+    "new": "Set out reporting requirements, field owners and evidence expectations in the workspace",
+    "reason": "'ownership'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Gather documents, metrics and source records with linked ownership and status",
+    "new": "Gather documents, metrics and source records, each with a clear owner and status",
+    "reason": "'linked ownership'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Export structured records, readiness summaries and evidence packs for disclosure steps",
+    "new": "Export structured records, preparation summaries and evidence packs for use in the disclosure process",
+    "reason": "Clarity"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Ownership and task tracking records",
+    "new": "Responsibility and task tracking records",
+    "reason": "'Ownership' overuse"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Reporting preparation export packages",
+    "new": "Exportable reporting preparation packages",
+    "reason": "Word order"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Connects land parcels, agricultural activities, calculation inputs and verification evidence in one traceable workspace—for climate, land-use and supply chain programmes that require defensible field records",
+    "new": "Brings land parcels, agricultural activities, calculation inputs and verification evidence together in one workspace. Built for climate, land-use and supply chain programmes that need reliable field records",
+    "reason": "'defensible' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Parcel and land-use activity record structure",
+    "new": "Parcel and land-use activity records",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Calculation inputs with methodology-linked evidence",
+    "new": "Calculation inputs linked to methodology and evidence",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Document and field evidence visibility",
+    "new": "Documents and field evidence in one view",
+    "reason": "'visibility' filler"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Verification preparation workflow and gap tracking",
+    "new": "Verification preparation and gap tracking",
+    "reason": "Lighter"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Agri-Climate Platform structures land-based climate and sustainability programmes where field data, activity records and verification evidence must stay aligned. Project teams, suppliers and advisors work from one record discipline—strengthening traceability from parcel-level inputs to portfolio readiness signals without replacing technical verification judgement",
+    "new": "Agri-Climate Platform structures land-based climate and sustainability programmes in which field data, activity records and verification evidence must stay consistent. Project teams, suppliers and advisors follow the same record-keeping standard, so every step from parcel-level input to portfolio readiness can be traced. The platform does not replace technical verification judgement",
+    "reason": "'record discipline', 'readiness signals'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Agricultural and land-use project data fragments across spreadsheets, field notes and supplier files—with no consistent parcel-level record model",
+    "new": "Agricultural and land-use project data is split across spreadsheets, field notes and supplier files, with no consistent parcel-level record model",
+    "reason": "'fragments' as verb"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Calculation inputs and evidence lose linkage when activity records and supporting documents are managed separately",
+    "new": "When activity records and supporting documents are managed separately, calculation inputs lose their link to the evidence",
+    "reason": "'lose linkage'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Verification preparation exposes gaps when portfolio progress and missing evidence are not visible to project owners",
+    "new": "When project owners cannot see portfolio progress or missing evidence, gaps only surface during verification preparation",
+    "reason": "Clearer cause→effect"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Captures cultivation, land-use changes and activity data with date-stamped record discipline",
+    "new": "Records cultivation, land-use change and activity data as date-stamped entries",
+    "reason": "'record discipline'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Coordinates data collection across farms and suppliers with visible ownership",
+    "new": "Coordinates data collection across farms and suppliers, with a clear owner for each task",
+    "reason": "'visible ownership'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Surfaces programme progress, evidence gaps and priority actions at portfolio level",
+    "new": "Shows programme progress, evidence gaps and priority actions at portfolio level",
+    "reason": "'Surfaces'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Arvenza platforms structure data, evidence and workflows—they complement expert advisory and do not replace regulatory interpretation, assurance or legal judgement",
+    "new": "Arvenza platforms structure data, evidence and workflows and work alongside expert advisory. They do not replace regulatory interpretation, assurance or legal judgement",
+    "reason": "'complement' (banned 'tamamlayıcı' sense)"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Share your regulatory exposure, data landscape and operational priorities—we will align the module, access model and rollout path with your team",
+    "new": "Tell us which regulations affect you, how your data is organised and what your operational priorities are. We will agree the right module, access model and rollout plan with your team",
+    "reason": "'regulatory exposure', 'data landscape'"
+  },
+  {
+    "file": "src/messages/patches/en.softwarePortfolio.ts",
+    "old": "Whether you are preparing for CBAM, EUDR, packaging rules, product passport requirements or ESG reporting—we will assess your data structure and priorities to recommend the right Arvenza workspace",
+    "new": "Whether you are preparing for CBAM, EUDR, PPWR packaging rules, the Digital Product Passport or ESG reporting, we will review your data structure and priorities and recommend the right Arvenza platform",
+    "reason": "Match TR (PPWR, Digital Product Passport brand name)"
+  },
+
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Acht modules gevormd door echte importeur-, exporteur- en producentuse cases. Elk platform bundelt datamodellen, leveranciersopvolging, bewijs en goedkeuringsspoor in één zakelijke werkomgeving",
+    "new": "Platforms die zijn ontworpen rond het dagelijkse compliancewerk van importeurs, exporteurs en producenten. Elk platform brengt uw datamodel, leveranciersopvolging, bewijsvoering en goedkeuringshistorie samen in één werkomgeving voor uw organisatie",
+    "reason": "'producentuse cases' calque; unverified count dropped (matches TR)"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Biedt importeurteams een gecentraliseerde console voor ingesloten emissieberekeningen, leveranciersverklaringopvolging, certificaatblootstelling en CBAM-readiness over CN-codes en importlijnen",
+    "new": "Eén console voor importteams: berekening van ingebedde emissies per CN-code en importregel, opvolging van leveranciersverklaringen, een vroege raming van de certificaatverplichting en voorbereiding van de CBAM-aangifte",
+    "reason": "'ingebedde emissies' (site standard); 'blootstelling'/'readiness' calques"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "CBAM Compliance Console-dashboard met importportfolioblootstelling, leveranciersstatus en berekeningsmonitoring",
+    "new": "CBAM Compliance Console-dashboard met het importportfolio, de status van leveranciersverklaringen en de voortgang van berekeningen",
+    "reason": "Compound pile"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Importportfolio- en CN-codeblootstellingszichtbaarheid",
+    "new": "Overzicht van het importportfolio per CN-code",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Ingesloten emissieberekeningen op lijn- en batchniveau",
+    "new": "Berekening van ingebedde emissies per importregel en per partij",
+    "reason": "Terminology"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Leveranciersverklaringinname met validatiechecks\"",
+    "new": "\"Verzameling van leveranciersverklaringen met validatiecontroles\"",
+    "reason": "'inname' calque of 'intake'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Certificaatkosten- en aansprakelijkheidsblootstellingssignalen",
+    "new": "Raming van certificaatkosten en -verplichtingen",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Managementdashboard voor rapportageperiode-readiness",
+    "new": "Managementdashboard voor de voorbereiding op de aangifteperiode",
+    "reason": "'readiness' anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza CBAM Compliance Console met importblootstelling, leveranciersdatastatus en CBAM-workflowmonitoring",
+    "new": "Arvenza CBAM Compliance Console met het importportfolio, de status van leveranciersdata en de voortgang van de CBAM-workflow",
+    "reason": "Compound pile"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza CBAM Compliance Console centraliseert CN-codes, leveranciersverklaringen, ingesloten emissieresultaten en certificaatblootstelling in één importeurgerichte werkruimte. Finance-, trade- en complianceteams krijgen consistente berekeningslogica, zichtbare datahiaten en readiness-signalen op managementniveau vóór verklaringsperiodes—zonder regelgevingsinterpretatie te vervangen",
+    "new": "Arvenza CBAM Compliance Console brengt CN-codes, leveranciersverklaringen, resultaten voor ingebedde emissies en de certificaatverplichting samen in één werkomgeving die is afgestemd op de importeur. Finance-, handels- en complianceteams werken met dezelfde rekenlogica, zien ontbrekende data op tijd en geven het management vóór de aangifteperiode een helder beeld van de voorbereiding. Het platform vervangt geen interpretatie van de regelgeving",
+    "reason": "'readiness-signalen', 'trade', EN word order"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Importportfolio's omvatten honderden CN-codes en leveranciers, maar CBAM-voorbereiding draait nog op verspreide spreadsheets en inboxopvolging",
+    "new": "Een importportfolio telt honderden CN-codes en leveranciers, maar de CBAM-voorbereiding loopt nog via losse spreadsheets en e-mailverkeer",
+    "reason": "'inboxopvolging'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Ingesloten emissieberekeningen en leveranciersbewijs verliezen consistentie wanneer elke handelsroute eigen controles toepast",
+    "new": "Als elke importregel op een andere manier wordt gecontroleerd, sluiten de berekeningen van ingebedde emissies en het leveranciersbewijs niet meer op elkaar aan",
+    "reason": "Natural Dutch; terminology"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Certificaatblootstelling en kostensignalen blijven verborgen voor besluitvormers tot rapportagedeadlines het reviewvenster comprimeren",
+    "new": "De certificaatverplichting en de kostenimpact bereiken besluitvormers vaak pas als de rapportagedeadline nadert en er weinig tijd voor beoordeling overblijft",
+    "reason": "'reviewvenster comprimeren' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Importportfolio- en CN-codekoppeling\"",
+    "new": "\"Importportfolio en CN-codes in kaart\"",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Organiseert producten binnen scope, CN-codes en leveranciersrelaties in één portfolioview",
+    "new": "Brengt producten binnen de scope, CN-codes en leveranciersrelaties samen in één portfoliooverzicht",
+    "reason": "'portfolioview'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Batch- en lijnberekeningen\"",
+    "new": "\"Berekeningen per partij en importregel\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Voert ingesloten emissieberekeningen uit over lijnen en batches met consistente methodologiecontroles",
+    "new": "Berekent ingebedde emissies voor alle importregels en partijen met dezelfde methodologische controles",
+    "reason": "Terminology; natural verb"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Leveranciersverklaringinname\"",
+    "new": "\"Verzameling van leveranciersverklaringen\"",
+    "reason": "'inname' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Structureert leveranciersdataverzoeken, antwoorden en opvolging ontbrekende velden in een traceerbare workflow",
+    "new": "Brengt dataverzoeken aan leveranciers, hun antwoorden en de opvolging van ontbrekende velden samen in één traceerbare workflow",
+    "reason": "Missing article 'van'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Referentie-ondersteunde validatiechecks",
+    "new": "Validatie tegen referentiedata",
+    "reason": "Calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Past validatielogica en referentiechecks toe vóór berekeningen voor rapportagegebruik worden geaccepteerd",
+    "new": "Elke berekening doorloopt validatieregels en controles tegen referentiedata voordat ze voor rapportage wordt gebruikt",
+    "reason": "Broken clause"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Certificaatblootstellingszichtbaarheid",
+    "new": "Overzicht van de certificaatverplichting",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Maakt certificaatvolume, kostenblootstelling en aansprakelijkheidssignalen zichtbaar voor finance en management",
+    "new": "Toont het aantal certificaten, de kostenimpact en de geraamde verplichting in één scherm voor finance en management",
+    "reason": "'blootstelling'/'signalen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Datahiaten- en statusmonitoring",
+    "new": "Ontbrekende data en status",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Markeert ontbrekende leveranciersdata, open revisies en readiness-status per product en leverancier",
+    "new": "Toont per product en leverancier welke data ontbreekt, welke revisies openstaan en hoe ver de voorbereiding is",
+    "reason": "'readiness-status'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Interne reviewworkflow\"",
+    "new": "\"Interne beoordeling\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Ondersteunt reviewpoorten, notities en goedkeuringsstappen vóór resultaten naar rapportagevoorbereiding gaan",
+    "new": "Beheert beoordelingsstappen, notities en goedkeuringen in één workflow voordat resultaten naar de rapportage gaan",
+    "reason": "'reviewpoorten' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Management readiness-dashboard\"",
+    "new": "\"Managementdashboard voor de voorbereiding\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Biedt executive visibility in CBAM-voorbereidingsvoortgang, prioriteiten en risicoconcentratie",
+    "new": "Geeft het management een samenvatting van de voortgang van de CBAM-voorbereiding, de prioriteiten en de plekken waar het risico zich concentreert",
+    "reason": "'executive visibility' English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Consolideer importscope",
+    "new": "Breng de importscope samen",
+    "reason": "Natural verb"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Koppel CN-codes, leveranciers en importlijnen in één CBAM-controlevlak met duidelijk eigenaarschap",
+    "new": "Breng CN-codes, leveranciers en importregels met hun verantwoordelijken in kaart in één CBAM-werkomgeving",
+    "reason": "'controlevlak' calque of 'control surface'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Neem leveranciersdata in en valideer",
+    "new": "Verzamel en valideer leveranciersdata",
+    "reason": "'innemen' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verzamel verklaringen, pas referentiechecks toe en volg ontbrekende velden via gestructureerde opvolging",
+    "new": "Verzamel verklaringen, voer referentiecontroles uit en volg ontbrekende velden gestructureerd op",
+    "reason": "'volg ... via opvolging' redundancy"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Bereken en monitor blootstelling",
+    "new": "Bereken en volg de verplichting",
+    "reason": "'blootstelling'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Voer batchberekeningen uit en monitor certificaatblootstelling naast datakwaliteitssignalen",
+    "new": "Voer berekeningen per partij uit en volg de certificaatverplichting samen met indicatoren voor datakwaliteit",
+    "reason": "'blootstelling'/'signalen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Review en bereid de rapportage voor",
+    "new": "Beoordeel en bereid de rapportage voor",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Rond de interne review af en maak berekeningsresultaten klaar voor de aangifteperiode",
+    "new": "Rond de interne beoordeling af en maak de berekeningsresultaten klaar voor de aangifteperiode",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Import- en tradeoperationsteams",
+    "new": "Import- en handelsteams",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Financeteams die CBAM-kostenblootstelling beoordelen",
+    "new": "Financeteams die de kostenimpact van CBAM beoordelen",
+    "reason": "'blootstelling'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Complianceteams die CBAM-berekeningsdiscipline beheren",
+    "new": "Complianceteams die toezien op consistente CBAM-berekeningen",
+    "reason": "'discipline beheren'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Managementteams die portfolioniveau-readiness visibility nodig hebben",
+    "new": "Bestuurders die zicht willen op de voorbereiding van het hele portfolio",
+    "reason": "Half English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Batchberekeningsresultaten met validatienotities",
+    "new": "Berekeningsresultaten per partij met validatienotities",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Leveranciersopvolgings- en ontbrekende-data logs",
+    "new": "Logboeken van leveranciersopvolging en ontbrekende data",
+    "reason": "Broken compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Certificaatblootstellingssamenvattingen",
+    "new": "Samenvattingen van de certificaatverplichting",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Interne review- en goedkeuringsrecords",
+    "new": "Vastlegging van interne beoordelingen en goedkeuringen",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Management readiness-dashboards\"",
+    "new": "\"Managementdashboards voor de voorbereiding\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Vervangt inbox-gedreven leveranciersopvolging door gestructureerde dataverzoeken, opvolging ontbrekende velden, bewijskoppeling en goedkeuringsworkflows—voor Scope 3, kopervragenlijsten en ketencomplianceprogramma's",
+    "new": "Vervangt leveranciersopvolging per e-mail door gestructureerde dataverzoeken, opvolging van ontbrekende velden, gekoppeld bewijs en een goedkeuringsworkflow. Ontworpen voor Scope 3, vragenlijsten van afnemers en complianceprogramma's in de toeleveringsketen",
+    "reason": "'inbox-gedreven' calque; 'afnemer' is native B2B term"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Leveranciersdata-werkruimte met verzoektracking, ontbrekende velden, bewijsdossiers en goedkeuringsstatus",
+    "new": "Werkomgeving voor leveranciersdata met de status van verzoeken, ontbrekende velden, bewijsbestanden en goedkeuringen",
+    "reason": "'tracking'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Sjabloon-gebaseerde leveranciersdataverzoeken en antwoordinname",
+    "new": "Dataverzoeken aan leveranciers op basis van sjablonen, met centrale verzameling van antwoorden",
+    "reason": "Calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Opvolging ontbrekende velden met eigenaarstoewijzing en deadlines",
+    "new": "Opvolging van ontbrekende velden met een verantwoordelijke en een deadline",
+    "reason": "Missing 'van'; 'eigenaarstoewijzing'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Bewijsdossierkoppeling aan antwoorden en controlestappen",
+    "new": "Bewijsbestanden gekoppeld aan antwoorden en controlestappen",
+    "reason": "Nominalisation"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Revisie-, goedkeurings- en audittraildiscipline",
+    "new": "Vastlegging van revisies, goedkeuringen en audittrail",
+    "reason": "'discipline' filler"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Readiness-paneel voor koper- en compliancevragen",
+    "new": "Voortgangsoverzicht voor vragen van afnemers en compliancevragen",
+    "reason": "'Readiness-paneel'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza Leveranciersdata- en Bewijsworkflow-dashboard met verzoekstatus en bewijsopvolging",
+    "new": "Dashboard van de Arvenza Leveranciersdata- en Bewijsworkflow met de status van verzoeken en bewijsstukken",
+    "reason": "Word order"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza Leveranciersdata- en Bewijsworkflow centraliseert hoe organisaties leveranciersdata opvragen, valideren en goedkeuren. Duurzaamheids-, inkoop- en complianceteams gaan van verspreide e-mailuitwisseling naar gestructureerde verzoeken met zichtbare hiaten, gekoppeld bewijs en goedkeuringshistorie—voor sterkere antwoorden op Scope 3-programma's, koperaudits en regelgevingsdatabehoeften",
+    "new": "De Arvenza Leveranciersdata- en Bewijsworkflow brengt het opvragen, valideren en goedkeuren van leveranciersdata samen op één plek. Duurzaamheids-, inkoop- en complianceteams laten losse e-mailwisselingen achter zich en werken met gestructureerde verzoeken: hiaten zijn zichtbaar, bewijs is gekoppeld aan het juiste veld en de goedkeuringshistorie blijft bewaard. Zo beantwoordt u Scope 3-programma's, audits van afnemers en datavragen vanuit wet- en regelgeving consistenter",
+    "reason": "'regelgevingsdatabehoeften'; EN word order"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Leveranciersdataprogramma's stagneren wanneer verzoeken, antwoorden en bewijs in e-mailthreads zitten zonder statuszichtbaarheid of eigenaarschap",
+    "new": "Als verzoeken, antwoorden en bewijs in e-mailthreads blijven hangen, ziet niemand wie op wat wacht en loopt het leveranciersdataprogramma vast",
+    "reason": "'statuszichtbaarheid of eigenaarschap'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Ontbrekende velden en revisiecycli zijn op schaal moeilijk te volgen, wat koperantwoorden en compliancedeadlines vertraagt",
+    "new": "Bij veel leveranciers raken ontbrekende velden en revisierondes uit beeld, waardoor zowel antwoorden aan afnemers als de compliancetijdlijn uitlopen",
+    "reason": "'op schaal' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Bewijsdiscipline breekt af wanneer documenten niet aan specifieke datavelden, leveranciers en goedkeuringsstappen kunnen worden gekoppeld",
+    "new": "Als documenten niet aan het juiste dataveld, de leverancier en de goedkeuringsstap zijn gekoppeld, is onduidelijk welk bewijs wat onderbouwt",
+    "reason": "'Bewijsdiscipline breekt af' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Gestructureerde dataverzoeksjablonen",
+    "new": "Sjablonen voor gestructureerde dataverzoeken",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Zet standaardveldsets en verzoeklogica in afgestemd op programma- of kopervereisten",
+    "new": "Verstuurt verzoeken consistent met standaardvelden die zijn afgestemd op het programma of de afnemer",
+    "reason": "Broken clause"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Leveranciersantwoordinname\"",
+    "new": "\"Verzameling van leveranciersantwoorden\"",
+    "reason": "'inname' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Opvolging ontbrekende velden\"",
+    "new": "\"Opvolging van ontbrekende velden\"",
+    "reason": "Missing 'van'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Maakt incomplete velden zichtbaar met eigenaren, prioriteiten en opvolgstatus in één paneel",
+    "new": "Toont onvolledige velden met verantwoordelijke, prioriteit en opvolgstatus in één paneel",
+    "reason": "'incomplete', 'eigenaren'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Bewijsdossierbeheer",
+    "new": "Beheer van bewijsbestanden",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Beheert reviewpoorten, revisiecycli en sign-off-stappen met een duidelijk auditspoor",
+    "new": "Beheert beoordeling, revisies en aftekening met een volledige audittrail",
+    "reason": "'reviewpoorten', 'sign-off'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Leverancierscommunicatiezichtbaarheid",
+    "new": "Communicatiehistorie met leveranciers",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Legt verzoekhistorie, herinneringen en leveranciersinteracties vast naast datarecords",
+    "new": "Bewaart verzoekhistorie, herinneringen en contact met leveranciers bij de bijbehorende datarecords",
+    "reason": "Natural phrasing"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Programma- en koperverzoekmapping",
+    "new": "Afstemming op programma's en afnemers",
+    "reason": "'mapping'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Stemt leveranciersdatacollectie af op Scope 3, CBAM, EUDR of koperspecifieke vereisten",
+    "new": "Stemt het verzamelen van leveranciersdata af op Scope 3, CBAM, EUDR of specifieke eisen van afnemers",
+    "reason": "'datacollectie' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Readiness- en voltooiingsdashboard",
+    "new": "Dashboard voor voortgang en volledigheid",
+    "reason": "'Readiness'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Stel leveranciersscope, vereiste velden, bewijsregels en eigenaarschap per programma in",
+    "new": "Leg per programma de leveranciersscope, verplichte velden, bewijsregels en verantwoordelijken vast",
+    "reason": "'eigenaarschap'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verstuur gestructureerde verzoeken, neem antwoorden in en volg ontbrekende velden realtime",
+    "new": "Verstuur gestructureerde verzoeken, ontvang antwoorden en volg ontbrekende velden realtime",
+    "reason": "'neem in' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Koppel bewijs en voer review uit",
+    "new": "Koppel bewijs en beoordeel",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Rond goedkeuringen af en bereid gestructureerde records voor rapportage of kopersubmissie",
+    "new": "Rond goedkeuringen af en zet gestructureerde records klaar voor rapportage of aanlevering aan afnemers",
+    "reason": "'bereid ... voor' broken; 'kopersubmissie'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Duurzaamheidsteams die Scope 3-dataprogramma's runnen",
+    "new": "Duurzaamheidsteams die Scope 3-dataprogramma's uitvoeren",
+    "reason": "'runnen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Complianceteams die reageren op koper- en regelgevingsvragen",
+    "new": "Complianceteams die vragen van afnemers en toezichthouders beantwoorden",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Operationele teams die multi-leverancier datacollectie coördineren",
+    "new": "Operationele teams die dataverzameling bij veel leveranciers coördineren",
+    "reason": "'multi-leverancier datacollectie'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Gestructureerde leveranciersdatarecords met veldhistorie",
+    "new": "Leveranciersdatarecords met wijzigingshistorie per veld",
+    "reason": "Precision"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Goedkeurings- en revisiesporen",
+    "new": "Audittrail van goedkeuringen en revisies",
+    "reason": "'sporen' unclear"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Readiness-dashboards en exportbestanden",
+    "new": "Voortgangsdashboards en exportbestanden",
+    "reason": "'Readiness' anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Creëert een CSRD/ESRS-gerichte werkruimte voor bewijsbibliotheken, disclosure-eigenaarschap, hiatentracking en rapportagevoorbereiding—zodat corporate sustainability reporting op auditbare records draait",
+    "new": "Brengt de bewijsbibliotheek, de verantwoordelijken per disclosureveld, de opvolging van hiaten en de voortgang van de CSRD/ESRS-rapportage samen in één werkomgeving, zodat uw duurzaamheidsverslag op controleerbare gegevens rust",
+    "reason": "'corporate sustainability reporting ... draait' half English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "ESG-rapportagewerkruimte met bewijsbibliotheek, disclosure-eigenaarschap en readiness-zichtbaarheid",
+    "new": "ESG-rapportagewerkruimte met bewijsbibliotheek, verantwoordelijken per disclosureveld en voortgang",
+    "reason": "'readiness-zichtbaarheid'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Eigenaarschap, taken en goedkeuringsworkflow voor rapportageteams",
+    "new": "Verantwoordelijkheden, taken en goedkeuringsworkflow voor rapportageteams",
+    "reason": "'Eigenaarschap' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Hiatentracking en readiness-zichtbaarheid per disclosuregebied",
+    "new": "Opvolging van hiaten en voortgang per disclosuregebied",
+    "reason": "Anglicisms"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Dubbele materialiteit- en datacollectiorecordstructuur",
+    "new": "Vastlegging van dubbele materialiteit en dataverzameling",
+    "reason": "Typo 'datacollectio' + compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Revisiehistorie en auditvriendelijk documentatiespoor",
+    "new": "Revisiehistorie en auditklare documentatie",
+    "reason": "Natural term"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza ESG Bewijs- en Rapportagewerkruimte-dashboard met bewijsbibliotheek en readiness-paneel",
+    "new": "Dashboard van de Arvenza ESG Bewijs- en Rapportagewerkruimte met bewijsbibliotheek en voortgangspaneel",
+    "reason": "'readiness-paneel'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza ESG Bewijs- en Rapportagewerkruimte structureert de bewijs-, eigenaarschaps- en readinessdiscipline die CSRD/ESRS-gerichte rapportage vereist. ESG-, finance- en complianceteams centraliseren documenten, disclosurevelden en goedkeuringsstappen in één werkruimte—ter verbetering van rapportagevoorbereiding en auditreadiness zonder materialiteitsbeoordeling of assurance te vervangen",
+    "new": "De Arvenza ESG Bewijs- en Rapportagewerkruimte geeft CSRD/ESRS-rapportage de bewijsstructuur, de heldere rolverdeling en de voortgangsbewaking die ze vraagt. ESG-, finance- en complianceteams beheren documenten, disclosurevelden en goedkeuringsstappen op één plek. Het platform brengt orde in de rapportagevoorbereiding; het vervangt geen materialiteitsbeoordeling of assurance",
+    "reason": "'readinessdiscipline', 'ter verbetering van' stack"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "ESG-bewijs en disclosuredata zit verspreid over shared drives, e-mail en departementale tools—met zwakke koppeling aan rapportagevelden",
+    "new": "ESG-bewijs en disclosuredata staan verspreid over gedeelde schijven, e-mail en afdelingstools, waardoor onduidelijk is welk document welke disclosure onderbouwt",
+    "reason": "'departementale' false friend; 'shared drives'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Eigenaarschap, hiaten en goedkeuringsstatus zijn onzichtbaar over disclosuregebieden, wat CSRD/ESRS-voorbereidingscycli vertraagt",
+    "new": "Als niet zichtbaar is wie per disclosuregebied verantwoordelijk is, wat ontbreekt en wat is goedgekeurd, loopt de CSRD/ESRS-voorbereiding uit",
+    "reason": "'onzichtbaar over' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Revisiehistorie en brondocumentatie zijn incompleet wanneer auditors of interne reviewteams verdedigbare records opvragen",
+    "new": "Vragen auditors of interne beoordelaars om gegevens met een aantoonbare bron, dan blijken revisiehistorie en onderliggende documenten onvolledig",
+    "reason": "'verdedigbare records'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Koppelt documenten en databronnen aan disclosurevelden, metrics en controlestappen",
+    "new": "Koppelt documenten en databronnen aan disclosurevelden, kengetallen en controlestappen",
+    "reason": "'metrics'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Disclosureveldstructuur",
+    "new": "Structuur van disclosurevelden",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Organiseert ESRS/CSRD-gerichte datavelden met definities, eigenaren en updatecadans",
+    "new": "Definieert ESRS/CSRD-datavelden en legt per veld de verantwoordelijke en de updatefrequentie vast",
+    "reason": "'updatecadans'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Eigenaarschap- en taakbeheer",
+    "new": "Verantwoordelijkheden en taken",
+    "reason": "'Eigenaarschap' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Wijst verantwoordelijkheden, deadlines en goedkeuringstaken toe over rapportageworkstreams",
+    "new": "Wijst verantwoordelijkheden, deadlines en goedkeuringstaken toe binnen alle rapportagestromen",
+    "reason": "'workstreams'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Hiaten- en readinesstracking",
+    "new": "Hiaten en voortgang",
+    "reason": "'readinesstracking'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Beheert reviewcycli, sign-offs en revisienotities met traceerbare historie",
+    "new": "Beheert beoordelingsrondes, aftekeningen en revisienotities met een traceerbare historie",
+    "reason": "'sign-offs'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Dubbele materialiteitsrecordondersteuning",
+    "new": "Vastlegging van dubbele materialiteit",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Structureert inputs en bewijs gekoppeld aan materialiteitsbeoordeling en disclosurebeslissingen",
+    "new": "Ordent de input en het bewijs bij de materialiteitsbeoordeling en de keuzes over disclosures",
+    "reason": "'inputs'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Cross-team samenwerkingsviews",
+    "new": "Samenwerking tussen afdelingen",
+    "reason": "English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Stemt duurzaamheids-, finance-, legal- en operationsteams af op gedeelde rapportagerecords",
+    "new": "Laat duurzaamheid, finance, juridische zaken en operations werken met dezelfde rapportagegegevens",
+    "reason": "'legal-'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Rapportagevoorbereidingsdashboard",
+    "new": "Dashboard voor de rapportagevoorbereiding",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Bundelt voortgang, prioriteiten en open bevindingen voor leadershipreview",
+    "new": "Bundelt voortgang, prioriteiten en openstaande bevindingen in één overzicht voor de directie",
+    "reason": "'leadershipreview'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Koppel rapportagevereisten, veldeigenaarschap en bewijsverwachtingen aan de werkruimte",
+    "new": "Leg rapportagevereisten, verantwoordelijken per veld en bewijsverwachtingen vast in de werkruimte",
+    "reason": "'veldeigenaarschap'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verzamel bewijs en datainputs",
+    "new": "Verzamel bewijs en data",
+    "reason": "'datainputs'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verzamel documenten, metrics en bronrecords met gekoppeld eigenaarschap en status",
+    "new": "Verzamel documenten, kengetallen en brongegevens, elk met een duidelijke verantwoordelijke en status",
+    "reason": "'gekoppeld eigenaarschap'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Review, keur goed en sluit hiaten",
+    "new": "Beoordeel, keur goed en dicht hiaten",
+    "reason": "Anglicism; 'hiaten dichten' idiom"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Exporteer gestructureerde records, readiness-samenvattingen en bewijspakketten voor disclosurestappen",
+    "new": "Exporteer gestructureerde gegevens, voortgangssamenvattingen en bewijspakketten voor gebruik in het disclosureproces",
+    "reason": "'readiness-samenvattingen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "ESG- en corporate sustainability rapportageteams",
+    "new": "ESG- en duurzaamheidsrapportageteams",
+    "reason": "Half English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Financeteams die sustainability rapportagedata coördineren",
+    "new": "Financeteams die data voor de duurzaamheidsrapportage coördineren",
+    "reason": "Half English"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Compliance- en legal teams die disclosurebewijs beheren",
+    "new": "Compliance- en juridische teams die het bewijs voor disclosures beheren",
+    "reason": "'legal teams'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Eigenaarschap- en taaktrackingrecords",
+    "new": "Overzichten van verantwoordelijkheden en taken",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Hiatenanalyse- en readiness-dashboards",
+    "new": "Hiatenanalyses en voortgangsdashboards",
+    "reason": "'readiness'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Revisie- en goedkeuringssporen",
+    "new": "Audittrail van revisies en goedkeuringen",
+    "reason": "'sporen' unclear"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Rapportagevoorbereidingsexportpakketten",
+    "new": "Exporteerbare pakketten voor de rapportagevoorbereiding",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verbindt landpercelen, agrarische activiteiten, berekeningsinputs en verificatiebewijs in één traceerbare werkruimte—voor klimaat-, landgebruik- en ketenprogramma's die verdedigbare veldrecords vereisen",
+    "new": "Brengt landpercelen, landbouwactiviteiten, berekeningsinput en verificatiebewijs samen in één werkomgeving. Ontworpen voor klimaat-, landgebruik- en ketenprogramma's die betrouwbare veldgegevens vereisen",
+    "reason": "'verdedigbare veldrecords'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Agri-Climate-werkruimte met landrecords, activiteitstracking en verificatievoorbereidingsviews",
+    "new": "Werkomgeving van het Agri-Climate Platform met perceelgegevens, activiteiten en de voorbereiding op verificatie",
+    "reason": "'views', 'tracking'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Perceel- en landgebruiksactiviteitsrecordstructuur",
+    "new": "Vastlegging van percelen en landgebruiksactiviteiten",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Berekeningsinputs met methodologiegekoppeld bewijs",
+    "new": "Berekeningsinput gekoppeld aan methodologie en bewijs",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Document- en veldbewijszichtbaarheid",
+    "new": "Documenten en veldbewijs in één overzicht",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verificatievoorbereidingsworkflow en hiatentracking",
+    "new": "Voorbereiding op verificatie en opvolging van hiaten",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Portfolioniveau voortgangs- en readiness-dashboard",
+    "new": "Dashboard voor voortgang en gereedheid op portfolioniveau",
+    "reason": "Word order"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Agri-Climate Platform-interface met landrecords en verificatievoorbereidingsworkflow",
+    "new": "Agri-Climate Platform-interface met perceelgegevens en de workflow voor verificatievoorbereiding",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Agri-Climate Platform structureert landgebaseerde klimaat- en duurzaamheidsprogramma's waarin velddata, activiteitsrecords en verificatiebewijs aligned moeten blijven. Projectteams, leveranciers en adviseurs werken vanuit één recorddiscipline—ter versterking van traceerbaarheid van perceelniveau-inputs tot portfolioreadiness-signalen",
+    "new": "Agri-Climate Platform structureert klimaat- en duurzaamheidsprogramma's op het land, waarin velddata, activiteitsgegevens en verificatiebewijs met elkaar in lijn moeten blijven. Projectteams, leveranciers en adviseurs werken volgens dezelfde registratiestandaard, zodat elke stap van perceelinput tot gereedheid van het portfolio te herleiden is. Het platform vervangt geen technisch oordeel bij verificatie",
+    "reason": "'aligned', 'readiness-signalen'; restores limitation present in EN/TR"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Agrarisch en landgebruikprojectdata fragmenteert over spreadsheets, veldnotities en leveranciersbestanden—zonder consistent perceelrecordmodel",
+    "new": "Projectdata over landbouw en landgebruik is versnipperd over spreadsheets, veldnotities en leveranciersbestanden, zonder een consistent registratiemodel per perceel",
+    "reason": "Grammar ('Agrarisch ... data fragmenteert')"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Berekeningsinputs en bewijs verliezen koppeling wanneer activiteitsrecords en ondersteunende documenten apart worden beheerd",
+    "new": "Als activiteitsgegevens en onderliggende documenten apart worden beheerd, raken berekeningsinput en bewijs van elkaar los",
+    "reason": "'verliezen koppeling'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verificatievoorbereiding legt hiaten bloot wanneer portfoliovoortgang en ontbrekend bewijs niet zichtbaar zijn voor projecteigenaren",
+    "new": "Zien projecteigenaren de voortgang van het portfolio en ontbrekend bewijs niet, dan komen hiaten pas bij de voorbereiding op verificatie aan het licht",
+    "reason": "Clearer cause→effect"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Registreert landpercelen, grenzen en eigenaarschap met gestructureerde metadata en updatecontroles",
+    "new": "Registreert percelen, perceelgrenzen en eigendom met gestructureerde metadata en gecontroleerde updates",
+    "reason": "'eigenaarschap' → 'eigendom' (land)"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Activiteits- en praktijkrecords",
+    "new": "Activiteiten en teeltpraktijken",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Legt teelt, landgebruikswijzigingen en activiteitsdata vast met datumgestempelde recorddiscipline",
+    "new": "Legt teelt, wijzigingen in landgebruik en activiteitsdata vast, elke registratie met datum",
+    "reason": "'recorddiscipline'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Berekeningsinputbeheer",
+    "new": "Beheer van berekeningsinput",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Organiseert emissie- en klimaatberekeningsinputs met methodologienotities en bronnen",
+    "new": "Ordent de input voor emissie- en klimaatberekeningen met methodologische toelichting en bronnen",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Koppelt veldbewijs, remote sensing-data en documenten aan activiteitsrecords",
+    "new": "Koppelt veldbewijs, remote sensing-data en documenten aan activiteitsgegevens",
+    "reason": "'records'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Past datakwaliteitschecks en reviewpunten toe vóór records berekeningsworkflows ingaan",
+    "new": "Voert datakwaliteitscontroles en beoordelingsmomenten uit voordat gegevens in de berekening worden gebruikt",
+    "reason": "Broken clause"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Verificatievoorbereidingsworkflow\"",
+    "new": "\"Workflow voor verificatievoorbereiding\"",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Volgt verificatievereisten, open hiaten en readiness-stappen in een gestructureerde flow",
+    "new": "Volgt verificatie-eisen, openstaande hiaten en voorbereidende stappen in een gestructureerde workflow",
+    "reason": "'readiness-stappen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Leveranciers- en boerderijniveau coördinatie",
+    "new": "Coördinatie met boerderijen en leveranciers",
+    "reason": "Word order"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Coördineert datacollectie over boerderijen en leveranciers met zichtbaar eigenaarschap",
+    "new": "Coördineert de dataverzameling bij boerderijen en leveranciers, met een duidelijke verantwoordelijke per taak",
+    "reason": "'zichtbaar eigenaarschap'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Portfolioreadiness-dashboard\"",
+    "new": "\"Dashboard voor portfoliogereedheid\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Maakt programmavoortgang, bewijshiaten en prioriteitsacties zichtbaar op portfolioniveau",
+    "new": "Toont programmavoortgang, ontbrekend bewijs en prioritaire acties op portfolioniveau",
+    "reason": "'prioriteitsacties'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Registreer land en programmascope",
+    "new": "Leg percelen en programmascope vast",
+    "reason": "Precision"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verzamel activiteitsrecords, berekeningsinputs en ondersteunende documenten in gekoppelde records",
+    "new": "Verzamel activiteitsgegevens, berekeningsinput en onderliggende documenten in onderling gekoppelde dossiers",
+    "reason": "'records ... records'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Voer kwaliteitschecks uit en stem inputs af op methodologie vóór berekeningsstappen",
+    "new": "Voer kwaliteitscontroles uit en stem de input af op de methodologie voordat u gaat rekenen",
+    "reason": "Natural phrasing"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Volg verificatiereadiness",
+    "new": "Volg de gereedheid voor verificatie",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Monitor hiaten, rond reviewstappen af en houd het portefeuille-overzicht actueel",
+    "new": "Bewaak hiaten, rond beoordelingsstappen af en houd het portfoliooverzicht actueel",
+    "reason": "Consistent 'portfolio'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Duurzaamheidsteams die landgebruikklimaatprogramma's runnen",
+    "new": "Duurzaamheidsteams die klimaatprogramma's voor landgebruik uitvoeren",
+    "reason": "Compound + 'runnen'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Consultants die MRV en velddatacollectie ondersteunen",
+    "new": "Adviseurs die MRV en het verzamelen van velddata ondersteunen",
+    "reason": "'datacollectie'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Organisaties die multi-site agrarische portfolio's beheren",
+    "new": "Organisaties die agrarische portfolio's met meerdere locaties beheren",
+    "reason": "'multi-site'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Perceel- en activiteitsrecordexports",
+    "new": "Exports van perceel- en activiteitsgegevens",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Berekeningsinput- en methodologiedocumentatie",
+    "new": "Documentatie van berekeningsinput en methodologie",
+    "reason": "Compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Verificatievoorbereidingshiatenrapporten",
+    "new": "Hiatenrapporten voor de verificatievoorbereiding",
+    "reason": "Unreadable compound"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "\"Portfolioreadiness-dashboards\"",
+    "new": "\"Dashboards voor portfoliogereedheid\"",
+    "reason": "Anglicism"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Arvenza-platforms structureren data, bewijs en workflows—ze complementeren expertadvies en vervangen geen regelgevingsinterpretatie, assurance of juridisch oordeel",
+    "new": "Arvenza-platforms structureren data, bewijs en workflows en werken samen met deskundig advies. Ze vervangen geen interpretatie van regelgeving, assurance of juridisch oordeel",
+    "reason": "'complementeren' calque"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Deel uw regelgevingsblootstelling, datalandschap en operationele prioriteiten—wij stemmen module, toegangsmodel en rolloutpad af met uw team",
+    "new": "Vertel ons welke regelgeving op u van toepassing is, hoe uw data is georganiseerd en wat uw operationele prioriteiten zijn. Samen met uw team bepalen we de juiste module, het toegangsmodel en het uitrolplan",
+    "reason": "'regelgevingsblootstelling', 'rolloutpad'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Definieer de digitale setup die uw complianceprogramma nodig heeft",
+    "new": "Bepaal samen met ons de digitale inrichting die uw complianceprogramma nodig heeft",
+    "reason": "'setup'"
+  },
+  {
+    "file": "src/messages/patches/nl.softwarePortfolio.ts",
+    "old": "Of u zich voorbereidt op CBAM, EUDR, verpakkingsregels, productpaspoortvereisten of ESG-rapportage—wij beoordelen uw datastructuur en prioriteiten om de juiste Arvenza-werkruimte aan te bevelen",
+    "new": "Of u zich nu voorbereidt op CBAM, EUDR, de PPWR-verpakkingsregels, het Digital Product Passport of ESG-rapportage: wij beoordelen uw datastructuur en prioriteiten en adviseren het Arvenza-platform dat bij u past",
+    "reason": "Match TR (PPWR, Digital Product Passport brand name)"
+  },
+
+  {
+    "file": "src/messages/en.json",
+    "old": "Sustainability, compliance and a clearer digital operating rhythm—built with your teams",
+    "new": "We ground your sustainability and compliance work in data and evidence",
+    "reason": "'digital operating rhythm' filler; matches TR hero"
+  },
+  {
+    "file": "src/messages/en.json",
+    "old": "ANKA Sustainability Consulting B.V. organises sustainability reporting, carbon management, product environmental performance, EU compliance and supply chain work through clearer data ownership, evidence discipline and practical workflows your teams can run.",
+    "new": "ANKA Sustainability Consulting B.V. works with organisations on sustainability reporting, carbon footprint management, product sustainability, EU compliance and supply chain processes, turning regulatory requirements into a clear data structure, solid evidence and workflows your teams can sustain.",
+    "reason": "Carbon footprint; ownership/discipline stack; matches TR"
+  },
+  {
+    "file": "src/messages/en.json",
+    "old": "We build technical, actionable work models across EU regulations, carbon management, product sustainability, supply-chain compliance, market readiness and sustainable tourism preparation.",
+    "new": "Across EU regulations, carbon footprint management, product sustainability, supply chain compliance, market readiness and sustainable tourism, we set up ways of working that are technically sound and that your teams can run themselves.",
+    "reason": "'actionable work models'; carbon footprint; matches TR"
+  },
+  {
+    "file": "src/messages/en.json",
+    "old": "We strengthen data boundaries and evidence structures for CSRD, ESRS, GRI, ISSB, and double materiality.",
+    "new": "We clarify data boundaries and evidence structures for CSRD, ESRS, GRI and ISSB reporting and for double materiality assessments.",
+    "reason": "Match TR 'netleştiririz'"
+  },
+  {
+    "file": "src/messages/en.json",
+    "old": "We organise GHG Protocol inventories, ISO 14064-1 corporate footprints, ISO 14067 product carbon work, CBAM reporting and decarbonisation priorities—so methods, assumptions and evidence stay defensible.",
+    "new": "We build GHG Protocol inventories, ISO 14064-1 corporate carbon footprints, ISO 14067 product carbon footprints, CBAM reporting and reduction priorities with you, so that methods, assumptions and evidence hold up under audit.",
+    "reason": "Carbon footprint; 'defensible' → TR 'denetimde ayakta kalacak'"
+  },
+
+  {
+    "file": "src/messages/nl.json",
+    "old": "Duurzaamheid, compliance en een helderdere digitale werkwijze—samen met uw teams",
+    "new": "Wij onderbouwen uw duurzaamheids- en compliancewerk met data en bewijs",
+    "reason": "Filler; matches TR hero"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "ANKA Sustainability Consulting B.V. brengt duurzaamheidsrapportage, koolstofbeheer, productmilieu-prestaties, EU-naleving en ketenwerk in kaart via duidelijk data-eigenaarschap, bewijsvoering en werkprocessen die uw teams kunnen volgen.",
+    "new": "ANKA Sustainability Consulting B.V. werkt met organisaties aan duurzaamheidsrapportage, het beheer van de koolstofvoetafdruk, productduurzaamheid, EU-naleving en ketenprocessen. Wij vertalen wettelijke eisen naar een heldere datastructuur, solide bewijs en werkprocessen die uw teams zelf kunnen volhouden.",
+    "reason": "Koolstofvoetafdruk; 'in kaart via' calque"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "Wij bouwen technische en toepasbare werkmodellen voor regelgeving, koolstofbeheer, productduurzaamheid, toeleveringsketens, marktvoorbereiding en duurzaam toerisme.",
+    "new": "Voor EU-regelgeving, het beheer van de koolstofvoetafdruk, productduurzaamheid, ketencompliance, marktvoorbereiding en duurzaam toerisme richten wij werkwijzen in die technisch kloppen en die uw teams zelf kunnen uitvoeren.",
+    "reason": "Koolstofvoetafdruk; 'werkmodellen bouwen'"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "Wij versterken datagrenzen en bewijsstructuren voor CSRD, ESRS, GRI, ISSB en dubbele materialiteit.",
+    "new": "Wij maken datagrenzen en bewijsstructuren helder voor CSRD-, ESRS-, GRI- en ISSB-rapportage en voor de dubbele materialiteitsanalyse.",
+    "reason": "Match TR"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "We ordenen GHG Protocol-inventarissen, ISO 14064-1 footprint, ISO 14067 productcarbon, CBAM-rapportage en reductieprioriteiten—zodat methoden, aannames en bewijs verdedigbaar blijven.",
+    "new": "We stellen samen met u GHG Protocol-inventarissen, koolstofvoetafdrukken van organisaties (ISO 14064-1) en producten (ISO 14067), CBAM-rapportages en reductieprioriteiten op, zodat methoden, aannames en bewijs standhouden bij een audit.",
+    "reason": "'footprint'/'productcarbon' English; koolstofvoetafdruk"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "Technische uitwerking voor LCA, EPD, productcarbonfootprint en gereedheid voor het Digital Product Passport.",
+    "new": "Technische uitwerking voor LCA, EPD, de koolstofvoetafdruk van producten en de voorbereiding op het Digital Product Passport.",
+    "reason": "Koolstofvoetafdruk"
+  },
+  {
+    "file": "src/messages/nl.json",
+    "old": "We bereiden aanbestedingsantwoorden, kopiersvragen, investeerdersdialoog en stakeholderreviews voor met strakkere data, bewijs en een consistente uitleg.",
+    "new": "We bereiden aanbestedingsantwoorden, vragenlijsten van afnemers, het gesprek met investeerders en stakeholderreviews voor met strakkere data, bewijs en een consistente uitleg.",
+    "reason": "Typo 'kopiersvragen'"
+  }
+]

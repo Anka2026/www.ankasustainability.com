@@ -1,0 +1,938 @@
+[
+  {
+    "file": "src/messages/tr.json",
+    "old": "Sürdürülebilirlik, Uyum ve Dijital Çalışma Altyapısını Birlikte Kuruyoruz",
+    "new": "Sürdürülebilirlik ve Uyum Çalışmalarınızı Veriye ve Kanıta Dayandırıyoruz",
+    "reason": "Vague 'dijital çalışma altyapısı'; clearer value promise"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "ANKA Sustainability Consulting B.V., kurumların sürdürülebilirlik raporlaması, karbon yönetimi, ürün sürdürülebilirliği, AB uyumu ve tedarik zinciri süreçlerini veri, kanıt ve uygulanabilir iş akışlarıyla daha yönetilebilir hale getirmelerine destek olur.",
+    "new": "ANKA Sustainability Consulting B.V., sürdürülebilirlik raporlaması, karbon ayak izi yönetimi, ürün sürdürülebilirliği, AB uyumu ve tedarik zinciri süreçlerinde kurumlarla birlikte çalışır; regülasyon gerekliliklerini net bir veri yapısına, sağlam kanıta ve ekiplerin sürdürebileceği iş akışlarına dönüştürür.",
+    "reason": "Remove 'daha yönetilebilir hale getirmelerine destek olur' chain; karbon ayak izi"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Regülasyon, veri ve ürün uyumu alanlarında sahadaki ihtiyaçlardan beslenen anonim çalışma örnekleri.",
+    "new": "Regülasyon, veri ve ürün uyumu alanlarında yürüttüğümüz çalışmalardan anonimleştirilmiş örnekler.",
+    "reason": "Calque 'sahadaki ihtiyaçlardan beslenen'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Metal ve otomotiv tedarik zincirlerinde ürün bazlı emisyon verilerinin toplanması, metodolojik kontrolü ve raporlama akışının daha izlenebilir bir yapıda kurgulanmasına yönelik teknik çalışma.",
+    "new": "Metal ve otomotiv tedarik zincirlerinde ürün bazlı emisyon verisini toplayan, metodolojik kontrolden geçiren ve raporlama akışını her değerin kaynağına kadar izlenebildiği bir yapıya kavuşturan teknik çalışma.",
+    "reason": "Noun-pile '-masına yönelik' replaced with active structure"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Ürün grubu, sistem sınırı, veri ihtiyacı ve doğrulama beklentilerine göre LCA ve EPD hazırlık sürecinin planlanmasına yönelik metodolojik çerçeve oluşturulması.",
+    "new": "LCA ve EPD hazırlığını ürün grubu, sistem sınırı, veri ihtiyacı ve doğrulama beklentilerine göre planlayan metodolojik çerçeve.",
+    "reason": "Stacked nominalisations; tighter"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "CBAM, PPWR, CSRD/ESRS ve Dijital Ürün Pasaportu başlıklarında şirketin mevcut durumunun değerlendirilmesi ve öncelikli uyum adımlarının belirlenmesine yönelik yol haritası çalışması.",
+    "new": "CBAM, PPWR, CSRD/ESRS ve Dijital Ürün Pasaportu başlıklarında şirketin bugünkü durumunu değerlendiren ve öncelikli uyum adımlarını sıralayan yol haritası çalışması.",
+    "reason": "Noun-pile '-mesine yönelik'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "AB regülasyonları, karbon yönetimi, ürün sürdürülebilirliği, tedarik zinciri uyumu ve pazar hazırlığı alanlarında teknik ve uygulanabilir çalışma yapıları kurarız.",
+    "new": "AB regülasyonları, karbon ayak izi yönetimi, ürün sürdürülebilirliği, tedarik zinciri uyumu ve pazar hazırlığında teknik açıdan sağlam ve ekiplerinizin kendi başına yürütebileceği çalışma düzenleri kurarız.",
+    "reason": "Generic 'çalışma yapıları'; karbon ayak izi"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "CSRD, ESRS, GRI, ISSB ve çift önemlilik süreçleri için veri, sınır ve kanıt yapısını güçlendiririz.",
+    "new": "CSRD, ESRS, GRI ve ISSB raporlamasında ve çift önemlilik değerlendirmesinde veri sınırını ve kanıt yapısını netleştiririz.",
+    "reason": "Vague 'güçlendiririz'; precise scope"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "GHG Protocol envanterleri, ISO 14064-1 kurumsal karbon ayak izi, ISO 14067 ürün karbon ayak izi, CBAM (SKDM) raporlaması ve azaltım önceliklerini; yöntem, varsayım ve kanıtın savunulabilir kalması için birlikte düzenleriz.",
+    "new": "GHG Protocol envanterleri, ISO 14064-1 kurumsal karbon ayak izi, ISO 14067 ürün karbon ayak izi, CBAM raporlaması ve azaltım önceliklerinde yöntemi, varsayımları ve kanıtı denetimde ayakta kalacak biçimde birlikte kurarız.",
+    "reason": "CBAM (SKDM) already introduced on home; drop 'savunulabilir'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "LCA, EPD, ürün karbon ayak izi ve Dijital Ürün Pasaportu hazırlıkları için teknik çalışma kurgusu oluştururuz.",
+    "new": "LCA, EPD, ürün karbon ayak izi ve Dijital Ürün Pasaportu hazırlığında veri ihtiyacını, yöntemi ve çalışma planını teknik olarak kurgularız.",
+    "reason": "Empty 'teknik çalışma kurgusu'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "EUDR, CSDDD, PPWR, REACH, ESPR ve alıcı veri talepleri için izlenebilir uyum yapıları kurarız.",
+    "new": "EUDR, CSDDD, PPWR, REACH, ESPR ve alıcı veri taleplerinde kaynağına kadar izlenebilen bir uyum düzeni kurarız.",
+    "reason": "Generic 'uyum yapıları'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Avrupa pazarı, alıcı beklentileri, ESG durum tespiti ve paydaş bilgilendirme süreçlerini güçlendiririz.",
+    "new": "Avrupa pazarındaki alıcı beklentilerine, ESG durum tespitine ve paydaş bilgilendirmesine veriyle desteklenmiş yanıtlar hazırlarız.",
+    "reason": "Vague 'güçlendiririz'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Güvence ve sertifikasyon hazırlığı: chain of custody, kütle dengesi, izlenebilir kayıtlar ve kanıta dayalı pazar iletişimi—belgelendirme ve danışmanlık; ANKA sertifika düzenlemez.",
+    "new": "Chain of custody, kütle dengesi, kayıt düzeni ve kanıta dayalı pazar iletişiminde kurumları güvence ve sertifikasyon denetimlerine hazırlarız. ANKA sertifika düzenlemez.",
+    "reason": "Fragmented spreadsheet-style sentence; fact kept"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Otel, tur operatörü ve destinasyon yapıları için GSTC kriterleri ve Türkiye Çevresel ve Kültürel Sürdürülebilirlik Programı beklentileri doğrultusunda hazırlık, boşluk analizi ve kanıt dosyası düzeni oluşturuyoruz.",
+    "new": "Otelleri, tur operatörlerini ve destinasyonları GSTC kriterlerine ve Türkiye Çevresel ve Kültürel Sürdürülebilirlik Programı beklentilerine boşluk analizi ve düzenli bir kanıt dosyasıyla hazırlarız.",
+    "reason": "'doğrultusunda … düzeni oluşturuyoruz' stack; tense aligned with other cards"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "AB regülasyon beklentilerini tedarik zinciri gerçekleriyle, veri sahipliği ve savunulabilir kanıtla aynı çalışma planında buluşturuyoruz.",
+    "new": "AB regülasyon beklentilerini tedarik zincirinin gerçek işleyişiyle, net veri sahipliğiyle ve sağlam kanıtla aynı çalışma planında buluşturuyoruz.",
+    "reason": "Drop 'savunulabilir' filler; parallel structure"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Hollanda’daki şirket yapısı ve Avrupa değer zinciri perspektifiyle güven veren bir danışmanlık modeli sunarız.",
+    "new": "Hollanda’da kurulu şirket yapımızla Avrupa değer zincirini ve alıcı beklentilerini yakından tanıyan bir danışmanlık modeli sunarız.",
+    "reason": "Soft-sales 'güven veren'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Regülasyon uzmanlığı ve sahadan gelen uygulama disiplini",
+    "new": "Regülasyon Uzmanlığı ve Uygulama Disiplini",
+    "reason": "Title Case consistency; drop 'sahadan gelen'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Regülasyon beklentilerini veri, kanıt, teknik dosya ve iş akışı kurgusuna dönüştürürüz.",
+    "new": "Regülasyon beklentilerini somut veri ihtiyacına, kanıt dosyasına, teknik dokümantasyona ve iş akışına dönüştürürüz.",
+    "reason": "Concrete nouns instead of 'kurgusuna'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Avrupa’daki alıcı beklentileri ile üretici ve tedarikçi tarafındaki uygulama gerçekliğini aynı çalışma yapısında buluştururuz.",
+    "new": "Avrupalı alıcının ne beklediğini ve üretici ile tedarikçinin bunu nasıl karşılayabileceğini aynı çalışma planında ele alırız.",
+    "reason": "Calque 'uygulama gerçekliği'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Veri toplama, hesaplama, izlenebilirlik ve uyum süreçlerinde gerektiğinde yazılım ve dijital çözüm altyapısını danışmanlıkla birlikte kullanırız.",
+    "new": "Veri toplama, hesaplama ve izlenebilirlik adımlarında gerektiğinde kendi yazılım çözümlerimizi danışmanlık çalışmasına dahil ederiz.",
+    "reason": "Bureaucratic 'dijital çözüm altyapısı'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Sürdürülebilirlik ve Uyum Süreçlerinizi Daha Net Bir Yapıya Taşıyalım",
+    "new": "Sürdürülebilirlik ve Uyum Önceliklerinizi Birlikte Belirleyelim",
+    "reason": "Calque 'daha net bir yapıya taşıyalım'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Kurumunuzun regülasyon maruziyetini, veri ihtiyaçlarını, teknik çalışma kapsamını ve dijital destek fırsatlarını birlikte değerlendirelim.",
+    "new": "Hangi regülasyonların sizi etkilediğini, hangi veriye ihtiyaç duyduğunuzu, teknik çalışmanın kapsamını ve dijital desteğin nerede fark yaratacağını birlikte değerlendirelim.",
+    "reason": "Calque 'regülasyon maruziyeti'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Sürdürülebilirlik raporlaması, karbon, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumu; ANKA veri, kanıt ve uygulanabilir iş akışlarıyla süreci daha izlenebilir ve yönetilebilir hale getirir.",
+    "new": "Sürdürülebilirlik raporlaması, karbon ayak izi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunda teknik danışmanlık: ANKA gereklilikleri net bir veri yapısına, sağlam kanıta ve uygulanabilir iş akışlarına dönüştürür.",
+    "reason": "Meta: 'karbon' alone; izlenebilir/yönetilebilir stack"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "ANKA, sürdürülebilirlik raporlaması, karbon yönetimi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunu veri, kanıt ve uygulanabilir iş akışlarıyla birlikte netleştirir ve kurum içinde sürdürülebilir bir çalışma düzenine taşır.",
+    "new": "ANKA; sürdürülebilirlik raporlaması, karbon ayak izi yönetimi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunda kapsamı netleştirir, veriyi ve kanıtı düzene sokar ve çalışmayı ekiplerinizin kendi başına sürdürebileceği bir işleyişe kavuşturur.",
+    "reason": "Calque 'çalışma düzenine taşır'; clearer verbs"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Yedi ana danışmanlık alanımız; kurumların sürdürülebilirlik, karbon, ürün ve tedarik zinciri uyumu çalışmalarını yalnızca belge veya beyan seviyesinde bırakmadan, kurum içinde izlenebilir, savunulabilir ve yönetilebilir bir çalışma düzenine taşımak üzere kurgulanır.",
+    "new": "Yedi danışmanlık alanımızın ortak amacı; sürdürülebilirlik, karbon ayak izi, ürün ve tedarik zinciri uyumu çalışmalarını belge ya da beyan düzeyinde bırakmamak, kurum içinde kanıta dayanan, denetimde açıklanabilen ve ekiplerin sürdürebileceği bir işleyişe kavuşturmaktır.",
+    "reason": "Triple filler stack and passive 'kurgulanır'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "ANKA, sürdürülebilirlik regülasyonları ve uyum gereklilikleri odağında danışmanlık sunar. Raporlama, karbon, ürün verisi ve tedarik zinciri başlıklarında savunulabilir kanıt ve yönetilebilir süreçler kurar; gerektiğinde yazılım destekli veri ve iş akışlarıyla uygulamayı güçlendirir.",
+    "new": "ANKA, sürdürülebilirlik regülasyonları ve uyum gereklilikleri odaklı bir danışmanlık şirketidir. Raporlama, karbon ayak izi, ürün verisi ve tedarik zinciri başlıklarında sağlam bir kanıt düzeni ve işleyen süreçler kurar; gerektiğinde çalışmayı yazılım destekli veri ve iş akışlarıyla destekler.",
+    "reason": "Meta: filler stack; karbon ayak izi"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "ANKA Sustainability Consulting B.V., sürdürülebilirlik, karbon, ürün verisi, tedarik zinciri uyumu ve dijital destek çalışmalarını daha izlenebilir ve yönetilebilir bir düzene taşır. Regülasyon beklentilerini veri, kanıt, teknik kapsam ve uygulanabilir iş akışlarıyla birlikte ele alırız.",
+    "new": "ANKA Sustainability Consulting B.V., sürdürülebilirlik, karbon ayak izi, ürün verisi ve tedarik zinciri uyumu çalışmalarını net bir veri yapısına ve sağlam bir kanıt düzenine oturtur. Regülasyon beklentilerini teknik kapsamla, veriyle ve ekiplerin uygulayabileceği iş akışlarıyla birlikte ele alırız.",
+    "reason": "'izlenebilir ve yönetilebilir düzene taşır' calque"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Danışmanlık yaklaşımımız; teknik çalışma kapsamı, veri ve kanıt düzeni ile uygulanabilir süreci aynı çerçevede birleştirir; gerektiğinde dijital çözüm desteğiyle tamamlanır.",
+    "new": "Teknik çalışma kapsamını, veri ve kanıt düzenini ve uygulanabilir süreci aynı danışmanlık çerçevesinde ele alırız; gerektiğinde dijital çözüm desteği ekleriz.",
+    "reason": "Avoid 'tamamlanır' (tamamlayıcı family); active voice"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Avrupa Perspektifiyle Çalışan, Uygulama Gerçekliğini Bilen Bir Yapı",
+    "new": "Avrupa Beklentilerini ve Üretim Sahasını Birlikte Tanıyan Bir Ekip",
+    "reason": "Calque 'uygulama gerçekliği'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "ANKA, Hollanda merkezli kurumsal yapısı ve Türkiye operasyon gücüyle Avrupa pazar beklentilerini sahadaki uygulama gerçekliğiyle birlikte ele alır. Bu yaklaşım; üretici, tedarikçi ve ihracatçı firmaların regülasyon, veri, kanıt ve uyum süreçlerini daha yönetilebilir hale getirmeyi amaçlar.",
+    "new": "ANKA, Hollanda merkezli kurumsal yapısı ve Türkiye ofisiyle Avrupa pazarının beklentilerini üretim sahasındaki koşullarla birlikte değerlendirir. Amacımız; üretici, tedarikçi ve ihracatçı firmaların regülasyon, veri ve kanıt yükünü kontrol altında tutabilecekleri bir iş planına dönüştürmektir.",
+    "reason": "Calques 'operasyon gücü', 'saha/uygulama gerçekliği'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "AB regülasyon beklentileri ve alıcı veri taleplerini teknik çalışma kapsamına birlikte çeviriyoruz.",
+    "new": "AB regülasyon beklentilerini ve alıcı veri taleplerini somut bir teknik çalışma kapsamına dönüştürüyoruz.",
+    "reason": "Case agreement; 'birlikte çeviriyoruz' awkward"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Türkiye Operasyon Gücü",
+    "new": "Türkiye’deki Uygulama Deneyimi",
+    "reason": "Calque 'operasyon gücü'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Üretici, tedarikçi ve ihracatçı firmaların saha gerçekliği dikkate alınır.",
+    "new": "Üretici, tedarikçi ve ihracatçı firmaların üretim koşullarını, veri altyapısını ve ekip kapasitesini hesaba katarak çalışırız.",
+    "reason": "Calque 'saha gerçekliği'; passive"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Yaklaşık 20 yıllık mesleki deneyim; sürdürülebilirlik, karbon yönetimi, doğrulama, LCA, EPD ve AB uyumunda teknik netlik ile saha gerçekliğini aynı masa üzerinde tutmayı mümkün kılıyor.",
+    "new": "Sürdürülebilirlik, karbon ayak izi yönetimi, doğrulama, LCA, EPD ve AB uyumunda yaklaşık 20 yıllık mesleki deneyim, teknik doğruluğu üretim sahasının koşullarıyla birlikte gözetmemizi sağlıyor.",
+    "reason": "Calque 'aynı masa üzerinde tutmak', 'saha gerçekliği'; fact kept"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Regülasyon ve Saha Gerçeğini Birlikte Ele Alma",
+    "new": "Regülasyonu Üretim Koşullarıyla Birlikte Okumak",
+    "reason": "Calque 'saha gerçeği'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "AB beklentilerini üretici, tedarikçi ve ihracatçı firmaların sahadaki gerçekliğiyle birlikte masaya yatırıyoruz.",
+    "new": "AB beklentilerini üretici, tedarikçi ve ihracatçı firmaların gerçek üretim koşulları ve veri altyapısıyla birlikte değerlendiriyoruz.",
+    "reason": "Calque 'sahadaki gerçeklik'"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Veri ve kanıt düzeni",
+    "new": "Veri ve Kanıt Disiplini",
+    "reason": "Title Case consistency with sibling cards"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Raporlama, hesaplama ve uyum çalışmalarını izlenebilir veri ve savunulabilir kanıt yapısına bağlıyoruz.",
+    "new": "Raporlama, hesaplama ve uyum çalışmalarını kaynağı belli veriye ve denetimde ayakta kalan kanıta dayandırıyoruz.",
+    "reason": "izlenebilir/savunulabilir filler pair"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Kurumsal önceliklerinizi, regülasyon gündeminizi ve ihtiyaç duyduğunuz teknik çalışma kapsamını birlikte değerlendirerek sizin için en doğru başlangıç çerçevesini oluşturalım. İster sürdürülebilirlik raporlaması, karbon ve uyum süreçleri, ister ürün verisi, yazılım ve dijital çözüm gereksinimleri veya sektöre özel başlıklar olsun; ihtiyacınızı netleştirip en uygun çalışma yapısını birlikte belirleyebiliriz.",
+    "new": "Kurumsal önceliklerinizi, regülasyon gündeminizi ve ihtiyaç duyduğunuz teknik çalışma kapsamını değerlendirerek size uygun başlangıç noktasını birlikte belirleyelim. Konu sürdürülebilirlik raporlaması, karbon ayak izi ve uyum süreçleri, ürün verisi, yazılım ihtiyaçları ya da sektörünüze özgü bir başlık olabilir; ilk görüşmede ihtiyacı netleştirir, size uygun çalışma yapısını öneririz.",
+    "reason": "Overlong 'ister… ister' chain; karbon ayak izi"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Talebinizi aldıktan sonra hızlı, net ve uygulanabilir bir ilk değerlendirme süreci izleriz.",
+    "new": "Talebinizi aldıktan sonra kısa ve net bir ilk değerlendirme yaparız.",
+    "reason": "Adjective stack; soft-sales"
+  },
+  {
+    "file": "src/messages/tr.json",
+    "old": "Size uygun görüşme veya değerlendirme çerçevesiyle geri dönüş sağlarız.",
+    "new": "Size uygun görüşme biçimini ve sonraki adımı önererek dönüş yaparız.",
+    "reason": "Calque 'geri dönüş sağlarız'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Gerçek ithalatçı, ihracatçı ve üretici ihtiyaçlarına göre şekillenen sekiz modül. Her platform veri modelini, tedarikçi takibini, kanıtı ve onay izini kurumsal bir çalışma alanında toplar",
+    "new": "İthalatçıların, ihracatçıların ve üreticilerin günlük uyum işine göre tasarlanmış platformlar. Her biri veri modelini, tedarikçi takibini, kanıtı ve onay geçmişini kurumunuza ait tek bir çalışma alanında toplar",
+    "reason": "'sekiz modül' no longer accurate; removed count without inventing"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalatçı ekiplerine GTİP/CN kodları ve ithalat hatları genelinde gömülü emisyon hesapları, tedarikçi beyan takibi, sertifika maruziyeti ve CBAM hazırlığı için merkezi bir konsol sunar",
+    "new": "İthalatçı ekipleri için tek konsol: GTİP/CN kodları ve ithalat kalemleri bazında gömülü emisyon hesapları, tedarikçi beyan takibi, sertifika yükümlülüğü öngörüsü ve CBAM beyan hazırlığı",
+    "reason": "Calques 'ithalat hatları', 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat portföy maruziyeti, tedarikçi durumu ve hesaplama izlemesi içeren CBAM Compliance Console paneli",
+    "new": "İthalat portföyünü, tedarikçi beyan durumunu ve hesaplama takibini gösteren CBAM Compliance Console paneli",
+    "reason": "Calque 'portföy maruziyeti'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat portföyü ve GTİP/CN kodu maruziyet görünürlüğü",
+    "new": "İthalat portföyünün GTİP/CN kodu bazında görünümü",
+    "reason": "Calque 'maruziyet görünürlüğü'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Hat ve parti düzeyinde gömülü emisyon hesapları",
+    "new": "Kalem ve parti bazında gömülü emisyon hesapları",
+    "reason": "Calque 'hat' (import line)"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Doğrulama kontrolleriyle tedarikçi beyan toplama",
+    "new": "Doğrulama kontrollü tedarikçi beyanı toplama",
+    "reason": "Natural compound"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sertifika maliyeti ve yükümlülük maruziyet sinyalleri",
+    "new": "Sertifika maliyeti ve yükümlülük öngörüsü",
+    "reason": "Calque 'maruziyet sinyalleri'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat maruziyeti, tedarikçi veri durumu ve CBAM akış izlemesini gösteren Arvenza CBAM Compliance Console",
+    "new": "İthalat portföyünü, tedarikçi veri durumunu ve CBAM iş akışı takibini gösteren Arvenza CBAM Compliance Console ekranı",
+    "reason": "Calque 'ithalat maruziyeti'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arvenza CBAM Compliance Console; GTİP/CN kodları, tedarikçi beyanları, gömülü emisyon sonuçları ve sertifika maruziyetini ithalatçı odaklı tek bir çalışma alanında toplar. Finans, ticaret ve uyum ekipleri tutarlı hesaplama mantığı, görünür veri boşlukları ve beyan dönemlerinden önce yönetim düzeyinde hazırlık sinyalleri kazanır—düzenleyici yorumun yerini almadan",
+    "new": "Arvenza CBAM Compliance Console; GTİP/CN kodlarını, tedarikçi beyanlarını, gömülü emisyon sonuçlarını ve sertifika yükümlülüğünü ithalatçının ihtiyacına göre tek bir çalışma alanında toplar. Finans, dış ticaret ve uyum ekipleri aynı hesaplama mantığıyla çalışır, eksik veriyi zamanında görür ve beyan dönemi gelmeden yönetime net bir hazırlık tablosu sunar. Platform, düzenleyici yorumun yerini almaz",
+    "reason": "English word order, 'sinyaller kazanır' calque, dangling clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat portföyleri yüzlerce GTİP/CN kodu ve tedarikçiyi kapsar; CBAM hazırlığı hâlâ dağınık tablolar ve gelen kutusu takibiyle yürür",
+    "new": "İthalat portföyü yüzlerce GTİP/CN kodunu ve tedarikçiyi kapsarken CBAM hazırlığı hâlâ dağınık tablolar ve e-posta yazışmalarıyla yürütülür",
+    "reason": "Calque 'gelen kutusu takibi'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Her ticaret hattı farklı kontroller uyguladığında gömülü emisyon hesapları ve tedarikçi kanıtı tutarlılığını kaybeder",
+    "new": "Her ithalat kalemi farklı yöntemle kontrol edildiğinde gömülü emisyon hesapları ve tedarikçi kanıtı birbiriyle tutarsız hale gelir",
+    "reason": "Calque 'ticaret hattı'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sertifika maruziyeti ve maliyet sinyalleri, raporlama son tarihleri inceleme penceresini daraltana kadar karar vericilerden gizli kalır",
+    "new": "Sertifika yükümlülüğü ve maliyet etkisi çoğu zaman raporlama tarihi yaklaşıp inceleme için zaman kalmadığında karar vericilerin önüne gelir",
+    "reason": "Calques 'maruziyet', 'inceleme penceresi'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Parti ve hat düzeyinde hesaplamalar",
+    "new": "Parti ve kalem bazında hesaplama",
+    "reason": "Calque 'hat'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Tutarlı metodoloji kontrolleriyle hatlar ve partiler genelinde gömülü emisyon hesapları yürütür",
+    "new": "Gömülü emisyonu tüm ithalat kalemleri ve partiler için aynı metodoloji kontrolleriyle hesaplar",
+    "reason": "Calque 'genelinde … yürütür'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Referans destekli doğrulama kontrolleri",
+    "new": "Referans veriyle doğrulama",
+    "reason": "Calque 'referans destekli'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Hesaplamalar raporlama kullanımına kabul edilmeden önce doğrulama mantığı ve referans kontrolleri uygular",
+    "new": "Hesaplamalar raporlamaya alınmadan önce doğrulama kurallarından ve referans veri kontrollerinden geçer",
+    "reason": "Subject mismatch; calque 'raporlama kullanımına kabul'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sertifika maruziyet görünürlüğü",
+    "new": "Sertifika yükümlülüğü görünümü",
+    "reason": "Calque 'maruziyet görünürlüğü'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Finans ve yönetim incelemesi için sertifika hacmi, maliyet maruziyeti ve yükümlülük sinyallerini görünür kılar",
+    "new": "Sertifika adedini, maliyet etkisini ve yükümlülük öngörüsünü finans ve yönetim incelemesi için tek ekranda gösterir",
+    "reason": "Calques 'maliyet maruziyeti', 'sinyaller'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Veri boşluğu ve durum izleme",
+    "new": "Eksik veri ve durum takibi",
+    "reason": "Natural TR term"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sonuçlar raporlama hazırlığına geçmeden önce inceleme kapıları, notlar ve onay adımlarını destekler",
+    "new": "Sonuçlar raporlamaya geçmeden önce inceleme adımlarını, notları ve onayları tek akışta yönetir",
+    "reason": "Calque 'inceleme kapıları' (review gates)"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "CBAM hazırlık ilerlemesi, öncelikler ve risk yoğunlaşması için üst düzey görünürlük sağlar",
+    "new": "CBAM hazırlığının ilerleyişini, öncelikleri ve riskin yoğunlaştığı alanları yönetime özet olarak sunar",
+    "reason": "Calque 'üst düzey görünürlük sağlar'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat kapsamını konsolide edin",
+    "new": "İthalat kapsamını tek yerde toplayın",
+    "reason": "Anglicism 'konsolide edin'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "GTİP/CN kodları, tedarikçiler ve ithalat hatlarını net sahiplikle tek CBAM kontrol yüzeyine eşleyin",
+    "new": "GTİP/CN kodlarını, tedarikçileri ve ithalat kalemlerini sorumlularıyla birlikte tek bir CBAM çalışma alanında eşleyin",
+    "reason": "Calque 'kontrol yüzeyi', 'net sahiplik'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Hesaplayın ve maruziyeti izleyin",
+    "new": "Hesaplayın ve yükümlülüğü izleyin",
+    "reason": "Calque 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Parti hesaplamalarını yürütün ve veri kalitesi sinyalleriyle birlikte sertifika maruziyetini izleyin",
+    "new": "Parti bazında hesaplamaları çalıştırın; sertifika yükümlülüğünü veri kalitesi göstergeleriyle birlikte izleyin",
+    "reason": "Calques 'sinyal', 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İthalat ve ticaret operasyon ekipleri",
+    "new": "İthalat ve dış ticaret ekipleri",
+    "reason": "Calque 'ticaret operasyon'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "CBAM maliyet maruziyetini değerlendiren finans ekipleri",
+    "new": "CBAM maliyet etkisini değerlendiren finans ekipleri",
+    "reason": "Calque 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Portföy düzeyinde hazırlık görünürlüğü gerektiren yönetim ekipleri",
+    "new": "Portföyün genel hazırlık durumunu görmek isteyen yöneticiler",
+    "reason": "Calque 'görünürlük gerektiren'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Tedarikçi takip ve eksik veri günlükleri",
+    "new": "Tedarikçi takip ve eksik veri kayıtları",
+    "reason": "Calque 'günlük' (log)"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sertifika maruziyet özetleri",
+    "new": "Sertifika yükümlülüğü özetleri",
+    "reason": "Calque 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Gelen kutusu odaklı tedarikçi takibini yapılandırılmış veri talepleri, eksik alan izleme, kanıt bağlantısı ve onay akışlarıyla değiştirir—Scope 3, alıcı anketleri ve tedarik zinciri uyum programları için",
+    "new": "E-postayla yürüyen tedarikçi takibinin yerine yapılandırılmış veri talepleri, eksik alan takibi, kanıt bağlantısı ve onay akışı getirir; Scope 3, alıcı anketleri ve tedarik zinciri uyum programları için tasarlanmıştır",
+    "reason": "Calque 'gelen kutusu odaklı'; dangling dash clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sahip atamalı eksik alan takibi ve son tarihler",
+    "new": "Sorumlu ve son tarih atanmış eksik alan takibi",
+    "reason": "Calque 'sahip atamalı'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Revizyon, onay ve denetim izi disiplini",
+    "new": "Revizyon, onay ve denetim izi kaydı",
+    "reason": "Abstract 'disiplini'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arvenza Tedarikçi Veri Toplama ve Kanıt Akışı; kuruluşların tedarikçi verisini talep etme, doğrulama ve onaylama biçimini merkezileştirir. Sürdürülebilirlik, satın alma ve uyum ekipleri dağınık e-posta trafiğinden görünür boşluklar, bağlantılı kanıt ve onay geçmişi olan yapılandırılmış taleplere geçer—Scope 3, alıcı denetimleri ve düzenleyici veri ihtiyaçlarına daha güçlü yanıt verir",
+    "new": "Arvenza Tedarikçi Veri Toplama ve Kanıt Akışı, tedarikçi verisinin talep edilmesini, doğrulanmasını ve onaylanmasını tek bir yerde toplar. Sürdürülebilirlik, satın alma ve uyum ekipleri dağınık e-posta trafiğini bırakıp eksiklerin görünür olduğu, kanıtın ilgili alana bağlandığı ve onay geçmişinin saklandığı yapılandırılmış taleplerle çalışır. Böylece Scope 3, alıcı denetimleri ve düzenleyici veri talepleri daha tutarlı yanıtlanır",
+    "reason": "English syntax, 'merkezileştirir', dangling clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Tedarikçi veri programları; talepler, yanıtlar ve kanıt e-posta dizilerinde kaldığında durum görünürlüğü ve sahiplik olmadan durur",
+    "new": "Talepler, yanıtlar ve kanıtlar e-posta yazışmalarında kaldığında kimin neyi beklediği görünmez ve tedarikçi veri programı tıkanır",
+    "reason": "Calques 'durum görünürlüğü', 'sahiplik'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Eksik alanlar ve revizyon döngüleri ölçekte izlenemediğinde alıcı yanıtları ve uyum son tarihleri gecikir",
+    "new": "Çok sayıda tedarikçide eksik alanlar ve revizyon turları takip edilemediğinde alıcıya yanıt da uyum takvimi de gecikir",
+    "reason": "Calque 'ölçekte'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Belgeler belirli veri alanlarına, tedarikçilere ve onay adımlarına bağlanamadığında kanıt disiplini bozulur",
+    "new": "Belgeler ilgili veri alanına, tedarikçiye ve onay adımına bağlanmadığında hangi kanıtın neyi desteklediği belirsizleşir",
+    "reason": "Abstract 'kanıt disiplini bozulur'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Program veya alıcı gereksinimlerine uyarlanmış standart alan setleri ve talep mantığı dağıtır",
+    "new": "Programa veya alıcıya göre uyarlanmış standart alan setleriyle talepleri tutarlı biçimde gönderir",
+    "reason": "Calque 'talep mantığı dağıtır'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Eksik alanları sahip, öncelik ve takip durumuyla tek panelde görünür kılar",
+    "new": "Eksik alanları sorumlusu, önceliği ve takip durumuyla tek panelde gösterir",
+    "reason": "Calque 'sahip'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İnceleme kapıları, revizyon döngüleri ve imza adımlarını net denetim iziyle yönetir",
+    "new": "İnceleme, revizyon ve imza adımlarını eksiksiz denetim iziyle yönetir",
+    "reason": "Calque 'inceleme kapıları'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Tedarikçi iletişim görünürlüğü",
+    "new": "Tedarikçi iletişim geçmişi",
+    "reason": "Calque 'görünürlüğü'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Her program için tedarikçi kapsamı, gerekli alanlar, kanıt kuralları ve sahipliği belirleyin",
+    "new": "Her program için tedarikçi kapsamını, zorunlu alanları, kanıt kurallarını ve sorumluları belirleyin",
+    "reason": "Case agreement; 'sahiplik' calque"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Çok tedarikçili veri toplamayı koordine eden operasyon ekipleri",
+    "new": "Çok sayıda tedarikçiden veri toplanmasını koordine eden operasyon ekipleri",
+    "reason": "Awkward compound"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Alan düzeyinde geçmişli yapılandırılmış tedarikçi veri kayıtları",
+    "new": "Alan bazında değişiklik geçmişi tutulan tedarikçi veri kayıtları",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "CSRD/ESRS odaklı kanıt deposu, açıklama alanı sahipliği, boşluk takibi ve raporlama hazırlığı için çalışma alanı oluşturur—kurumsal sürdürülebilirlik raporlaması denetlenebilir kayıtlar üzerinde yürür",
+    "new": "CSRD/ESRS raporlaması için kanıt deposunu, açıklama alanı sorumlularını, eksik takibini ve hazırlık durumunu tek çalışma alanında toplar; kurumsal sürdürülebilirlik raporu denetlenebilir kayıtlara dayanır",
+    "reason": "Calque 'sahiplik'; dangling dash clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Kanıt deposu, açıklama alanı sahipliği ve hazırlık görünürlüğü içeren ESG raporlama çalışma alanı",
+    "new": "Kanıt deposunu, açıklama alanı sorumlularını ve hazırlık durumunu gösteren ESG raporlama çalışma alanı",
+    "reason": "Calques 'sahiplik', 'görünürlük'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Raporlama ekipleri için sahiplik, görev ve onay akışı",
+    "new": "Raporlama ekipleri için sorumluluk, görev ve onay akışı",
+    "reason": "Calque 'sahiplik'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Açıklama alanı bazında boşluk takibi ve hazırlık görünürlüğü",
+    "new": "Açıklama alanı bazında eksik takibi ve hazırlık durumu",
+    "reason": "Calque 'görünürlük'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Çifte önemlilik ve veri toplama kayıt yapısı",
+    "new": "Çift önemlilik ve veri toplama kayıtları",
+    "reason": "Align with site term 'çift önemlilik'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Revizyon geçmişi ve denetim dostu dokümantasyon izi",
+    "new": "Revizyon geçmişi ve denetime hazır dokümantasyon",
+    "reason": "Calque 'denetim dostu'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arvenza ESG Kanıt ve Raporlama Çalışma Alanı; CSRD/ESRS odaklı raporlamanın gerektirdiği kanıt, sahiplik ve hazırlık disiplinini yapılandırır. ESG, finans ve uyum ekipleri belgeleri, açıklama alanlarını ve onay adımlarını tek çalışma alanında toplar—önemlilik yargısının veya güvence çalışmasının yerini almadan raporlama hazırlığını güçlendirir",
+    "new": "Arvenza ESG Kanıt ve Raporlama Çalışma Alanı, CSRD/ESRS raporlamasının gerektirdiği kanıt düzenini, sorumluluk dağılımını ve hazırlık takibini yapılandırır. ESG, finans ve uyum ekipleri belgeleri, açıklama alanlarını ve onay adımlarını aynı yerde yönetir. Platform raporlama hazırlığını düzene sokar; önemlilik değerlendirmesinin veya güvence denetiminin yerini almaz",
+    "reason": "English syntax; 'yargısı' calque; dangling clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "ESG kanıtı ve açıklama verisi paylaşımlı sürücüler, e-posta ve departman araçları arasında dağılır—raporlama alanlarına zayıf bağlantı kurulur",
+    "new": "ESG kanıtı ve açıklama verisi ortak klasörler, e-posta ve birim araçları arasında dağılır; hangi belgenin hangi açıklamayı desteklediği belirsiz kalır",
+    "reason": "Calques 'paylaşımlı sürücü', 'zayıf bağlantı kurulur'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sahiplik, boşluklar ve onay durumu açıklama alanları genelinde görünmez; CSRD/ESRS hazırlık döngüleri yavaşlar",
+    "new": "Açıklama alanlarının sorumlusu, eksikleri ve onay durumu görünmediğinde CSRD/ESRS hazırlığı uzar",
+    "reason": "Calques 'genelinde', 'hazırlık döngüleri'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Denetçi veya iç inceleme ekipleri savunulabilir kayıt istediğinde revizyon geçmişi ve kaynak dokümantasyonu eksik kalır",
+    "new": "Denetçi ya da iç inceleme ekibi kaynağı belli kayıt istediğinde revizyon geçmişi ve dayanak belgeler eksik çıkar",
+    "reason": "Drop 'savunulabilir'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "ESRS/CSRD odaklı veri alanlarını tanımlar, sahipleri ve güncelleme ritmini düzenler",
+    "new": "ESRS/CSRD veri alanlarını tanımlar; her alanın sorumlusunu ve güncelleme sıklığını belirler",
+    "reason": "Calques 'sahipler', 'ritim'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Çifte önemlilik kayıt desteği",
+    "new": "Çift önemlilik kayıtları",
+    "reason": "Site term consistency"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Ekipler arası iş birliği görünümleri",
+    "new": "Birimler arası ortak çalışma",
+    "reason": "Calque 'görünümleri'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Sürdürülebilirlik, finans, hukuk ve operasyon ekiplerini ortak raporlama kayıtlarında hizalar",
+    "new": "Sürdürülebilirlik, finans, hukuk ve operasyon ekiplerini aynı raporlama kayıtları üzerinde buluşturur",
+    "reason": "Calque 'hizalar'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "İlerlemeyi, öncelikleri ve açık bulguları liderlik incelemesi için birleştirir",
+    "new": "İlerlemeyi, öncelikleri ve açık bulguları üst yönetimin incelemesi için tek görünümde toplar",
+    "reason": "Calque 'liderlik incelemesi'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Raporlama gereksinimlerini, alan sahipliğini ve kanıt beklentilerini çalışma alanına eşleyin",
+    "new": "Raporlama gerekliliklerini, alan sorumlularını ve kanıt beklentilerini çalışma alanında tanımlayın",
+    "reason": "Calque 'sahiplik … eşleyin'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Belgeleri, metrikleri ve kaynak kayıtlarını bağlantılı sahiplik ve durumla toplayın",
+    "new": "Belgeleri, metrikleri ve kaynak kayıtlarını sorumlusu ve durumu belli olacak şekilde toplayın",
+    "reason": "Calque 'bağlantılı sahiplik'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Açıklama adımları için yapılandırılmış kayıtlar, hazırlık özetleri ve kanıt paketleri dışa aktarın",
+    "new": "Yapılandırılmış kayıtları, hazırlık özetlerini ve kanıt paketlerini açıklama sürecinde kullanmak üzere dışa aktarın",
+    "reason": "Case agreement; word order"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Çifte önemlilik ve raporlama hazırlığına destek veren danışmanlar",
+    "new": "Çift önemlilik değerlendirmesine ve raporlama hazırlığına destek veren danışmanlar",
+    "reason": "Site term; complete phrase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Raporlama hazırlık dışa aktarma paketleri",
+    "new": "Raporlama hazırlığı için dışa aktarılabilir paketler",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arazi parselleri, tarımsal faaliyetler, hesaplama girdileri ve doğrulama kanıtını savunulabilir saha kayıtları gerektiren iklim, arazi kullanımı ve tedarik zinciri programları için izlenebilir bir çalışma alanında birleştirir",
+    "new": "Arazi parsellerini, tarımsal faaliyetleri, hesaplama girdilerini ve doğrulama kanıtını tek çalışma alanında birleştirir; sağlam saha kaydı gerektiren iklim, arazi kullanımı ve tedarik zinciri programları için tasarlanmıştır",
+    "reason": "Overlong embedded clause; filler"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arazi kayıtları, faaliyet takibi ve doğrulama hazırlığı görünümleri içeren Agri-Climate çalışma alanı",
+    "new": "Arazi kayıtlarını, faaliyet takibini ve doğrulama hazırlığını gösteren Agri-Climate Platform çalışma alanı",
+    "reason": "Calque 'görünümleri içeren'; full brand name"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Parsel ve arazi kullanım faaliyet kayıt yapısı",
+    "new": "Parsel ve arazi kullanımı faaliyet kayıtları",
+    "reason": "Noun pile"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Metodolojiyle bağlantılı kanıtlı hesaplama girdileri",
+    "new": "Metodolojiye ve kanıta bağlı hesaplama girdileri",
+    "reason": "Awkward adjective chain"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Belge ve saha kanıtı görünürlüğü",
+    "new": "Belge ve saha kanıtının tek yerde görünümü",
+    "reason": "Calque 'görünürlüğü'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Doğrulama hazırlığı akışı ve boşluk takibi",
+    "new": "Doğrulama hazırlığı ve eksik takibi",
+    "reason": "Natural TR term"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Agri-Climate Platform; saha verisi, faaliyet kayıtları ve doğrulama kanıtının hizalı kalması gereken arazi bazlı iklim ve sürdürülebilirlik programlarını yapılandırır. Proje ekipleri, tedarikçiler ve danışmanlar tek kayıt disiplininden çalışır—parsel düzeyinde girdilerden portföy hazırlık sinyallerine izlenebilirliği güçlendirir; teknik doğrulama yargısının yerini almadan",
+    "new": "Agri-Climate Platform; saha verisinin, faaliyet kayıtlarının ve doğrulama kanıtının birbiriyle tutarlı kalması gereken arazi bazlı iklim ve sürdürülebilirlik programlarını yapılandırır. Proje ekipleri, tedarikçiler ve danışmanlar aynı kayıt düzeniyle çalışır; parsel düzeyindeki girdiden portföy hazırlığına kadar her adım izlenebilir. Platform, teknik doğrulama yargısının yerini almaz",
+    "reason": "Calques 'hizalı', 'sinyaller'; dangling clause"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Arvenza platformları veri, kanıt ve iş akışlarını yapılandırır—uzman danışmanlığı tamamlar; düzenleyici yorum, güvence veya hukuki yargının yerini almaz",
+    "new": "Arvenza platformları veriyi, kanıtı ve iş akışlarını yapılandırır ve uzman danışmanlıkla birlikte çalışır; düzenleyici yorumun, güvence denetiminin veya hukuki değerlendirmenin yerini almaz",
+    "reason": "Avoid 'tamamlar' (tamamlayıcı); case agreement"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Kuruluşunuz için doğru platform kapsamını birlikte netleştirelim",
+    "new": "Kuruluşunuza Uygun Platform Kapsamını Birlikte Belirleyelim",
+    "reason": "Title Case consistency with other CTA titles"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Düzenleyici maruziyetinizi, veri yapınızı ve operasyonel önceliklerinizi paylaşın—modül, erişim modeli ve devreye alma yolunu ekibinizle hizalayalım",
+    "new": "Sizi etkileyen düzenlemeleri, veri yapınızı ve operasyonel önceliklerinizi paylaşın; doğru modülü, erişim modelini ve devreye alma planını ekibinizle birlikte belirleyelim",
+    "reason": "Calques 'maruziyet', 'yolunu hizalayalım'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "Uyum programınızın ihtiyaç duyduğu dijital kurulumu tanımlayalım",
+    "new": "Uyum Programınıza Uygun Dijital Altyapıyı Birlikte Tanımlayalım",
+    "reason": "Calque 'dijital kurulum'; Title Case"
+  },
+  {
+    "file": "src/messages/patches/tr.softwarePortfolio.ts",
+    "old": "CBAM, EUDR, ambalaj kuralları, ürün pasaportu gereklilikleri veya ESG raporlamasına hazırlanıyor olun—veri yapınızı ve önceliklerinizi değerlendirerek doğru Arvenza çalışma alanını önerelim",
+    "new": "CBAM, EUDR, PPWR ambalaj kuralları, dijital ürün pasaportu ya da ESG raporlaması: hangisine hazırlanıyor olursanız olun, veri yapınızı ve önceliklerinizi değerlendirip size uygun Arvenza platformunu önerelim",
+    "reason": "Broken 'hazırlanıyor olun' calque"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Tüm yazılımları keşfedin",
+    "new": "Tüm Yazılımları İnceleyin",
+    "reason": "Professional CTA; site CTA pattern"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Ürünleri keşfedin",
+    "new": "Ürünleri İnceleyin",
+    "reason": "Professional CTA; site CTA pattern"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Her Düzenleme İçin Uzman Bir Platform",
+    "new": "Her Düzenlemeye Özel Bir Platform",
+    "reason": "Tighter, native heading"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "{ value: \"2FA\", label: \"Çok Kiracılı Yalıtım\" }",
+    "new": "{ value: \"2FA\", label: \"İki Faktörlü Doğrulama\" }",
+    "reason": "Label did not match 2FA value"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Programınızı Tamamlayan Çalışma Alanları",
+    "new": "Uyum Programınızı Güçlendiren Modüller",
+    "reason": "Avoid 'tamamlayan' (tamamlayıcı family)"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "İthalat portföyü, CN kodları ve sertifika maruziyeti için ithalatçı odaklı CBAM kontrol yüzeyi",
+    "new": "İthalatçılar için CBAM konsolu: ithalat portföyü, CN kodları ve sertifika yükümlülüğü tek ekranda",
+    "reason": "Calques 'kontrol yüzeyi', 'maruziyet'"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Hata Durumunda Durdurma",
+    "new": "Eksik Veride Kontrollü Durdurma",
+    "reason": "Literal 'fail-stop'; matches description"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Rol Bazlı Erişim Ve Yalıtım",
+    "new": "Rol Bazlı Erişim ve Veri Yalıtımı",
+    "reason": "TR title case: 've' lowercase; clearer noun"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Excel Ve CSV İçe Aktarma",
+    "new": "Excel ve CSV İçe Aktarma",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Word Ve PDF Belgeler",
+    "new": "Word ve PDF Belgeler",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Danışmanlık Ve Yazılım, Tek Ekip",
+    "new": "Danışmanlık ve Yazılım Tek Ekipte",
+    "reason": "TR title case; native phrasing"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "ANKA'nın düzenleyici uzmanlığı ile Arvenza yazılımları birlikte çalışır: metodoloji, veri disiplini ve iş akışı tasarımı kapsam belirlemeden raporlamaya kadar aynı ekipte kalır",
+    "new": "ANKA'nın regülasyon uzmanlığı ve Arvenza yazılımları aynı ekipten çıkar: metodoloji, veri disiplini ve iş akışı tasarımı, kapsam belirlemeden raporlamaya kadar tek elden yürür",
+    "reason": "'aynı ekipte kalır' literal; stronger native voice"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Alıcı Ve Tedarikçi Portalları",
+    "new": "Alıcı ve Tedarikçi Portalları",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Doğrudan, Dolaylı Ve Toplam SEE",
+    "new": "Doğrudan, Dolaylı ve Toplam SEE",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Ücretsiz Tahsis Ve Karbon Fiyatı",
+    "new": "Ücretsiz Tahsis ve Karbon Fiyatı",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "İnceleyin Ve Onaylayın",
+    "new": "İnceleyin ve Onaylayın",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Arvenza PPWR Ve Ambalaj Uyum Platformu",
+    "new": "Arvenza PPWR ve Ambalaj Uyum Platformu",
+    "reason": "TR title case; matches screenshotAlt"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
+    "new": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Dört Göz Onayı Ve Yaşam Döngüsü",
+    "new": "Dört Göz Onayı ve Yaşam Döngüsü",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareShowcase.ts",
+    "old": "Açık API Ve Güvenlik",
+    "new": "Açık API ve Güvenlik",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Mevzuat Ve Standartlar İçin Tasarlanmış Uzman Platformlar",
+    "new": "Mevzuata ve Standartlara Göre Tasarlanmış Uzman Platformlar",
+    "reason": "TR title case 've'; smoother phrasing"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "İthalat portföyünüzün gömülü emisyonu, tek sevkiyattan binlerce satırlık listeye kadar saniyeler içinde hesaplanır",
+    "new": "İthalat portföyünüzün gömülü emisyonu, tek sevkiyattan binlerce satırlık listeye kadar AB varsayılan değerleriyle hızla hesaplanır",
+    "reason": "Unverified 'saniyeler içinde' softened"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "{ value: \"LMU\", label: \"LMU Bazında İzlenebilirlik\" }",
+    "new": "{ value: \"LMU\", label: \"Arazi Birimi Bazında İzlenebilirlik\" }",
+    "reason": "Value repeated in label"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "{ value: \"0\", label: \"Çifte Sayılan Kredi\" }",
+    "new": "{ value: \"Tek Tahsis\", label: \"Çifte Sayım Kontrolü\" }",
+    "reason": "'0' reads as an unverified performance claim"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Üniversiteler için karbon ve su ayak izi, SDG kanıtı",
+    "new": "Üniversiteler için karbon ayak izi, su ayak izi, SDG kanıtı",
+    "reason": "Full nouns: karbon ayak izi / su ayak izi"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Karbon ve Su Ayak İzi Hesabı",
+    "new": "Karbon Ayak İzi ve Su Ayak İzi Hesabı",
+    "reason": "Full nouns: karbon ayak izi / su ayak izi"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Yöntem A Ve Yöntem B",
+    "new": "Yöntem A ve Yöntem B",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Parsel Ve LMU İzlenebilirliği",
+    "new": "Parsel ve LMU İzlenebilirliği",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.softwareExpansion.ts",
+    "old": "Spesifik Tüketim Ve Anomaliler",
+    "new": "Spesifik Tüketim ve Anomaliler",
+    "reason": "TR title case: 've' lowercase"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Regülasyon yoğunluğunu, ekiplerinizin sürdürebileceği net bir çalışma ritmine dönüştürürüz",
+    "new": "Regülasyon Yükünü Ekiplerinizin Sürdürebileceği Bir Çalışma Düzenine Dönüştürüyoruz",
+    "reason": "Calque 'çalışma ritmi'; Title Case consistency"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Karbon yönetimi, ESG, ürün, tedarik zinciri ve pazar odaklı programlarda öncelikleri, veri sahipliğini, kanıt disiplinini ve uygulanabilir iş akışlarını birbirine bağlarız; böylece beklentiler değiştikçe sürdürülebilirlik çalışması izlenebilir, savunulabilir ve yönetilebilir kalır.",
+    "new": "Karbon ayak izi yönetimi, ESG raporlaması, ürün sürdürülebilirliği, tedarik zinciri ve pazar hazırlığı çalışmalarında öncelikleri, veri sahipliğini, kanıt düzenini ve iş akışlarını birbirine bağlarız. Böylece regülasyon beklentileri değiştiğinde de çalışmanız kaynağı belli, denetimde açıklanabilir ve ekiplerinizin kontrolünde kalır.",
+    "reason": "Triple filler stack; karbon ayak izi"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Yönetilebilir iş akışı",
+    "new": "Uygulanabilir iş akışı",
+    "reason": "Drop 'yönetilebilir' filler"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Bu Çalışmayı Destekleyen Dijital Yapı",
+    "new": "Bu Çalışmayı Destekleyen Arvenza Yazılımları",
+    "reason": "Vague 'dijital yapı'; names the actual products"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Burada yer alan dijital çözümler, danışmanlık çalışmasının yerine geçmez; veri toplama, kanıt düzeni, eksik alan takibi ve hazırlık görünürlüğünü daha kontrollü hale getirir. Böylece teknik değerlendirme süreci kurum içinde daha izlenebilir, savunulabilir ve yönetilebilir bir çalışma düzenine taşınır.",
+    "new": "Buradaki yazılımlar danışmanlık çalışmasının yerine geçmez; veri toplamayı, kanıt düzenini, eksik alan takibini ve hazırlık durumunu kontrol altında tutmanızı sağlar. Teknik değerlendirme böylece kurum içinde kaynağı belli ve tekrarlanabilir bir düzende ilerler.",
+    "reason": "Triple filler stack; passive 'taşınır'"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "CBAM (SKDM) Hesaplama ve Uyum Operasyonunu Birlikte Yönetin",
+    "new": "CBAM (SKDM) Hesaplamasını ve Uyum Sürecini Birlikte Yönetin",
+    "reason": "Calque 'uyum operasyonu'"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "CBAM çalışmalarında yalnızca hesaplama yapmak yeterli değildir; ürün, tesis, tedarikçi verisi, kanıt dosyası ve beyan hazırlığı aynı çalışma düzeninde yönetilmelidir. Calculation Engine hesaplama tarafını, Compliance Console ise tedarikçi veri akışı ve uyum operasyonunu destekler.",
+    "new": "CBAM'de hesaplama tek başına yeterli değildir; ürün, tesis, tedarikçi verisi, kanıt dosyası ve beyan hazırlığının aynı düzende yönetilmesi gerekir. CBAM Calculation Engine hesaplamayı, CBAM Compliance Console ise tedarikçi veri akışını ve uyum sürecini üstlenir.",
+    "reason": "Full brand names; calque 'uyum operasyonu'"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "Arvenza DPP Dijital Ürün Pasaportu Platformu",
+    "new": "Arvenza Dijital Ürün Pasaportu Platformu",
+    "reason": "Redundant 'DPP'; matches portfolio title"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "EUDR kapsamındaki ürün ve tedarik zinciri verilerini; menşe, geolokasyon, risk değerlendirmesi ve beyan hazırlığı için daha izlenebilir bir kayıt düzeninde yönetmeye yardımcı olur.",
+    "new": "EUDR kapsamındaki ürün ve tedarik zinciri verisini menşe, geolokasyon, risk değerlendirmesi ve beyan hazırlığı için tek bir kayıt düzeninde toplar.",
+    "reason": "Weak 'yönetmeye yardımcı olur'; filler"
+  },
+  {
+    "file": "src/messages/patches/tr.servicesDigitalSolution.ts",
+    "old": "CSRD/ESRS ve kurumsal raporlama süreçlerinde kanıt deposu, sorumluluk takibi ve hazırlık görünürlüğünü daha izlenebilir bir çalışma düzeninde destekler.",
+    "new": "CSRD/ESRS ve kurumsal raporlamada kanıt deposunu, sorumluluk takibini ve hazırlık durumunu tek çalışma alanında yönetir.",
+    "reason": "Calque 'görünürlük'; filler"
+  }
+]

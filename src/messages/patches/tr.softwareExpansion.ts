@@ -3,7 +3,7 @@ import type { JsonObject } from "@/lib/merge-messages";
 export const trSoftwareExpansionPatch: JsonObject = {
   home: {
     software: {
-      title: "Mevzuat Ve Standartlar İçin Tasarlanmış Uzman Platformlar",
+      title: "Mevzuata ve Standartlara Göre Tasarlanmış Uzman Platformlar",
       description:
         "CBAM gömülü emisyonlarından PPWR ambalaj uyumuna, EUDR özen yükümlülüğünden dijital ürün pasaportuna, tarımsal iklim programlarından kampüs sürdürülebilirliğine ve su verimliliğine—Arvenza, her mevzuatın ve standardın talep ettiği veriyi, kanıtı ve onay izini tek bir çalışma alanında toplar",
     },
@@ -23,7 +23,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
       products: {
         "cbam-atlas": {
           regulation: "CBAM · Varsayılan Değerler",
-          tagline: "İthalat portföyünüzün gömülü emisyonu, tek sevkiyattan binlerce satırlık listeye kadar saniyeler içinde hesaplanır",
+          tagline: "İthalat portföyünüzün gömülü emisyonu, tek sevkiyattan binlerce satırlık listeye kadar AB varsayılan değerleriyle hızla hesaplanır",
           description:
             "CBAM Atlas, ithalatçının sevkiyat verisini AB varsayılan değerleri ve kıyas değerleriyle eşleştirir. Her değer ülke, CN kodu, üretim rotası ve yıl anahtarıyla aranır; Yöntem A ve Yöntem B ayrı ayrı uygulanır, 2026–2027 ve 2028–2030 dönem bantları otomatik seçilir. Tekli hesaplama anında sonuç üretir; toplu CSV yüklemesi önce önizlenir, doğrulanır ve ardından kayda alınır",
           highlights: [
@@ -54,9 +54,9 @@ export const trSoftwareExpansionPatch: JsonObject = {
             "Kiracı bazında yalıtılmış kanıt ve hesap geçmişi",
           ],
           stats: [
-            { value: "LMU", label: "LMU Bazında İzlenebilirlik" },
+            { value: "LMU", label: "Arazi Birimi Bazında İzlenebilirlik" },
             { value: "tCO₂e", label: "Ayrı Hesaplanan Kalemler" },
-            { value: "0", label: "Çifte Sayılan Kredi" },
+            { value: "Tek Tahsis", label: "Çifte Sayım Kontrolü" },
           ],
         },
         lumen: {
@@ -74,7 +74,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
           ],
           stats: [
             { value: "17", label: "SDG Kanıt Alanı" },
-            { value: "Aylık", label: "Karbon ve Su Ayak İzi Hesabı" },
+            { value: "Aylık", label: "Karbon Ayak İzi ve Su Ayak İzi Hesabı" },
             { value: "Excel + PDF", label: "Dönem Raporu" },
           ],
         },
@@ -255,7 +255,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
           solves: [
             "Tedarikçiden gerçek veri gelmeden önce ithalat portföyünün CBAM maliyetini görmek gerekir, ancak varsayılan değer tabloları dağınık ve dönemlere göre değişkendir",
             "Yüzlerce satırlık sevkiyat listelerinde ülke, CN kodu ve rota eşleşmesi elle yapıldığında hata ve tutarsızlık kaçınılmazdır",
-            "Hangi hesabın hangi değer tablosu, yöntem ve dönemle yapıldığı kaydedilmediğinde sonuçlar sonradan savunulamaz",
+            "Hangi hesabın hangi değer tablosu, yöntem ve dönemle yapıldığı kaydedilmediğinde sonuçlar sonradan açıklanamaz",
           ],
           capabilities: [
             {
@@ -275,7 +275,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
               description: "Her değer ülke · CN kodu · rota · yıl anahtarıyla bulunur; eşleşmeyen satırlar açıkça işaretlenir",
             },
             {
-              title: "Yöntem A Ve Yöntem B",
+              title: "Yöntem A ve Yöntem B",
               description: "İki hesaplama yöntemi ayrı uygulanır; her sonuçta hangi yöntemin kullanıldığı kayıtlıdır",
             },
             {
@@ -321,12 +321,12 @@ export const trSoftwareExpansionPatch: JsonObject = {
             "Arvenza Agri-Climate Platform, tarım-gıda şirketlerinin ve değer zincirlerinin iklim programlarını sahadan portföye kadar tek kayıtta yönetir. Çiftçi ve tedarikçi verisi toplanır, parsel sınırları ve arazi yönetim birimleri (LMU) üzerinden izlenebilirlik kurulur. Arazi sektörü envanter motoru emisyonları ve uzaklaştırmaları ayrı hesaplar; finansman hazırlığı motoru programın eksiklerini gösterir, kredi tahsisi çifte sayım kontrolüyle yapılır",
           solves: [
             "Saha verisi binlerce çiftçiden farklı biçimlerde gelir; hangi değerin hangi parsele ve hangi sezona ait olduğu kaybolur",
-            "Parsel sınırı ve arazi yönetim birimi tanımlanmadığında emisyon ve uzaklaştırma hesapları savunulamaz",
+            "Parsel sınırı ve arazi yönetim birimi tanımlanmadığında emisyon ve uzaklaştırma hesapları denetimde açıklanamaz",
             "Aynı uzaklaştırma birden fazla programa ya da alıcıya tahsis edildiğinde çifte sayım riski doğar",
           ],
           capabilities: [
             { title: "Tedarikçi Verisi Toplama", description: "Çiftçi ve tedarikçilerden yapılandırılmış veri, kanıtıyla birlikte toplanır" },
-            { title: "Parsel Ve LMU İzlenebilirliği", description: "Parsel sınırları, coğrafi bilgiler ve arazi yönetim birimleri tek kayıtta eşleşir" },
+            { title: "Parsel ve LMU İzlenebilirliği", description: "Parsel sınırları, coğrafi bilgiler ve arazi yönetim birimleri tek kayıtta eşleşir" },
             { title: "Arazi Sektörü Envanteri", description: "Emisyonlar ve uzaklaştırmalar ayrı hesaplanır, sezon ve parsel bazında izlenir" },
             { title: "Finansman Hazırlığı", description: "Program kriterlerine göre eksik veri ve kanıt açıkça görünür, hazırlık skoru hesaplanır" },
             { title: "Kredi Tahsisi", description: "Uzaklaştırmalar programlara ve alıcılara izlenebilir biçimde tahsis edilir" },
@@ -355,7 +355,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
         lumen: {
           title: "Arvenza Lumen",
           summary:
-            "Üniversiteler için karbon ve su ayak izi, SDG kanıtı, stratejik plan izleme ve KİDR hazırlığını tek platformda birleştiren sürdürülebilirlik ve kalite platformu",
+            "Üniversiteler için karbon ayak izi, su ayak izi, SDG kanıtı, stratejik plan izleme ve KİDR hazırlığını tek platformda birleştiren sürdürülebilirlik ve kalite platformu",
           screenshotAlt:
             "Kategoriye göre emisyon, SDG kanıtları ve KİDR hazırlığını gösteren Arvenza Lumen kampüs paneli",
           heroText:
@@ -412,7 +412,7 @@ export const trSoftwareExpansionPatch: JsonObject = {
           capabilities: [
             { title: "NACE Bazlı Yükümlülük Önizlemesi", description: "Tesis eklenirken su denetimi, verimlilik planı ve raporlama sıklığı önizlenir" },
             { title: "Sayaç Hiyerarşisi", description: "Ana ve alt sayaçlar tanımlanır; tüketim kaynak bazında (şebeke, yeraltı suyu, geri kazanım, yağmur suyu) izlenir" },
-            { title: "Spesifik Tüketim Ve Anomaliler", description: "m³/ton göstergesi hedefle karşılaştırılır, tüketim sapmaları uyarı olarak görünür" },
+            { title: "Spesifik Tüketim ve Anomaliler", description: "m³/ton göstergesi hedefle karşılaştırılır, tüketim sapmaları uyarı olarak görünür" },
             { title: "5 Adım Sistemi", description: "Ekip görevlendirmeden eğitim ve materyale kadar her adım kanıtla takip edilir" },
             { title: "Belge Hazırlık Skoru", description: "Mavi, Yeşil ve Turkuaz belge seviyeleri için eksik kalemler ve hazırlık oranı tesis bazında hesaplanır" },
             { title: "Ajans Portalı", description: "Danışmanlık firmaları tüm müşterilerinin tesislerini, skorlarını ve son tarihlerini tek ekranda izler" },

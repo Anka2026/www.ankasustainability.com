@@ -126,8 +126,8 @@
   "home": {
     "hero": {
       "eyebrow": "Duurzaamheidsadvies",
-      "title": "Duurzaamheid, compliance en een helderdere digitale werkwijze—samen met uw teams",
-      "description": "ANKA Sustainability Consulting B.V. brengt duurzaamheidsrapportage, koolstofbeheer, productmilieu-prestaties, EU-naleving en ketenwerk in kaart via duidelijk data-eigenaarschap, bewijsvoering en werkprocessen die uw teams kunnen volgen.",
+      "title": "Wij onderbouwen uw duurzaamheids- en compliancewerk met data en bewijs",
+      "description": "ANKA Sustainability Consulting B.V. werkt met organisaties aan duurzaamheidsrapportage, het beheer van de koolstofvoetafdruk, productduurzaamheid, EU-naleving en ketenprocessen. Wij vertalen wettelijke eisen naar een heldere datastructuur, solide bewijs en werkprocessen die uw teams zelf kunnen volhouden.",
       "primaryCta": "Plan een gesprek",
       "secondaryCta": "Bekijk diensten",
       "panel": {
@@ -172,19 +172,19 @@
     },
     "servicesOverview": {
       "title": "Onze kernadviesgebieden",
-      "intro": "Wij bouwen technische en toepasbare werkmodellen voor regelgeving, koolstofbeheer, productduurzaamheid, toeleveringsketens, marktvoorbereiding en duurzaam toerisme.",
+      "intro": "Voor EU-regelgeving, het beheer van de koolstofvoetafdruk, productduurzaamheid, ketencompliance, marktvoorbereiding en duurzaam toerisme richten wij werkwijzen in die technisch kloppen en die uw teams zelf kunnen uitvoeren.",
       "cardCta": "Bekijk details",
       "c1": {
         "title": "ESG en corporate reporting",
-        "body": "Wij versterken datagrenzen en bewijsstructuren voor CSRD, ESRS, GRI, ISSB en dubbele materialiteit."
+        "body": "Wij maken datagrenzen en bewijsstructuren helder voor CSRD-, ESRS-, GRI- en ISSB-rapportage en voor de dubbele materialiteitsanalyse."
       },
       "c2": {
         "title": "Koolstof, klimaat en decarbonisatie",
-        "body": "We ordenen GHG Protocol-inventarissen, ISO 14064-1 footprint, ISO 14067 productcarbon, CBAM-rapportage en reductieprioriteiten—zodat methoden, aannames en bewijs verdedigbaar blijven."
+        "body": "We stellen samen met u GHG Protocol-inventarissen, koolstofvoetafdrukken van organisaties (ISO 14064-1) en producten (ISO 14067), CBAM-rapportages en reductieprioriteiten op, zodat methoden, aannames en bewijs standhouden bij een audit."
       },
       "c3": {
         "title": "Productduurzaamheid, LCA en EPD",
-        "body": "Technische uitwerking voor LCA, EPD, productcarbonfootprint en gereedheid voor het Digital Product Passport."
+        "body": "Technische uitwerking voor LCA, EPD, de koolstofvoetafdruk van producten en de voorbereiding op het Digital Product Passport."
       },
       "c4": {
         "title": "EU-regelgeving en supplychaincompliance",
@@ -192,7 +192,7 @@
       },
       "c5": {
         "title": "Markt- en stakeholdervoorbereiding",
-        "body": "We bereiden aanbestedingsantwoorden, kopiersvragen, investeerdersdialoog en stakeholderreviews voor met strakkere data, bewijs en een consistente uitleg."
+        "body": "We bereiden aanbestedingsantwoorden, vragenlijsten van afnemers, het gesprek met investeerders en stakeholderreviews voor met strakkere data, bewijs en een consistente uitleg."
       },
       "c6": {
         "title": "Certificering, traceerbaarheid en marktvertrouwen",

@@ -126,8 +126,8 @@
   "home": {
     "hero": {
       "eyebrow": "Stratejik Sürdürülebilirlik Danışmanlığı",
-      "title": "Sürdürülebilirlik, Uyum ve Dijital Çalışma Altyapısını Birlikte Kuruyoruz",
-      "description": "ANKA Sustainability Consulting B.V., kurumların sürdürülebilirlik raporlaması, karbon yönetimi, ürün sürdürülebilirliği, AB uyumu ve tedarik zinciri süreçlerini veri, kanıt ve uygulanabilir iş akışlarıyla daha yönetilebilir hale getirmelerine destek olur.",
+      "title": "Sürdürülebilirlik ve Uyum Çalışmalarınızı Veriye ve Kanıta Dayandırıyoruz",
+      "description": "ANKA Sustainability Consulting B.V., sürdürülebilirlik raporlaması, karbon ayak izi yönetimi, ürün sürdürülebilirliği, AB uyumu ve tedarik zinciri süreçlerinde kurumlarla birlikte çalışır; regülasyon gerekliliklerini net bir veri yapısına, sağlam kanıta ve ekiplerin sürdürebileceği iş akışlarına dönüştürür.",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "Hizmetleri İnceleyin",
       "panel": {
@@ -136,7 +136,7 @@
         "description": "Strateji, teknik çalışma kapsamı, veri ve kanıt düzeni ile dijital çözüm desteğini aynı danışmanlık çerçevesinde bir araya getiririz.",
         "items": [
           "Sürdürülebilirlik ve Uyum",
-          "Karbon ve Ürün Verisi",
+          "Karbon Ayak İzi ve Ürün Verisi",
           "Kanıt ve İzlenebilirlik",
           "Dijital Çalışma Altyapısı"
         ]
@@ -153,54 +153,54 @@
     },
     "projectApproaches": {
       "title": "Uygulamadan Gelen Uzmanlık",
-      "subtitle": "Regülasyon, veri ve ürün uyumu alanlarında sahadaki ihtiyaçlardan beslenen anonim çalışma örnekleri.",
+      "subtitle": "Regülasyon, veri ve ürün uyumu alanlarında yürüttüğümüz çalışmalardan anonimleştirilmiş örnekler.",
       "c1": {
         "title": "CBAM (SKDM) Hazırlık ve Tedarikçi Veri Yönetimi",
-        "body": "Metal ve otomotiv tedarik zincirlerinde ürün bazlı emisyon verilerinin toplanması, metodolojik kontrolü ve raporlama akışının daha izlenebilir bir yapıda kurgulanmasına yönelik teknik çalışma.",
+        "body": "Metal ve otomotiv tedarik zincirlerinde ürün bazlı emisyon verisini toplayan, metodolojik kontrolden geçiren ve raporlama akışını her değerin kaynağına kadar izlenebildiği bir yapıya kavuşturan teknik çalışma.",
         "linkAria": "CBAM (SKDM) Hazırlık ve Tedarikçi Veri Yönetimi hizmetini inceleyin"
       },
       "c2": {
         "title": "LCA & EPD Teknik Proje Kurgusu",
-        "body": "Ürün grubu, sistem sınırı, veri ihtiyacı ve doğrulama beklentilerine göre LCA ve EPD hazırlık sürecinin planlanmasına yönelik metodolojik çerçeve oluşturulması.",
+        "body": "LCA ve EPD hazırlığını ürün grubu, sistem sınırı, veri ihtiyacı ve doğrulama beklentilerine göre planlayan metodolojik çerçeve.",
         "linkAria": "LCA ve EPD Teknik Proje Kurgusu hizmetini inceleyin"
       },
       "c3": {
         "title": "AB Regülasyon Uyum Yol Haritası",
-        "body": "CBAM, PPWR, CSRD/ESRS ve Dijital Ürün Pasaportu başlıklarında şirketin mevcut durumunun değerlendirilmesi ve öncelikli uyum adımlarının belirlenmesine yönelik yol haritası çalışması.",
+        "body": "CBAM, PPWR, CSRD/ESRS ve Dijital Ürün Pasaportu başlıklarında şirketin bugünkü durumunu değerlendiren ve öncelikli uyum adımlarını sıralayan yol haritası çalışması.",
         "linkAria": "AB Regülasyon Uyum Yol Haritası hizmetini inceleyin"
       }
     },
     "servicesOverview": {
       "title": "Temel Danışmanlık Alanlarımız",
-      "intro": "AB regülasyonları, karbon yönetimi, ürün sürdürülebilirliği, tedarik zinciri uyumu ve pazar hazırlığı alanlarında teknik ve uygulanabilir çalışma yapıları kurarız.",
+      "intro": "AB regülasyonları, karbon ayak izi yönetimi, ürün sürdürülebilirliği, tedarik zinciri uyumu ve pazar hazırlığında teknik açıdan sağlam ve ekiplerinizin kendi başına yürütebileceği çalışma düzenleri kurarız.",
       "cardCta": "Detayları İnceleyin",
       "c1": {
         "title": "ESG ve Kurumsal Raporlama",
-        "body": "CSRD, ESRS, GRI, ISSB ve çift önemlilik süreçleri için veri, sınır ve kanıt yapısını güçlendiririz."
+        "body": "CSRD, ESRS, GRI ve ISSB raporlamasında ve çift önemlilik değerlendirmesinde veri sınırını ve kanıt yapısını netleştiririz."
       },
       "c2": {
         "title": "Karbon, İklim ve Dekarbonizasyon",
-        "body": "GHG Protocol envanterleri, ISO 14064-1 kurumsal karbon ayak izi, ISO 14067 ürün karbon ayak izi, CBAM (SKDM) raporlaması ve azaltım önceliklerini; yöntem, varsayım ve kanıtın savunulabilir kalması için birlikte düzenleriz."
+        "body": "GHG Protocol envanterleri, ISO 14064-1 kurumsal karbon ayak izi, ISO 14067 ürün karbon ayak izi, CBAM raporlaması ve azaltım önceliklerinde yöntemi, varsayımları ve kanıtı denetimde ayakta kalacak biçimde birlikte kurarız."
       },
       "c3": {
         "title": "Ürün Sürdürülebilirliği, LCA ve EPD",
-        "body": "LCA, EPD, ürün karbon ayak izi ve Dijital Ürün Pasaportu hazırlıkları için teknik çalışma kurgusu oluştururuz."
+        "body": "LCA, EPD, ürün karbon ayak izi ve Dijital Ürün Pasaportu hazırlığında veri ihtiyacını, yöntemi ve çalışma planını teknik olarak kurgularız."
       },
       "c4": {
         "title": "AB Regülasyonları ve Tedarik Zinciri Uyumu",
-        "body": "EUDR, CSDDD, PPWR, REACH, ESPR ve alıcı veri talepleri için izlenebilir uyum yapıları kurarız."
+        "body": "EUDR, CSDDD, PPWR, REACH, ESPR ve alıcı veri taleplerinde kaynağına kadar izlenebilen bir uyum düzeni kurarız."
       },
       "c5": {
         "title": "Pazar ve Paydaş Hazırlığı",
-        "body": "Avrupa pazarı, alıcı beklentileri, ESG durum tespiti ve paydaş bilgilendirme süreçlerini güçlendiririz."
+        "body": "Avrupa pazarındaki alıcı beklentilerine, ESG durum tespitine ve paydaş bilgilendirmesine veriyle desteklenmiş yanıtlar hazırlarız."
       },
       "c6": {
         "title": "Sertifikasyon, İzlenebilirlik ve Pazar Güveni",
-        "body": "Güvence ve sertifikasyon hazırlığı: chain of custody, kütle dengesi, izlenebilir kayıtlar ve kanıta dayalı pazar iletişimi—belgelendirme ve danışmanlık; ANKA sertifika düzenlemez."
+        "body": "Chain of custody, kütle dengesi, kayıt düzeni ve kanıta dayalı pazar iletişiminde kurumları güvence ve sertifikasyon denetimlerine hazırlarız. ANKA sertifika düzenlemez."
       },
       "c7": {
         "title": "Sürdürülebilir Turizm ve GSTC Hazırlığı",
-        "body": "Otel, tur operatörü ve destinasyon yapıları için GSTC kriterleri ve Türkiye Çevresel ve Kültürel Sürdürülebilirlik Programı beklentileri doğrultusunda hazırlık, boşluk analizi ve kanıt dosyası düzeni oluşturuyoruz."
+        "body": "Otelleri, tur operatörlerini ve destinasyonları GSTC kriterlerine ve Türkiye Çevresel ve Kültürel Sürdürülebilirlik Programı beklentilerine boşluk analizi ve düzenli bir kanıt dosyasıyla hazırlarız."
       }
     },
     "software": {
@@ -222,22 +222,22 @@
     "why": {
       "eyebrow": "",
       "title": "Neden ANKA?",
-      "subtitle": "AB regülasyon beklentilerini tedarik zinciri gerçekleriyle, veri sahipliği ve savunulabilir kanıtla aynı çalışma planında buluşturuyoruz.",
+      "subtitle": "AB regülasyon beklentilerini tedarik zincirinin gerçek işleyişiyle, net veri sahipliğiyle ve sağlam kanıtla aynı çalışma planında buluşturuyoruz.",
       "c1": {
         "title": "Hollanda Merkezli, Avrupa Odaklı",
-        "body": "Hollanda’daki şirket yapısı ve Avrupa değer zinciri perspektifiyle güven veren bir danışmanlık modeli sunarız."
+        "body": "Hollanda’da kurulu şirket yapımızla Avrupa değer zincirini ve alıcı beklentilerini yakından tanıyan bir danışmanlık modeli sunarız."
       },
       "c2": {
-        "title": "Regülasyon uzmanlığı ve sahadan gelen uygulama disiplini",
-        "body": "Regülasyon beklentilerini veri, kanıt, teknik dosya ve iş akışı kurgusuna dönüştürürüz."
+        "title": "Regülasyon Uzmanlığı ve Uygulama Disiplini",
+        "body": "Regülasyon beklentilerini somut veri ihtiyacına, kanıt dosyasına, teknik dokümantasyona ve iş akışına dönüştürürüz."
       },
       "c3": {
         "title": "Alıcı ve Tedarikçi Tarafını Birlikte Anlayan Yaklaşım",
-        "body": "Avrupa’daki alıcı beklentileri ile üretici ve tedarikçi tarafındaki uygulama gerçekliğini aynı çalışma yapısında buluştururuz."
+        "body": "Avrupalı alıcının ne beklediğini ve üretici ile tedarikçinin bunu nasıl karşılayabileceğini aynı çalışma planında ele alırız."
       },
       "c4": {
         "title": "Danışmanlıkta dijital çözüm desteği",
-        "body": "Veri toplama, hesaplama, izlenebilirlik ve uyum süreçlerinde gerektiğinde yazılım ve dijital çözüm altyapısını danışmanlıkla birlikte kullanırız."
+        "body": "Veri toplama, hesaplama ve izlenebilirlik adımlarında gerektiğinde kendi yazılım çözümlerimizi danışmanlık çalışmasına dahil ederiz."
       }
     },
     "insights": {
@@ -246,8 +246,8 @@
       "subtitle": "Regülasyonlar, raporlama çerçeveleri ve uygulama odaklı değerlendirmeler hakkında güncel içerikler."
     },
     "finalCta": {
-      "title": "Sürdürülebilirlik ve Uyum Süreçlerinizi Daha Net Bir Yapıya Taşıyalım",
-      "description": "Kurumunuzun regülasyon maruziyetini, veri ihtiyaçlarını, teknik çalışma kapsamını ve dijital destek fırsatlarını birlikte değerlendirelim.",
+      "title": "Sürdürülebilirlik ve Uyum Önceliklerinizi Birlikte Belirleyelim",
+      "description": "Hangi regülasyonların sizi etkilediğini, hangi veriye ihtiyaç duyduğunuzu, teknik çalışmanın kapsamını ve dijital desteğin nerede fark yaratacağını birlikte değerlendirelim.",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "İletişime Geçin"
     }
@@ -259,12 +259,12 @@
     },
     "meta": {
       "title": "Hizmetler",
-      "description": "Sürdürülebilirlik raporlaması, karbon, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumu; ANKA veri, kanıt ve uygulanabilir iş akışlarıyla süreci daha izlenebilir ve yönetilebilir hale getirir."
+      "description": "Sürdürülebilirlik raporlaması, karbon ayak izi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunda teknik danışmanlık: ANKA gereklilikleri net bir veri yapısına, sağlam kanıta ve uygulanabilir iş akışlarına dönüştürür."
     },
     "hero": {
       "eyebrow": "Hizmetlerimiz",
       "title": "Sürdürülebilirlik, Karbon ve Ürün Uyumu İçin Teknik Danışmanlık",
-      "description": "ANKA, sürdürülebilirlik raporlaması, karbon yönetimi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunu veri, kanıt ve uygulanabilir iş akışlarıyla birlikte netleştirir ve kurum içinde sürdürülebilir bir çalışma düzenine taşır.",
+      "description": "ANKA; sürdürülebilirlik raporlaması, karbon ayak izi yönetimi, ürün çevresel performansı, AB regülasyonları ve tedarik zinciri uyumunda kapsamı netleştirir, veriyi ve kanıtı düzene sokar ve çalışmayı ekiplerinizin kendi başına sürdürebileceği bir işleyişe kavuşturur.",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "Hizmet Alanlarını İnceleyin",
       "panel": {
@@ -281,7 +281,7 @@
     "overview": {
       "eyebrow": "Hizmet Yaklaşımımız",
       "title": "Regülasyon Beklentilerini Uygulanabilir Çalışma Yapısına Taşıyoruz",
-      "text": "Yedi ana danışmanlık alanımız; kurumların sürdürülebilirlik, karbon, ürün ve tedarik zinciri uyumu çalışmalarını yalnızca belge veya beyan seviyesinde bırakmadan, kurum içinde izlenebilir, savunulabilir ve yönetilebilir bir çalışma düzenine taşımak üzere kurgulanır.",
+      "text": "Yedi danışmanlık alanımızın ortak amacı; sürdürülebilirlik, karbon ayak izi, ürün ve tedarik zinciri uyumu çalışmalarını belge ya da beyan düzeyinde bırakmamak, kurum içinde kanıta dayanan, denetimde açıklanabilen ve ekiplerin sürdürebileceği bir işleyişe kavuşturmaktır.",
       "strip": [
         {
           "title": "Kapsam ve Öncelik"
@@ -2384,16 +2384,16 @@
   "aboutPage": {
     "meta": {
       "title": "Hakkımızda",
-      "description": "ANKA, sürdürülebilirlik regülasyonları ve uyum gereklilikleri odağında danışmanlık sunar. Raporlama, karbon, ürün verisi ve tedarik zinciri başlıklarında savunulabilir kanıt ve yönetilebilir süreçler kurar; gerektiğinde yazılım destekli veri ve iş akışlarıyla uygulamayı güçlendirir."
+      "description": "ANKA, sürdürülebilirlik regülasyonları ve uyum gereklilikleri odaklı bir danışmanlık şirketidir. Raporlama, karbon ayak izi, ürün verisi ve tedarik zinciri başlıklarında sağlam bir kanıt düzeni ve işleyen süreçler kurar; gerektiğinde çalışmayı yazılım destekli veri ve iş akışlarıyla destekler."
     },
     "hero": {
       "eyebrow": "Hakkımızda",
       "title": "Sürdürülebilirlik, Uyum ve Dijital Destek Yaklaşımımız",
-      "description": "ANKA Sustainability Consulting B.V., sürdürülebilirlik, karbon, ürün verisi, tedarik zinciri uyumu ve dijital destek çalışmalarını daha izlenebilir ve yönetilebilir bir düzene taşır. Regülasyon beklentilerini veri, kanıt, teknik kapsam ve uygulanabilir iş akışlarıyla birlikte ele alırız.",
+      "description": "ANKA Sustainability Consulting B.V., sürdürülebilirlik, karbon ayak izi, ürün verisi ve tedarik zinciri uyumu çalışmalarını net bir veri yapısına ve sağlam bir kanıt düzenine oturtur. Regülasyon beklentilerini teknik kapsamla, veriyle ve ekiplerin uygulayabileceği iş akışlarıyla birlikte ele alırız.",
       "panel": {
         "eyebrow": "Kurumsal Çerçeve",
         "title": "Çalışma Yaklaşımımız",
-        "description": "Danışmanlık yaklaşımımız; teknik çalışma kapsamı, veri ve kanıt düzeni ile uygulanabilir süreci aynı çerçevede birleştirir; gerektiğinde dijital çözüm desteğiyle tamamlanır.",
+        "description": "Teknik çalışma kapsamını, veri ve kanıt düzenini ve uygulanabilir süreci aynı danışmanlık çerçevesinde ele alırız; gerektiğinde dijital çözüm desteği ekleriz.",
         "items": [
           "Teknik Çalışma Kapsamı",
           "Veri ve Kanıt Düzeni",
@@ -2424,15 +2424,15 @@
     },
     "positioning": {
       "eyebrow": "Konumumuz",
-      "title": "Avrupa Perspektifiyle Çalışan, Uygulama Gerçekliğini Bilen Bir Yapı",
-      "text": "ANKA, Hollanda merkezli kurumsal yapısı ve Türkiye operasyon gücüyle Avrupa pazar beklentilerini sahadaki uygulama gerçekliğiyle birlikte ele alır. Bu yaklaşım; üretici, tedarikçi ve ihracatçı firmaların regülasyon, veri, kanıt ve uyum süreçlerini daha yönetilebilir hale getirmeyi amaçlar.",
+      "title": "Avrupa Beklentilerini ve Üretim Sahasını Birlikte Tanıyan Bir Ekip",
+      "text": "ANKA, Hollanda merkezli kurumsal yapısı ve Türkiye ofisiyle Avrupa pazarının beklentilerini üretim sahasındaki koşullarla birlikte değerlendirir. Amacımız; üretici, tedarikçi ve ihracatçı firmaların regülasyon, veri ve kanıt yükünü kontrol altında tutabilecekleri bir iş planına dönüştürmektir.",
       "c1": {
         "title": "Avrupa Pazar Perspektifi",
-        "body": "AB regülasyon beklentileri ve alıcı veri taleplerini teknik çalışma kapsamına birlikte çeviriyoruz."
+        "body": "AB regülasyon beklentilerini ve alıcı veri taleplerini somut bir teknik çalışma kapsamına dönüştürüyoruz."
       },
       "c2": {
-        "title": "Türkiye Operasyon Gücü",
-        "body": "Üretici, tedarikçi ve ihracatçı firmaların saha gerçekliği dikkate alınır."
+        "title": "Türkiye’deki Uygulama Deneyimi",
+        "body": "Üretici, tedarikçi ve ihracatçı firmaların üretim koşullarını, veri altyapısını ve ekip kapasitesini hesaba katarak çalışırız."
       },
       "c3": {
         "title": "Uygulanabilir Danışmanlık Modeli",
@@ -2445,7 +2445,7 @@
       "byline": "Burcu Şimşek — Yönetici Müdür",
       "body": "Burcu Şimşek liderliğinde ANKA, sürdürülebilirlik ve uyum çalışmalarını yalnızca raporlama veya belge hazırlığı olarak görmez. Her projede önce kurumun gerçek ihtiyacını, veri yapısını ve karar süreçlerini birlikte netleştiriyoruz; ardından teknik gereklilikleri kurum içinde işletilebilir bir çalışma düzenine çeviriyoruz.",
       "body2": "Bizim için önemli olan, kurumların neyi, neden ve nasıl yapması gerektiğini net biçimde görebilmesi ve bu yapıyı kendi içinde sürdürebilmesidir. Regülasyon beklentilerini yalnızca anlatmakla yetinmiyoruz; veriyi, kanıtı, sorumlulukları ve süreç adımlarını kurum içinde gerçekten kullanılabilir bir düzene oturtuyoruz.",
-      "body3": "Yaklaşık 20 yıllık mesleki deneyim; sürdürülebilirlik, karbon yönetimi, doğrulama, LCA, EPD ve AB uyumunda teknik netlik ile saha gerçekliğini aynı masa üzerinde tutmayı mümkün kılıyor.",
+      "body3": "Sürdürülebilirlik, karbon ayak izi yönetimi, doğrulama, LCA, EPD ve AB uyumunda yaklaşık 20 yıllık mesleki deneyim, teknik doğruluğu üretim sahasının koşullarıyla birlikte gözetmemizi sağlıyor.",
       "name": "Burcu Şimşek",
       "quote": "ANKA’da yalnızca bir rapor veya uyum dosyası hazırlamakla yetinmiyoruz. Kurumların sürdürülebilirlik ve uyum başlıklarını daha net görmesini, kararlarını veriye dayandırmasını ve süreci kendi içinde sürdürmesini istiyoruz.\n\nBu yüzden teknik doğruluk kadar uygulanabilirliğe de yer veriyoruz. Regülasyonu, veriyi ve kanıt düzenini günlük işleyişinize bağlayarak daha güvenilir ve savunulabilir sonuçlar üretiyoruz.",
       "stats": [
@@ -2511,12 +2511,12 @@
       "title": "Yaklaşımımızı Ayıran Unsurlar",
       "intro": "Regülasyon bilgisini uygulama düzeni ve kurumsal gerçeklikle aynı çatı altında topluyoruz.",
       "c1": {
-        "title": "Regülasyon ve Saha Gerçeğini Birlikte Ele Alma",
-        "body": "AB beklentilerini üretici, tedarikçi ve ihracatçı firmaların sahadaki gerçekliğiyle birlikte masaya yatırıyoruz."
+        "title": "Regülasyonu Üretim Koşullarıyla Birlikte Okumak",
+        "body": "AB beklentilerini üretici, tedarikçi ve ihracatçı firmaların gerçek üretim koşulları ve veri altyapısıyla birlikte değerlendiriyoruz."
       },
       "c2": {
-        "title": "Veri ve kanıt düzeni",
-        "body": "Raporlama, hesaplama ve uyum çalışmalarını izlenebilir veri ve savunulabilir kanıt yapısına bağlıyoruz."
+        "title": "Veri ve Kanıt Disiplini",
+        "body": "Raporlama, hesaplama ve uyum çalışmalarını kaynağı belli veriye ve denetimde ayakta kalan kanıta dayandırıyoruz."
       },
       "c3": {
         "title": "Uygulanabilir Çalışma Yapısı Kurma",
@@ -2616,7 +2616,7 @@
     "hero": {
       "eyebrow": "İletişim",
       "title": "Sürdürülebilirlik, Uyum ve Dijital Çalışma İhtiyaçlarınızı Birlikte Netleştirelim",
-      "description": "Kurumsal önceliklerinizi, regülasyon gündeminizi ve ihtiyaç duyduğunuz teknik çalışma kapsamını birlikte değerlendirerek sizin için en doğru başlangıç çerçevesini oluşturalım. İster sürdürülebilirlik raporlaması, karbon ve uyum süreçleri, ister ürün verisi, yazılım ve dijital çözüm gereksinimleri veya sektöre özel başlıklar olsun; ihtiyacınızı netleştirip en uygun çalışma yapısını birlikte belirleyebiliriz.",
+      "description": "Kurumsal önceliklerinizi, regülasyon gündeminizi ve ihtiyaç duyduğunuz teknik çalışma kapsamını değerlendirerek size uygun başlangıç noktasını birlikte belirleyelim. Konu sürdürülebilirlik raporlaması, karbon ayak izi ve uyum süreçleri, ürün verisi, yazılım ihtiyaçları ya da sektörünüze özgü bir başlık olabilir; ilk görüşmede ihtiyacı netleştirir, size uygun çalışma yapısını öneririz.",
       "primaryCta": "Mesaj Gönderin",
       "secondaryCta": "Görüşme Planlayın",
       "companyCardEyebrow": "Şirket Bilgileri",
@@ -2682,11 +2682,11 @@
     "process": {
       "sectionEyebrow": "Sonraki Adımlar",
       "sectionTitle": "Sonrasında Ne Olur?",
-      "sectionDescription": "Talebinizi aldıktan sonra hızlı, net ve uygulanabilir bir ilk değerlendirme süreci izleriz.",
+      "sectionDescription": "Talebinizi aldıktan sonra kısa ve net bir ilk değerlendirme yaparız.",
       "step1Title": "İlk Değerlendirme",
       "step1Description": "Talebinizi, önceliklerinizi ve ilgili çalışma alanını inceleriz.",
       "step2Title": "Geri Dönüş",
-      "step2Description": "Size uygun görüşme veya değerlendirme çerçevesiyle geri dönüş sağlarız.",
+      "step2Description": "Size uygun görüşme biçimini ve sonraki adımı önererek dönüş yaparız.",
       "step3Title": "Kapsam Netleştirme",
       "step3Description": "Gerekli olduğunda ihtiyaç, kapsam ve sonraki adımları birlikte netleştiririz."
     },
