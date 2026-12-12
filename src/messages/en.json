@@ -110,7 +110,8 @@
     "legal": {
       "privacy": "Privacy Policy",
       "terms": "Terms of Use",
-      "legalNotice": "Legal Notice"
+      "legalNotice": "Legal Notice",
+      "policies": "Policies"
     }
   },
   "company": {
@@ -2567,7 +2568,8 @@
       "linkedin": {
         "label": "LinkedIn Presence",
         "value": "Company LinkedIn page available"
-      }
+      },
+      "policiesLink": "View our corporate policies"
     },
     "capabilities": {
       "title": "Capability areas",
@@ -3011,6 +3013,70 @@
       "description": "We can quickly clarify priorities and the working model that fits your needs.",
       "primaryCta": "Book a Meeting",
       "secondaryCta": "View Services"
+    }
+  },
+  "policiesPage": {
+    "meta": {
+      "title": "Policies",
+      "description": "ANKA corporate policies: environment, quality, human resources, non-discrimination, child and forced labour prevention, and resource efficiency."
+    },
+    "hero": {
+      "eyebrow": "Corporate",
+      "title": "Policies"
+    },
+    "intro": "This page lists ANKA’s published corporate policies and procedures. The official text is in the PDF; document number, issue date and revision appear on the file.",
+    "list": {
+      "title": "Corporate policies",
+      "empty": "No published documents yet.",
+      "documentMeta": "{documentNo} · Issued {issueDate} · Rev. {revision}"
+    },
+    "items": {
+      "environment": {
+        "title": "Environmental Policy",
+        "summary": "Protecting the environment, preventing pollution and reducing adverse impacts",
+        "body": "At ANKA Danışmanlık, we are committed to protecting the environment, preventing pollution and reducing the adverse environmental impacts of our sustainability consulting, training, technical analysis, software development and field activities.\n\nWe comply with applicable environmental legislation and other environmental obligations we undertake. We assess the environmental aspects of office work, remote work, business travel and client-site activities. We use energy, water and paper efficiently, plan business travel according to need and consider environmental impacts in purchasing. We prioritise preventing waste, segregate recyclable waste and direct electronic waste and batteries to authorised collection channels.\n\nWe set measurable targets aligned with our environmental priorities and monitor results regularly. Top management reviews the results. We continually improve our environmental management practices and performance by addressing the causes of nonconformities. We communicate the policy to our employees and make it available to interested parties."
+      },
+      "quality": {
+        "title": "Quality Policy",
+        "summary": "Technical accuracy, traceability, timely delivery and customer satisfaction",
+        "body": "At ANKA Danışmanlık, technical accuracy, traceability, timely delivery and customer satisfaction guide our sustainability consulting, training, technical analysis, reporting and software development services.\n\nWe agree the scope of work and delivery criteria with our clients and meet applicable legal, contractual and technical requirements. We assign work to competent personnel and support their professional development. We document data sources, assumptions and methods. Before delivery, we check calculations and reports and verify that software results meet the relevant requirements. We manage client information in line with our confidentiality and data-protection obligations.\n\nWe set measurable quality objectives and monitor service performance and customer satisfaction. We record feedback and complaints, assess the causes of nonconformities and check the effectiveness of corrective actions. Top management reviews objectives and the policy regularly. We continually improve our quality management system."
+      },
+      "humanResources": {
+        "title": "Human Resources Policy",
+        "summary": "Equal opportunity, lawful employment and safe working conditions",
+        "body": "At ANKA Danışmanlık, we are committed to employment practices that comply with Labour Law No. 4857 and applicable requirements on social security, occupational health and safety, equal treatment and personal data protection.\n\nWe assess applicants against the skills, experience and qualifications required for the role. We apply equal opportunity and non-discrimination in recruitment, assignment, pay, benefits, compensation, training, promotion and termination. We observe equal pay for the same or equal work and assess accessibility and reasonable-accommodation needs, including for vulnerable groups.\n\nWe inform employees of working conditions in writing. We administer pay, working and rest time, overtime, leave and social-security processes in line with the law. We support safe working conditions and professional development. We do not permit child labour, forced labour, harassment or retaliation.\n\nWe enable employees to raise requests and complaints confidentially and without retaliation. We review reports and follow up corrective actions. Top management communicates the policy to employees and reviews it when legislation or activities change."
+      },
+      "nonDiscrimination": {
+        "title": "Non-Discrimination Procedure",
+        "summary": "Equal treatment in recruitment, pay and working conditions",
+        "body": "This procedure covers all applicants and employees, including vulnerable groups. Top management is responsible for implementing equal treatment in accordance with Article 5 of Labour Law No. 4857 and Article 6 of Law No. 6701.\n\nFor recruitment, the skills and experience required for the role are defined before posting. Applicants are assessed against the same job-related criteria and the rationale for decisions is recorded. Requests for accessible interviews, suitable communication or similar reasonable adjustments are considered.\n\nDecisions on pay, benefits, compensation, duties, shifts or working time, training and promotion are based on objective, job-related criteria. Equal pay for the same or equal work applies. Accessibility and reasonable-accommodation requests related to disability, pregnancy or other vulnerability are assessed with regard to the person’s needs and the outcome is communicated to them.\n\nApplicants and employees may report alleged discrimination or request an adjustment orally or in writing to an authorised management representative. Reports are recorded with authorised access and reviewed by a person without a conflict of interest. The person concerned is informed of the outcome to the extent permitted, corrective actions are followed up and retaliation is not permitted. Records are retained in line with personal-data protection rules."
+      },
+      "childForcedLabour": {
+        "title": "Child and Forced Labour Prevention Policy",
+        "summary": "Preventing child labour, forced labour and trafficking in operations and the supply chain",
+        "body": "ANKA Danışmanlık is committed to preventing child labour, forced or compulsory labour and human trafficking in its operations and supply chain. Before hiring, we verify the applicant’s age and eligibility to work using appropriate documents. We comply with the minimum working age and with task, time and safety limits for young workers.\n\nEmployment is voluntary. Pay and working conditions are stated in writing. Original identity documents may not be withheld and recruitment fees or deposits may not be charged. Employees may end the employment relationship within applicable legal conditions.\n\nThese expectations are communicated to suppliers and subcontractors and reflected in suitable contract or purchase terms. Depending on supplier risk, written commitments or evidence supporting practice are requested and identified nonconformities are followed up.\n\nEmployees and people in the supply chain may raise concerns confidentially and without retaliation to an authorised company representative. Reports are recorded and reviewed. If a violation is found, protective measures and corrective actions are started for the person affected. Where children are involved, the best interests of the child prevail. Where violations are not remedied, the supply relationship is reassessed."
+      },
+      "resourceEfficiency": {
+        "title": "Resource Efficiency Policy",
+        "summary": "Efficient use of energy, water, paper, equipment and travel fuel",
+        "body": "ANKA Danışmanlık is committed to using resources and inputs efficiently in office, consulting, training and software development activities, including energy, water, paper, consumables, IT equipment and travel fuel.\n\nRelevant consumption is tracked through electricity and water bills, meter readings where available, purchase receipts and travel records. Where consumption cannot be measured directly in a shared office, the data source and any estimation method used are documented. Indicators selected for the work are recorded with units and a baseline period.\n\nUnused lighting and equipment are switched off, power-saving settings are used on computers and water leaks are reported. Digital documentation is preferred, duplex printing is used when printing is needed and consumable purchases are planned to need. Purchasing considers energy efficiency, reuse and service life. Online meetings and combined site visits are preferred where suitable.\n\nConsumption indicators are compared with the baseline. Causes of increases and deviations are reviewed. Measures, owners and completion status are recorded. Results are reviewed at least once a year and improvement targets are updated."
+      }
+    },
+    "related": {
+      "title": "Related legal documents",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "legalNotice": "Legal Notice"
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "For questions about our policies, write to info@ankasustainability.com."
+    },
+    "detail": {
+      "backToPolicies": "Back to all policies",
+      "openPdf": "Open Official PDF",
+      "pdfNote": "The official document is a bilingual Turkish–English PDF. Document number, issue date and revision appear in the file.",
+      "documentMeta": "Document No {documentNo} · Issue Date {issueDate} · Revision {revision}"
     }
   },
   "privacyPage": {

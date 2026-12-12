@@ -110,7 +110,8 @@
     "legal": {
       "privacy": "Gizlilik Politikası",
       "terms": "Kullanım Koşulları",
-      "legalNotice": "Yasal Bilgiler"
+      "legalNotice": "Yasal Bilgiler",
+      "policies": "Politikalar"
     }
   },
   "company": {
@@ -2554,7 +2555,8 @@
       "linkedin": {
         "label": "LinkedIn Varlığı",
         "value": "Şirket LinkedIn sayfası mevcut"
-      }
+      },
+      "policiesLink": "Kurumsal politikalarımızı inceleyin"
     },
     "capabilities": {
       "title": "Yetkinlik alanları",
@@ -2978,6 +2980,70 @@
       "description": "Önceliklerinizi ve ihtiyaç duyduğunuz çalışma modelini hızlıca netleştirelim.",
       "primaryCta": "Görüşme Planlayın",
       "secondaryCta": "Hizmetleri İnceleyin"
+    }
+  },
+  "policiesPage": {
+    "meta": {
+      "title": "Politikalar",
+      "description": "ANKA kurumsal politikaları: çevre, kalite, insan kaynakları, ayrımcılığın önlenmesi, çocuk işçiliği ve zorla çalıştırmanın önlenmesi, kaynak verimliliği."
+    },
+    "hero": {
+      "eyebrow": "Kurumsal",
+      "title": "Politikalar"
+    },
+    "intro": "Bu sayfada ANKA’nın yayımlanan kurumsal politika ve prosedür belgelerini bulursunuz. Resmi metin PDF dosyasında yer alır; belge numarası, yayın tarihi ve revizyon kaydı belgede belirtilir.",
+    "list": {
+      "title": "Kurumsal politikalar",
+      "empty": "Yayımlanan belge bulunmuyor.",
+      "documentMeta": "{documentNo} · Yayın {issueDate} · Rev. {revision}"
+    },
+    "items": {
+      "environment": {
+        "title": "Çevre Politikası",
+        "summary": "Çevreyi koruma, kirliliği önleme ve çevresel etkiyi azaltma taahhüdü",
+        "body": "ANKA Danışmanlık olarak sürdürülebilirlik danışmanlığı, eğitim, teknik analiz, yazılım geliştirme ve saha çalışmalarımızda çevreyi korumayı, kirliliği önlemeyi ve faaliyetlerimizin olumsuz çevresel etkilerini azaltmayı taahhüt ederiz.\n\nUygulanabilir çevre mevzuatına ve üstlendiğimiz diğer çevresel yükümlülüklere uyarız. Ofis, uzaktan çalışma, iş seyahati ve müşteri sahalarındaki faaliyetlerimizin çevresel boyutlarını değerlendiririz. Enerji, su ve kâğıdı verimli kullanır, iş seyahatlerini ihtiyaca göre planlar ve satın almalarda çevresel etkileri gözetiriz. Atık oluşumunu önlemeye öncelik verir, geri kazanılabilir atıkları ayrı toplar, elektronik atıkları ve pilleri yetkili toplama kanallarına yönlendiririz.\n\nÇevresel önceliklerimize uygun ölçülebilir hedefler belirler ve sonuçları düzenli olarak izleriz. Üst yönetim sonuçları gözden geçirir. Uygunsuzlukların nedenlerini ele alarak çevre yönetimi uygulamalarımızı ve çevresel performansımızı sürekli iyileştiririz. Politikayı çalışanlarımıza duyurur ve ilgili tarafların erişimine sunarız."
+      },
+      "quality": {
+        "title": "Kalite Politikası",
+        "summary": "Teknik doğruluk, izlenebilirlik, zamanında teslim ve müşteri memnuniyeti",
+        "body": "ANKA Danışmanlık olarak sürdürülebilirlik danışmanlığı, eğitim, teknik analiz, raporlama ve yazılım geliştirme hizmetlerimizde teknik doğruluğu, izlenebilirliği, zamanında teslimi ve müşteri memnuniyetini esas alırız.\n\nHizmet kapsamını ve teslim kriterlerini müşteriyle netleştirir, uygulanabilir mevzuata, sözleşme şartlarına ve ilgili teknik gerekliliklere uyarız. Çalışmaları yetkin kişilere atar ve mesleki gelişimi destekleriz. Veri kaynaklarını, varsayımları ve yöntemleri belgeleriz. Teslimden önce hesaplamaları ve raporları kontrol eder, yazılım sonuçlarının ilgili gereklilikleri karşıladığını doğrularız. Müşteri bilgilerini gizlilik ve veri koruma yükümlülüklerimize uygun şekilde yönetiriz.\n\nÖlçülebilir kalite hedefleri belirler, hizmet performansını ve müşteri memnuniyetini izleriz. Geri bildirimleri ve şikâyetleri kayda alır, uygunsuzlukların nedenlerini değerlendirir ve düzeltici faaliyetlerin etkinliğini kontrol ederiz. Üst yönetim hedefleri ve politikayı düzenli olarak gözden geçirir. Kalite yönetim sistemimizi sürekli iyileştiririz."
+      },
+      "humanResources": {
+        "title": "İnsan Kaynakları Politikası",
+        "summary": "Eşit fırsat, yasal istihdam ve güvenli çalışma koşulları",
+        "body": "ANKA Danışmanlık olarak istihdam uygulamalarımızı 4857 sayılı İş Kanunu ve uygulanabilir sosyal güvenlik, iş sağlığı ve güvenliği, eşit muamele ve kişisel verilerin korunması hükümlerine uygun yürütmeyi taahhüt ederiz.\n\nAdayları görevin gerektirdiği yetkinlik, deneyim ve niteliklere göre değerlendiririz. Eşit fırsat ve ayrımcılık yapmama ilkelerini işe alım, görev dağılımı, ücret, yan hak, tazminat, eğitim, terfi ve iş ilişkisinin sona ermesinde uygularız. Aynı veya eşit değerde iş için eşit ücret ilkesini gözetir, kırılgan gruplar dâhil çalışanların erişilebilirlik ve makul düzenleme ihtiyaçlarını değerlendiririz.\n\nÇalışma koşullarını çalışanlara yazılı olarak bildiririz. Ücret, çalışma ve dinlenme süreleri, fazla çalışma, izinler ve sosyal güvenlik işlemlerini mevzuata uygun yürütürüz. Güvenli çalışma koşullarını ve mesleki gelişimi destekleriz. Çocuk işçiliğine, zorla çalıştırmaya, tacize ve misillemeye izin vermeyiz.\n\nÇalışanların talep ve şikâyetlerini gizlilik içinde ve misilleme olmaksızın bildirebilmesini sağlarız. Bildirimleri inceler, gerekli düzeltici işlemleri izleriz. Üst yönetim politikayı çalışanlara duyurur ve mevzuat veya faaliyetler değiştiğinde gözden geçirir."
+      },
+      "nonDiscrimination": {
+        "title": "Ayrımcılığın Önlenmesi Prosedürü",
+        "summary": "İşe alım, ücret ve çalışma koşullarında eşit muamele",
+        "body": "Bu prosedür, kırılgan gruplar dâhil tüm aday ve çalışanları kapsar. Üst yönetim, 4857 sayılı İş Kanunu’nun 5. maddesi ve 6701 sayılı Kanun’un 6. maddesi doğrultusunda eşit muamele uygulamalarının yürütülmesinden sorumludur.\n\nİşe alımda görev için gereken yetkinlik ve deneyim ilan öncesinde tanımlanır. Adaylar aynı işle ilgili ölçütlere göre değerlendirilir ve karar gerekçesi kayda alınır. Erişilebilir görüşme, uygun iletişim veya benzeri makul düzenleme talepleri değerlendirilir.\n\nÜcret, yan hak, tazminat, görev, vardiya veya çalışma süresi, eğitim ve terfi kararları nesnel ve işle ilgili ölçütlere dayanır. Aynı veya eşit değerde iş için eşit ücret ilkesi uygulanır. Engellilik, gebelik veya diğer kırılganlık durumları bakımından erişilebilirlik ve makul düzenleme talepleri, kişinin ihtiyacı gözetilerek değerlendirilir ve sonuç ilgili kişiye bildirilir.\n\nAday ve çalışanlar ayrımcılık iddiasını veya düzenleme talebini yetkili yönetim temsilcisine sözlü ya da yazılı iletebilir. Bildirim, yetkili erişimle kaydedilir ve çıkar çatışması olmayan kişi tarafından incelenir. İlgili kişiye izin verilen ölçüde sonuç bildirilir, düzeltici faaliyetler takip edilir ve misillemeye izin verilmez. Kayıtlar kişisel veri koruma kurallarına uygun saklanır."
+      },
+      "childForcedLabour": {
+        "title": "Çocuk İşçiliği ve Zorla Çalıştırmanın Önlenmesi Politikası",
+        "summary": "Kendi faaliyetlerde ve tedarik zincirinde çocuk işçiliği ile zorla çalıştırmanın önlenmesi",
+        "body": "ANKA Danışmanlık, kendi faaliyetlerinde ve tedarik zincirinde çocuk işçiliğini, zorla veya zorunlu çalıştırmayı ve insan ticaretini önlemeyi taahhüt eder. İşe alım öncesinde adayın yaşı ve çalışmaya elverişliliği uygun belgelerle doğrulanır. Asgari çalışma yaşı ile genç çalışanlara ilişkin görev, süre ve güvenlik sınırlarına uyulur.\n\nİstihdam gönüllülük esasına dayanır. Ücret ve çalışma koşulları yazılı olarak bildirilir. Çalışanın kimlik belgelerinin asılları alıkonulamaz, işe alım ücreti veya depozito talep edilemez. Çalışan, uygulanabilir yasal koşullar çerçevesinde iş ilişkisini sona erdirebilir.\n\nBu beklentiler tedarikçilere ve alt yüklenicilere bildirilir ve uygun sözleşme veya sipariş şartlarına yansıtılır. Tedarikçi riskine göre yazılı taahhüt veya uygulamayı destekleyen kanıtlar istenir ve tespit edilen uygunsuzluklar takip edilir.\n\nÇalışanlar ve tedarik zincirindeki kişiler, şüpheleri kuruluşun yetkili temsilcisine gizlilik içinde ve misilleme olmaksızın iletebilir. Bildirimler kaydedilir ve incelenir. Bir ihlal tespit edildiğinde etkilenen kişi için koruyucu tedbirler ve düzeltici faaliyetler başlatılır. Çocukları ilgilendiren durumlarda çocuğun üstün yararı gözetilir. Giderilmeyen ihlallerde tedarik ilişkisi yeniden değerlendirilir."
+      },
+      "resourceEfficiency": {
+        "title": "Kaynak Verimliliği Politikası",
+        "summary": "Enerji, su, kâğıt, ekipman ve seyahatte verimli kaynak kullanımı",
+        "body": "ANKA Danışmanlık, ofis, danışmanlık, eğitim ve yazılım geliştirme faaliyetlerinde enerji, su, kâğıt, sarf malzemeleri, bilgi işlem ekipmanı ve seyahat yakıtı gibi kaynak ve girdileri verimli kullanmayı taahhüt eder.\n\nİlgili tüketimler elektrik ve su faturaları, varsa sayaç okumaları, satın alma fişleri ve seyahat kayıtları üzerinden izlenir. Paylaşımlı ofiste doğrudan ölçülemeyen tüketimler için veri kaynağı ve varsa kullanılan tahmin yöntemi belgelenir. Çalışmalar için seçilen göstergeler birimleri ve baz dönemiyle kaydedilir.\n\nKullanılmayan aydınlatma ve ekipman kapatılır, bilgisayarlarda güç tasarrufu ayarları kullanılır ve su kaçakları bildirilir. Dijital dokümantasyon tercih edilir, gerekli baskılarda çift taraflı kullanım uygulanır ve sarf malzemesi alımları ihtiyaç miktarına göre planlanır. Satın almalarda enerji verimliliği, yeniden kullanım ve kullanım ömrü gözetilir. Uygun işlerde çevrim içi toplantılar ve birleştirilmiş saha ziyaretleri tercih edilir.\n\nTüketim göstergeleri baz dönemle karşılaştırılır. Artışlar ve sapmaların nedenleri incelenir. Önlemler, sorumlular ve gerçekleşme durumu kayda alınır. Sonuçlar yılda en az bir kez gözden geçirilir ve iyileştirme hedefleri güncellenir."
+      }
+    },
+    "related": {
+      "title": "İlgili yasal belgeler",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "legalNotice": "Yasal Bilgiler"
+    },
+    "contact": {
+      "title": "İletişim",
+      "body": "Politikalar hakkında sorularınız için info@ankasustainability.com adresine yazabilirsiniz."
+    },
+    "detail": {
+      "backToPolicies": "Tüm politikalara dön",
+      "openPdf": "Resmi PDF’yi Aç",
+      "pdfNote": "Resmi belge Türkçe ve İngilizce metni içeren PDF dosyasıdır. Belge numarası, yayın tarihi ve revizyon kaydı PDF’de yer alır.",
+      "documentMeta": "Belge No {documentNo} · Yayın Tarihi {issueDate} · Revizyon {revision}"
     }
   },
   "privacyPage": {

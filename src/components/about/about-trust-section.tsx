@@ -1,9 +1,10 @@
 import { Container } from "@/components/container";
+import { SectionHeading } from "@/components/section-heading";
+import { Link } from "@/i18n/navigation";
+import { COMPANY_LINKEDIN_URL } from "@/lib/company";
+import { homeCardClassName } from "@/lib/home-classes";
 import type { IntlTranslator } from "@/lib/i18n-types";
 import { cn } from "@/lib/utils";
-import { homeCardClassName } from "@/lib/home-classes";
-import { SectionHeading } from "@/components/section-heading";
-import { COMPANY_LINKEDIN_URL } from "@/lib/company";
 
 type Props = Readonly<{
   t: IntlTranslator;
@@ -52,6 +53,14 @@ export function AboutTrustSection({ t }: Props) {
             </div>
           ))}
         </div>
+        <p className="mt-6 text-sm text-muted-foreground">
+          <Link
+            href="/policies"
+            className="font-medium text-primary underline-offset-4 hover:underline"
+          >
+            {t("companyDetails.policiesLink")}
+          </Link>
+        </p>
       </Container>
     </section>
   );

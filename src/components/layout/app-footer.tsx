@@ -24,7 +24,12 @@ const FOOTER_NAV_HREFS = [
   "/contact",
 ] as const;
 
-const FOOTER_LEGAL_HREFS = ["/privacy", "/terms", "/legal-notice"] as const;
+const FOOTER_LEGAL_HREFS = [
+  "/privacy",
+  "/terms",
+  "/legal-notice",
+  "/policies",
+] as const;
 
 const linkClassName = cn(
   "text-sm font-medium text-white/78 transition-colors duration-200",
@@ -84,6 +89,7 @@ export async function AppFooter() {
     t("legal.privacy"),
     t("legal.terms"),
     t("legal.legalNotice"),
+    t("legal.policies"),
   ] as const;
 
   const officeBlocksRaw = t.raw("officeBlocks");

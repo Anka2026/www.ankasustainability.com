@@ -110,7 +110,8 @@
     "legal": {
       "privacy": "Privacybeleid",
       "terms": "Gebruiksvoorwaarden",
-      "legalNotice": "Juridische informatie"
+      "legalNotice": "Juridische informatie",
+      "policies": "Beleid"
     }
   },
   "company": {
@@ -2613,7 +2614,8 @@
       "linkedin": {
         "label": "LinkedIn",
         "value": "Bedrijfspagina beschikbaar"
-      }
+      },
+      "policiesLink": "Bekijk ons bedrijfsbeleid"
     },
     "capabilities": {
       "title": "Competentiegebieden",
@@ -3057,6 +3059,70 @@
       "description": "We kunnen prioriteiten en het passende werkmodel snel samen scherpstellen.",
       "primaryCta": "Plan een gesprek",
       "secondaryCta": "Bekijk diensten"
+    }
+  },
+  "policiesPage": {
+    "meta": {
+      "title": "Beleid",
+      "description": "ANKA-bedrijfsbeleid: milieu, kwaliteit, human resources, non-discriminatie, preventie van kinderarbeid en dwangarbeid, en resource-efficiëntie."
+    },
+    "hero": {
+      "eyebrow": "Organisatie",
+      "title": "Beleid"
+    },
+    "intro": "Op deze pagina vindt u de gepubliceerde beleids- en proceduredocumenten van ANKA. De officiële tekst staat in de PDF; documentnummer, uitgiftedatum en revisie staan in het bestand.",
+    "list": {
+      "title": "Bedrijfsbeleid",
+      "empty": "Er zijn nog geen gepubliceerde documenten.",
+      "documentMeta": "{documentNo} · Uitgegeven {issueDate} · Rev. {revision}"
+    },
+    "items": {
+      "environment": {
+        "title": "Milieubeleid",
+        "summary": "Bescherming van het milieu, voorkoming van vervuiling en vermindering van nadelige effecten",
+        "body": "ANKA Danışmanlık verbindt zich ertoe het milieu te beschermen, vervuiling te voorkomen en de nadelige milieueffecten van onze duurzaamheidsadvies-, trainings-, technische analyse-, softwareontwikkelings- en veldactiviteiten te verminderen.\n\nWij voldoen aan toepasselijke milieuwetgeving en andere milieeverplichtingen die wij aangaan. Wij beoordelen de milieuaspecten van kantoorwerk, thuiswerken, zakelijke reizen en activiteiten op klantlocaties. Wij gebruiken energie, water en papier efficiënt, plannen zakelijke reizen naar behoefte en houden bij aankopen rekening met milieueffecten. Wij geven prioriteit aan afvalpreventie, scheiden recyclebaar afval en brengen elektronisch afval en batterijen naar bevoegde inzamelkanalen.\n\nWij stellen meetbare doelen afgestemd op onze milieuprioriteiten en volgen de resultaten regelmatig. Het topmanagement beoordeelt de resultaten. Wij verbeteren onze milieubeheerpraktijken en milieuprestaties voortdurend door oorzaken van non-conformiteiten aan te pakken. Wij communiceren het beleid aan medewerkers en stellen het beschikbaar aan belanghebbenden."
+      },
+      "quality": {
+        "title": "Kwaliteitsbeleid",
+        "summary": "Technische juistheid, herleidbaarheid, tijdige levering en klanttevredenheid",
+        "body": "Bij ANKA Danışmanlık staan technische juistheid, herleidbaarheid, tijdige levering en klanttevredenheid centraal in onze duurzaamheidsadvies-, trainings-, technische analyse-, rapportage- en softwareontwikkelingsdiensten.\n\nWij stemmen de scope en leveringscriteria af met de klant en voldoen aan toepasselijke wettelijke, contractuele en technische eisen. Wij wijzen werk toe aan bekwame medewerkers en ondersteunen hun professionele ontwikkeling. Wij documenteren databronnen, aannames en methoden. Voor levering controleren wij berekeningen en rapporten en verifiëren wij dat softwareresultaten aan de relevante eisen voldoen. Wij beheren klantgegevens in lijn met onze vertrouwelijkheids- en gegevensbeschermingsverplichtingen.\n\nWij stellen meetbare kwaliteitsdoelen en volgen dienstverlening en klanttevredenheid. Wij registreren feedback en klachten, beoordelen oorzaken van non-conformiteiten en controleren de doeltreffendheid van corrigerende maatregelen. Het topmanagement beoordeelt doelen en beleid regelmatig. Wij verbeteren ons kwaliteitsmanagementsysteem voortdurend."
+      },
+      "humanResources": {
+        "title": "Humanresourcesbeleid",
+        "summary": "Gelijke kansen, rechtmatige tewerkstelling en veilige arbeidsomstandigheden",
+        "body": "ANKA Danışmanlık verbindt zich tot arbeidspraktijken die voldoen aan Arbeidswet nr. 4857 en toepasselijke eisen inzake sociale zekerheid, arbeidsomstandigheden, gelijke behandeling en bescherming van persoonsgegevens.\n\nWij beoordelen kandidaten op de vaardigheden, ervaring en kwalificaties die voor de functie nodig zijn. Wij passen gelijke kansen en non-discriminatie toe bij werving, taakverdeling, beloning, secundaire voorwaarden, compensatie, opleiding, promotie en beëindiging. Wij hanteren gelijk loon voor gelijk of gelijkwaardig werk en beoordelen toegankelijkheids- en redelijke-aanpassingsbehoeften, ook voor kwetsbare groepen.\n\nWij informeren medewerkers schriftelijk over arbeidsvoorwaarden. Wij voeren beloning, werk- en rusttijden, overwerk, verlof en socialezekerheidsprocessen uit volgens de wet. Wij ondersteunen veilige arbeidsomstandigheden en professionele ontwikkeling. Kinderarbeid, dwangarbeid, intimidatie en vergelding zijn niet toegestaan.\n\nMedewerkers kunnen verzoeken en klachten vertrouwelijk en zonder vergelding melden. Wij beoordelen meldingen en volgen corrigerende maatregelen op. Het topmanagement communiceert het beleid aan medewerkers en herziet het wanneer wetgeving of activiteiten wijzigen."
+      },
+      "nonDiscrimination": {
+        "title": "Procedure non-discriminatie",
+        "summary": "Gelijke behandeling bij werving, beloning en arbeidsvoorwaarden",
+        "body": "Deze procedure geldt voor alle kandidaten en medewerkers, inclusief kwetsbare groepen. Het topmanagement is verantwoordelijk voor gelijke behandeling overeenkomstig artikel 5 van Arbeidswet nr. 4857 en artikel 6 van Wet nr. 6701.\n\nBij werving worden de vereiste vaardigheden en ervaring vóór publicatie vastgelegd. Kandidaten worden beoordeeld op dezelfde functiegerelateerde criteria en de motivering van besluiten wordt vastgelegd. Verzoeken om toegankelijke gesprekken, geschikte communicatie of vergelijkbare redelijke aanpassingen worden beoordeeld.\n\nBesluiten over beloning, secundaire voorwaarden, compensatie, taken, diensten of werktijden, opleiding en promotie berusten op objectieve, functiegerelateerde criteria. Gelijk loon voor gelijk of gelijkwaardig werk geldt. Verzoeken om toegankelijkheid en redelijke aanpassing bij handicap, zwangerschap of andere kwetsbaarheid worden beoordeeld met oog voor de behoefte van de persoon en het resultaat wordt aan de betrokkene meegedeeld.\n\nKandidaten en medewerkers kunnen vermeende discriminatie of een aanpassingsverzoek mondeling of schriftelijk melden aan een bevoegd managementvertegenwoordiger. Meldingen worden met geautoriseerde toegang geregistreerd en beoordeeld door iemand zonder belangenconflict. De betrokkene wordt voor zover toegestaan over de uitkomst geïnformeerd, corrigerende maatregelen worden gevolgd en vergelding is niet toegestaan. Dossiers worden bewaard volgens regels voor bescherming van persoonsgegevens."
+      },
+      "childForcedLabour": {
+        "title": "Beleid preventie kinderarbeid en dwangarbeid",
+        "summary": "Voorkomen van kinderarbeid, dwangarbeid en mensenhandel in activiteiten en de toeleveringsketen",
+        "body": "ANKA Danışmanlık verbindt zich ertoe kinderarbeid, gedwongen of verplichte arbeid en mensenhandel in de eigen activiteiten en toeleveringsketen te voorkomen. Voor indiensttreding verifiëren wij leeftijd en arbeidswettelijke geschiktheid met passende documenten. Wij respecteren de minimumleeftijd en de grenzen voor taken, tijd en veiligheid voor jonge werknemers.\n\nTewerkstelling is vrijwillig. Beloning en arbeidsvoorwaarden worden schriftelijk meegedeeld. Originelen van identiteitsdocumenten mogen niet worden ingehouden en er mogen geen wervingskosten of borgsom worden gevraagd. Medewerkers kunnen de arbeidsrelatie beëindigen binnen toepasselijke wettelijke voorwaarden.\n\nDeze verwachtingen worden aan leveranciers en onderaannemers meegedeeld en in passende contract- of orderbepalingen opgenomen. Afhankelijk van leveranciersrisico worden schriftelijke toezeggingen of bewijs van praktijk gevraagd en vastgestelde non-conformiteiten opgevolgd.\n\nMedewerkers en personen in de toeleveringsketen kunnen vermoedens vertrouwelijk en zonder vergelding melden aan een bevoegd vertegenwoordiger. Meldingen worden geregistreerd en beoordeeld. Bij een schending starten wij beschermende maatregelen en corrigerende acties voor de getroffen persoon. Waar kinderen betrokken zijn, prevaleert het belang van het kind. Bij niet-verholpen schendingen herbeoordelen wij de leveranciersrelatie."
+      },
+      "resourceEfficiency": {
+        "title": "Beleid resource-efficiëntie",
+        "summary": "Efficiënt gebruik van energie, water, papier, apparatuur en reisbrandstof",
+        "body": "ANKA Danışmanlık verbindt zich tot efficiënt gebruik van middelen en inputs in kantoor-, advies-, trainings- en softwareontwikkelingsactiviteiten, waaronder energie, water, papier, verbruiksartikelen, IT-apparatuur en reisbrandstof.\n\nRelevant verbruik wordt gevolgd via elektriciteits- en waterrekeningen, meterstanden indien beschikbaar, aankoopbewijzen en reisregistraties. Waar verbruik in een gedeeld kantoor niet rechtstreeks meetbaar is, worden de databron en eventuele schattingsmethode gedocumenteerd. Gekozen indicatoren worden met eenheden en een basisperiode vastgelegd.\n\nOngebruikte verlichting en apparatuur worden uitgeschakeld, energiebesparende instellingen op computers gebruikt en waterlekken gemeld. Digitale documentatie heeft de voorkeur, bij afdrukken wordt dubbelzijdig afgedrukt en aankopen van verbruiksartikelen worden op behoefte gepland. Bij aankopen kijken wij naar energie-efficiëntie, hergebruik en levensduur. Waar passend kiezen wij online vergaderingen en gecombineerde veldbezoeken.\n\nVerbruiksindicatoren worden vergeleken met de basisperiode. Oorzaken van stijgingen en afwijkingen worden onderzocht. Maatregelen, verantwoordelijken en voortgang worden vastgelegd. Resultaten worden minstens jaarlijks beoordeeld en verbeterdoelen bijgewerkt."
+      }
+    },
+    "related": {
+      "title": "Gerelateerde juridische documenten",
+      "privacy": "Privacybeleid",
+      "terms": "Gebruiksvoorwaarden",
+      "legalNotice": "Juridische informatie"
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "Voor vragen over ons beleid kunt u schrijven naar info@ankasustainability.com."
+    },
+    "detail": {
+      "backToPolicies": "Terug naar alle beleidsdocumenten",
+      "openPdf": "Open officiële PDF",
+      "pdfNote": "Het officiële document is een tweetalige Turks–Engelse PDF. Documentnummer, uitgiftedatum en revisie staan in het bestand.",
+      "documentMeta": "Documentnr. {documentNo} · Uitgiftedatum {issueDate} · Revisie {revision}"
     }
   },
   "privacyPage": {
